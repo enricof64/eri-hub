@@ -3,6 +3,14 @@
 Every item in the hub must be installable as-is by a stranger, safely, with a clear licence.
 Open a pull request; CI must be green and a maintainer reviews it with the checklist below.
 
+## From your Second Brain
+
+Most items start as a local skill or agent in someone's Second Brain (they stay local unless the
+author publishes them). Export the agent (Studio → the agent → export) or copy the skill's text,
+then follow the steps below to turn it into the hub's format. Remove anything personal: names,
+addresses, hosts, tokens, private notes in instructions or starters. A «Pubblica nello shop»
+button that does the export for you is planned in Second Brain.
+
 ## Add a skill
 
 1. Create `skills/<id>/` (`<id>`: lowercase letters, digits, `-`; max 40).
@@ -19,6 +27,9 @@ Open a pull request; CI must be green and a maintainer reviews it with the check
    The guidance itself…
    ```
 
+   Translations: `SKILL.<lang>.md` (e.g. `SKILL.en.md`), the same front matter with its own
+   `name` and `description` and the same `license`, `version`, `mode`.
+
    - `mode` is the **recommended** ERI mode: `always` (whole text in every prompt — keep it under
      6000 characters, ideally far less), `on_request` (only name + description are listed; ERI
      loads the text when needed), `catalog` (installed but not listed; loaded only when the
@@ -26,7 +37,8 @@ Open a pull request; CI must be green and a maintainer reviews it with the check
    - Text only. No scripts, no links to bundled files, no `allowed-tools`, nothing that asks the
      model to run downloaded code.
 3. `meta.json` — see [`schema/skill-meta.schema.json`](schema/skill-meta.schema.json). Copy an
-   existing one; `name`, `description`, `licence` (= front matter `license`), `version`, `mode`
+   existing one; `languages` lists the base language first, then one per `SKILL.<lang>.md`;
+   `multilingual: true` (Italian and English required) or `false` (language-specific); `name`, `description`, `licence` (= front matter `license`), `version`, `mode`
    must match the front matter. Leave `chars`, `tokens`, `sha256` to the build script.
 4. `NOTICE` — required for `adapted` and `verbatim` items: what the item is derived from, then the
    upstream copyright line and full licence text.
@@ -49,21 +61,37 @@ Open a pull request; CI must be green and a maintainer reviews it with the check
 1. `agents/<id>/agent.json` — exactly the Second Brain preset format (export an agent from
    Studio and clean it up): `name, emoji, color, description, visibility, model, tools,
    starters, instructions`. Hub rules on top: `visibility: "private"`, `model: null`, no
-   `knowledge`, no other keys.
-2. Tools: built-in tool names, `device:<action>`, or **patterns** for tool servers
+   `knowledge`, no other keys. For a multilingual agent this file is the **English** base.
+2. `i18n/<lang>.json` — the same agent in another language: `name`, `description`,
+   `instructions`, `starters` ([`schema/agent-i18n.schema.json`](schema/agent-i18n.schema.json)).
+   A multilingual agent needs `i18n/it.json` **complete**; other languages may leave keys out
+   (they fall back to English).
+3. Tools: built-in tool names, `device:<action>`, or **patterns** for tool servers
    (`mcp__<slug>__list_*`, `oapi__<slug>__*`) — literal server tool names are dropped by an
    install made before the server is registered.
-3. `meta.json` ([`schema/agent-meta.schema.json`](schema/agent-meta.schema.json)) with
-   `requires`:
+4. `meta.json` ([`schema/agent-meta.schema.json`](schema/agent-meta.schema.json)) with
+   `languages` (`["en", "it", …]`, base first), `multilingual`, and `requires`:
    - `eri_tools`: the built-in tools of the preset (CI checks the list);
    - `tool_servers`: one entry per slug the tools use — `template` (an ERI tool-server
      template id, when one exists), `slug`, `protocol`, `self_hosted` and a `note` on what the
      installer must run;
    - `connectors`: Second Brain connector ids whose per-person credentials the agent needs;
    - `device`: whether it uses phone actions.
-4. `README.md`: what it does, language, what it needs, what to do after installing, source.
-5. **Never** a URL of a private service, an IP address, a token, an API key, an e-mail address,
+5. `README.md`: what it does, languages, what it needs, what to do after installing, source.
+6. **Never** a URL of a private service, an IP address, a token, an API key, an e-mail address,
    a person's name or data in instructions or starters.
+
+## Add a language
+
+1. Agent: copy `agents/<id>/i18n/it.json` to `agents/<id>/i18n/<lang>.json` and translate it
+   (leave out a key to keep the English one). Skill: copy `SKILL.md` to `SKILL.<lang>.md` and
+   translate the body, `name` and `description` (keep `license`, `version`, `mode`).
+2. Add `<lang>` to `languages` in the item's `meta.json`.
+3. `python3 tools/build_index.py && python3 tools/validate.py`, then a pull request.
+
+Translate the meaning, not word by word; keep tool names, placeholders and the structure
+(headings, numbered steps) identical. A translation does not change the item's licence; for an
+adapted item, mention the new language in `source.changes`.
 
 ## Review checklist (maintainers)
 
@@ -77,5 +105,6 @@ Open a pull request; CI must be green and a maintainer reviews it with the check
       destructive without a reason; patterns for server tools; `requires` complete.
 - [ ] Nothing private: hosts, addresses, tokens, e-mails, personal data (CI catches the common
       cases, not all).
-- [ ] Language and tone consistent; description says when to use it.
+- [ ] Language and tone consistent in every variant; description says when to use it;
+      multilingual items have it and en complete and saying the same thing.
 - [ ] `build_index.py --check` and `validate.py` pass; gitleaks is green.

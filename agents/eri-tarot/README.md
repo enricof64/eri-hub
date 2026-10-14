@@ -9,7 +9,7 @@ lets Tarot run its own multi-phase analysis, returns that analysis **verbatim** 
 the reading, then offers to add it to a *percorso* (Tarot topic). It never draws, invents or
 interprets cards itself.
 
-- **Language:** Italian.
+- **Languages:** English (`agent.json`) and Italian (`i18n/it.json`); the installer picks yours.
 - **Needs:**
   - tool server template `eri-tarot` (slug `tarot`, MCP), registered by **you** in
     Studio → Sorgenti di strumenti → ERI Tarot with **your** base URL and token. The hub ships
@@ -21,4 +21,4 @@ interprets cards itself.
   percorso) go through ERI's approval.
 - **Multi-user:** Tarot maps each Second Brain person to their own Tarot profile (the server
   operator's user map); see Second Brain SPEC §43.3.
-- **Source:** Second Brain packaged preset `brain-assist/presets/eri-tarot.json` (MIT), unchanged.
+- **Source:** Second Brain packaged preset `brain-assist/presets/eri-tarot.json` (MIT): Italian text unchanged, English translated. Tarot stores card names in Italian; the English variant passes those to the tools.

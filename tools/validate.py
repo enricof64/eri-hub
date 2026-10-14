@@ -9,6 +9,8 @@ Checks:
 2. layout: each skills/<id>/ has SKILL.md + meta.json, each agents/<id>/ has
    agent.json + meta.json + README.md; `id` = folder name; no other files
    in an item folder (skills are text only: no scripts, no assets);
+   language variants (SKILL.<lang>.md, i18n/<lang>.json) match meta.json
+   `languages`; a multilingual item ships it and en complete;
 3. licence and source: the item's licence (and its upstream's) is in the
    allow-list below; adapted/verbatim items have a NOTICE;
 4. consistency: SKILL.md front matter (name, description, license, version,
@@ -107,14 +109,68 @@ def check_licence(meta, where: str, d: Path) -> None:
             err(where, "adapted/verbatim items need a NOTICE with the upstream copyright and licence")
 
 
+LANG_RX = re.compile(r"^[a-z]{2}(-[A-Z]{2})?$")
+SKILL_VARIANT_RX = re.compile(r"^SKILL\.([a-z]{2}(?:-[A-Z]{2})?)\.md$")
+REQUIRED_LANGS = ("it", "en")          # a multilingual item ships these complete
+TEXT_KEYS = ("name", "description", "instructions", "starters")
+
+
+def check_languages(meta, where: str, present: set) -> list:
+    """`present`: languages that have a variant file (besides the base).
+    Returns the declared languages."""
+    langs = list(meta.get("languages") or [])
+    if not langs:
+        return langs
+    for lg in langs[1:]:
+        if lg not in present:
+            err(where, f"language {lg!r} is declared but has no variant file")
+    for lg in sorted(present - set(langs[1:])):
+        err(where, f"variant for {lg!r} is not declared in meta.json languages"
+                   + (" (it is the base language)" if lg == langs[0] else ""))
+    if meta.get("multilingual"):
+        for lg in REQUIRED_LANGS:
+            if lg not in langs:
+                err(where, f"a multilingual item must ship {lg!r} (languages: {langs})")
+    return langs
+
+
+def check_skill_text(where: str, fname: str, fm, body, meta, base: bool) -> None:
+    if not fm:
+        err(where, f"{fname} has no front matter")
+    pairs = [("license", "licence"), ("version", "version"), ("mode", "mode")]
+    if base:
+        pairs = [("name", "name"), ("description", "description")] + pairs
+    else:
+        for k in ("name", "description"):
+            if not fm.get(k):
+                err(where, f"{fname} front matter needs its own {k}")
+    for fk, mk in pairs:
+        if fm.get(fk) != str(meta.get(mk)):
+            err(where, f"{fname} front matter {fk}={fm.get(fk)!r} differs from meta.json {mk}={meta.get(mk)!r}")
+    if "allowed-tools" in fm:
+        err(where, f"{fname}: front matter 'allowed-tools' is not allowed: skills grant no tools")
+    if not body:
+        err(where, f"{fname} has an empty body")
+    if len(body) > MAX_SKILL_CHARS:
+        err(where, f"{fname} body is {len(body)} characters (max {MAX_SKILL_CHARS})")
+    if meta.get("mode") == "always" and len(body) > MAX_ALWAYS_CHARS:
+        err(where, f"{fname}: an always-on skill is at most {MAX_ALWAYS_CHARS} characters (body: {len(body)})")
+
+
 def check_skill(d: Path, v) -> None:
     where = d.relative_to(ROOT).as_posix()
     files = {p.name for p in d.iterdir()}
     for f in ("SKILL.md", "meta.json"):
         if f not in files:
             err(where, f"missing {f}")
+    variants = {}
     for f in sorted(files - SKILL_FILES):
-        err(where, f"unexpected file {f!r}: a skill is text only (SKILL.md, meta.json, NOTICE, README.md)")
+        m = SKILL_VARIANT_RX.match(f)
+        if m and (d / f).is_file():
+            variants[m.group(1)] = f
+        else:
+            err(where, f"unexpected file {f!r}: a skill is text only (SKILL.md, SKILL.<lang>.md, meta.json, "
+                       "NOTICE, README.md)")
     if "meta.json" not in files or "SKILL.md" not in files:
         return
     meta = load(d / "meta.json")
@@ -123,21 +179,12 @@ def check_skill(d: Path, v) -> None:
     check_schema(v["skill-meta"], meta, f"{where}/meta.json")
     if meta.get("id") != d.name:
         err(where, f"meta.json id {meta.get('id')!r} differs from the folder name")
+    check_languages(meta, where, set(variants))
     fm, body = parse_skill_md((d / "SKILL.md").read_text(encoding="utf-8"))
-    if not fm:
-        err(where, "SKILL.md has no front matter")
-    pairs = [("name", "name"), ("description", "description"), ("license", "licence"),
-             ("version", "version"), ("mode", "mode")]
-    for fk, mk in pairs:
-        if fm.get(fk) != str(meta.get(mk)):
-            err(where, f"SKILL.md front matter {fk}={fm.get(fk)!r} differs from meta.json {mk}={meta.get(mk)!r}")
-    for k in ("allowed-tools",):
-        if k in fm:
-            err(where, f"front matter {k!r} is not allowed: skills grant no tools")
-    if len(body) > MAX_SKILL_CHARS:
-        err(where, f"body is {len(body)} characters (max {MAX_SKILL_CHARS})")
-    if meta.get("mode") == "always" and len(body) > MAX_ALWAYS_CHARS:
-        err(where, f"an always-on skill is at most {MAX_ALWAYS_CHARS} characters (body: {len(body)})")
+    check_skill_text(where, "SKILL.md", fm, body, meta, True)
+    for lg, f in sorted(variants.items()):
+        vfm, vbody = parse_skill_md((d / f).read_text(encoding="utf-8"))
+        check_skill_text(where, f, vfm, vbody, meta, False)
     check_licence(meta, where, d)
 
 
@@ -147,8 +194,16 @@ def check_agent(d: Path, v) -> None:
     for f in ("agent.json", "meta.json", "README.md"):
         if f not in files:
             err(where, f"missing {f}")
-    for f in sorted(files - AGENT_FILES):
+    for f in sorted(files - AGENT_FILES - {"i18n"}):
         err(where, f"unexpected file {f!r}")
+    variants = {}
+    if (d / "i18n").is_dir():
+        for f in sorted((d / "i18n").iterdir()):
+            lg = f.name[:-5] if f.name.endswith(".json") else ""
+            if f.is_file() and LANG_RX.match(lg):
+                variants[lg] = load(f)
+            else:
+                err(where, f"unexpected file i18n/{f.name!r} (expected i18n/<lang>.json)")
     if "agent.json" not in files or "meta.json" not in files:
         return
     if (d / "agent.json").stat().st_size > MAX_PRESET_BYTES:
@@ -158,11 +213,24 @@ def check_agent(d: Path, v) -> None:
         return
     check_schema(v["agent"], preset, f"{where}/agent.json")
     check_schema(v["agent-meta"], meta, f"{where}/meta.json")
+    for lg, t in variants.items():
+        if t is not None:
+            check_schema(v["agent-i18n"], t, f"{where}/i18n/{lg}.json")
     if meta.get("id") != d.name:
         err(where, f"meta.json id {meta.get('id')!r} differs from the folder name")
     for k in ("name", "description"):
         if preset.get(k) != meta.get(k):
             err(where, f"agent.json {k} differs from meta.json {k}")
+    langs = check_languages(meta, where, set(variants))
+    if meta.get("multilingual") and langs:
+        # it and en complete: the base file is complete by schema; a variant must have every text key
+        for lg in REQUIRED_LANGS:
+            if lg != langs[0] and lg in variants and variants[lg] is not None:
+                missing = [k for k in TEXT_KEYS if k not in variants[lg]]
+                if missing:
+                    err(where, f"i18n/{lg}.json must be complete in a multilingual agent (missing: {missing})")
+        if langs[0] != "en" and "en" not in variants:
+            err(where, "a multilingual agent needs English: the base file or i18n/en.json")
     req = meta.get("requires") or {}
     tools = [str(t) for t in preset.get("tools") or []]
     builtin = sorted(t for t in tools if not SERVER_RX.match(t) and not t.startswith("device:"))

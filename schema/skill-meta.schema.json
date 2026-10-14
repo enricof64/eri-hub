@@ -9,7 +9,8 @@
     "name",
     "description",
     "mode",
-    "lang",
+    "languages",
+    "multilingual",
     "version",
     "licence",
     "source",
@@ -34,10 +35,19 @@
       "minLength": 1,
       "maxLength": 300
     },
-    "lang": {
-      "type": "string",
-      "pattern": "^[a-z]{2}(-[A-Z]{2})?$",
-      "description": "Language of the text (BCP 47)."
+    "languages": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z]{2}(-[A-Z]{2})?$"
+      },
+      "description": "Languages the item ships (BCP 47). The FIRST one is the language of the base file (SKILL.md / agent.json); every other one has a variant: skills/<id>/SKILL.<lang>.md or agents/<id>/i18n/<lang>.json."
+    },
+    "multilingual": {
+      "type": "boolean",
+      "description": "true = the item is meant for every language: it must ship at least it and en complete, and the installer picks the person's language (missing agent keys fall back to en). false = language-specific: offered as-is, in its languages only."
     },
     "version": {
       "type": "string",

@@ -11,33 +11,58 @@ all for the installer.
 
 | | What it is | Installed as |
 |---|---|---|
-| **Skill** | `skills/<id>/SKILL.md` — text-only guidance in the Agent Skills format (front matter + Markdown) that changes *how* ERI works | an ERI skill (Studio → Skill), mode `always` / `on_request` / `catalog` |
-| **Agent** | `agents/<id>/agent.json` — a Second Brain agent preset (name, emoji, instructions, tool list, starters) | a private agent (Studio → Modelli e preset) |
+| **Skill** | `skills/<id>/SKILL.md` (+ `SKILL.<lang>.md`) — text-only guidance in the Agent Skills format (front matter + Markdown) that changes *how* ERI works | an ERI skill (Studio → Skill), mode `always` / `on_request` / `catalog` |
+| **Agent** | `agents/<id>/agent.json` (+ `i18n/<lang>.json`) — a Second Brain agent preset (name, emoji, instructions, tool list, starters) | a private agent (Studio → Modelli e preset) |
 
 ## Contents
 
-| Skill | Mode | Licence | Notes |
-|---|---|---|---|
-| [`adhd-focus`](skills/adhd-focus) — Modalità ADHD / focus | always | MIT | ERI's Italian adaptation of [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd); same text as ERI's built-in skill |
+| Skill | Mode | Languages | Licence | Notes |
+|---|---|---|---|---|
+| [`adhd-focus`](skills/adhd-focus) — ADHD / focus mode | always | it, en | MIT | ERI's adaptation of [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd); the Italian text is ERI's built-in skill |
 
-| Agent | Needs | Licence |
-|---|---|---|
-| [`research`](agents/research) 🔎 Ricercatore | built-in tools only | MIT |
-| [`tutor`](agents/tutor) 🎓 Tutor | built-in tools only | MIT |
-| [`docs-expert`](agents/docs-expert) 📚 Esperto dei documenti | built-in tools only (+ your reference documents) | MIT |
-| [`eri-tarot`](agents/eri-tarot) 🔮 ERI Tarot | **a self-hosted Tarot server** (tool server template `eri-tarot`) | MIT |
+| Agent | Needs | Languages | Licence |
+|---|---|---|---|
+| [`research`](agents/research) 🔎 Researcher | built-in tools only | en, it | MIT |
+| [`tutor`](agents/tutor) 🎓 Tutor | built-in tools only | en, it | MIT |
+| [`docs-expert`](agents/docs-expert) 📚 Document expert | built-in tools only (+ your reference documents) | en, it | MIT |
+| [`eri-tarot`](agents/eri-tarot) 🔮 ERI Tarot | **a self-hosted Tarot server** (bring your own; tool server template `eri-tarot`) | en, it | MIT |
 
 Third-party skill collections under evaluation are listed in [CANDIDATES.md](CANDIDATES.md);
 none is in the hub yet.
+
+## Languages
+
+Same philosophy as Second Brain: an item is written once and ships one text per language; the
+person's language picks the variant.
+
+- **Multilingual** (`"multilingual": true` in `meta.json`) — meant for everyone. It must ship
+  **Italian and English complete**; anyone can add another language by adding one file.
+  - Agents: `agent.json` is the English base; `i18n/<lang>.json` holds `name`, `description`,
+    `instructions`, `starters` in another language. Keys left out fall back to English. Tools,
+    emoji and colour are shared.
+  - Skills: `SKILL.md` is the base (its language is the first of `languages`);
+    `SKILL.<lang>.md` is a complete translation with its own `name` and `description` and the
+    same `license`, `version`, `mode`.
+- **Language-specific** (`"multilingual": false`) — e.g. a skill about Italian bureaucracy:
+  shipped only in the languages listed, offered as-is.
+
+`languages` lists every language the item ships; the **first** is the base file's language.
+Installer rule: the person's language if listed, else English, else the base.
 
 ## How Second Brain installs from the hub
 
 1. **Index.** The installer reads `index.json` at a pinned commit
    (`https://raw.githubusercontent.com/EnricoFerrero64/second-brain-hub/<commit>/index.json`).
-2. **Review.** For the chosen item it downloads the file at `path` (same commit) and shows the
-   person the **whole text**, licence, source and sha256 before anything is stored.
-3. **Verify.** It stores only what was reviewed: the downloaded text must hash to the index's
-   `sha256` (skills: the body hash ERI already uses for imports; agents: the `agent.json` bytes).
+2. **Review.** For the chosen item it downloads the file(s) of the person's language
+   (`variants[<lang>]`, falling back as above; an agent variant is merged over the English base)
+   at the same commit and shows the person the **whole text**, licence, source and sha256 before
+   anything is stored.
+3. **Verify.** It stores only what was reviewed: each downloaded file must hash to its
+   `variants[<lang>].sha256` (skills: the body hash ERI already uses for imports; agents: the
+   file bytes).
+   An agent becomes one Second Brain preset: `agent.json` + `"lang": <first of languages>` +
+   `"i18n": {<lang>: <i18n/<lang>.json>, …}` — the format brain-assist installs in the caller's
+   language and can switch later.
 4. **Requirements (agents).** It shows `requires`: built-in tools, tool servers by template id,
    connectors, phone actions. Missing ones are flagged; the person registers them with **their
    own** hosts and credentials. Literal tools the person does not have are dropped
@@ -62,8 +87,10 @@ if it is stale.
   "skills": [{
     "id": "adhd-focus",                 // = folder name, [a-z0-9-], max 40
     "name": "…", "description": "…",
+    "languages": ["it", "en"],          // first = language of SKILL.md
+    "multilingual": true,               // false = language-specific
     "mode": "always",                   // recommended ERI mode: always | on_request | catalog
-    "lang": "it", "version": "1",
+    "version": "1",
     "licence": "MIT",                   // SPDX, in the hub's allow-list
     "source": {                         // original | adapted | verbatim
       "kind": "adapted",
@@ -73,15 +100,24 @@ if it is stale.
     "authors": ["…"], "tags": ["focus"],
     "chars": 1234, "tokens": 309,       // body length; tokens = ceil(chars / 4), as ERI estimates
     "sha256": "…",                      // sha256 of the SKILL.md body (front matter removed, CRLF→LF, stripped)
-    "path": "skills/adhd-focus/SKILL.md",
+    "path": "skills/adhd-focus/SKILL.md",  // base file (= variants[languages[0]])
+    "variants": {
+      "it": { "path": "skills/adhd-focus/SKILL.md",    "sha256": "…", "name": "…", "description": "…" },
+      "en": { "path": "skills/adhd-focus/SKILL.en.md", "sha256": "…", "name": "…", "description": "…" }
+    },
     "notice": "skills/adhd-focus/NOTICE" // when the item has one
   }],
   "agents": [{
     "id": "eri-tarot", "name": "…", "emoji": "🔮", "description": "…",
-    "lang": "it", "version": "1", "licence": "MIT", "source": { "kind": "original" },
+    "languages": ["en", "it"], "multilingual": true,   // agents: base agent.json is English
+    "version": "1", "licence": "MIT", "source": { "kind": "original" },
     "authors": ["…"], "tags": ["…"],
     "sha256": "…",                      // sha256 of agent.json bytes
     "path": "agents/eri-tarot/agent.json",
+    "variants": {
+      "en": { "path": "agents/eri-tarot/agent.json",   "sha256": "…", "name": "…", "description": "…" },
+      "it": { "path": "agents/eri-tarot/i18n/it.json", "sha256": "…", "name": "…", "description": "…" }
+    },
     "requires": {
       "eri_tools": ["ask_user"],        // built-in tools the preset lists
       "tool_servers": [{ "template": "eri-tarot", "slug": "tarot", "protocol": "mcp",
@@ -97,8 +133,8 @@ Clients must ignore unknown keys; a breaking change bumps `version`.
 
 ## Safety model
 
-- **Skills are text, never code.** Only `SKILL.md` (plus `meta.json`, `NOTICE`, `README.md`) is
-  allowed in a skill folder: no scripts, references or assets, and no `allowed-tools`. ERI puts
+- **Skills are text, never code.** Only `SKILL.md` and its `SKILL.<lang>.md` translations (plus
+  `meta.json`, `NOTICE`, `README.md`) are allowed in a skill folder: no scripts, references or assets, and no `allowed-tools`. ERI puts
   non-built-in skills inside its untrusted-content wrapper: a skill guides style and method, it
   grants no tool, permission or approval.
 - **Agents ship no secrets and no hosts.** `agent.json` is exactly the Second Brain preset format
@@ -110,6 +146,27 @@ Clients must ignore unknown keys; a breaking change bumps `version`.
   derived items, no secrets (gitleaks over the whole history), and forbidden content — private
   domains and LAN addresses, e-mail addresses, tokens, hidden Unicode characters, piping a download into a shell.
 - **Hash-pinned install.** What the person reviewed is what gets stored (see above).
+
+## Publishing from your Second Brain
+
+Skills and agents people write in Second Brain **stay local** (personal, or install-wide for an
+administrator). The hub is **opt-in publishing**: nothing leaves an installation unless its author
+decides to share it.
+
+Today, by hand:
+
+1. Export it — an agent: Studio → the agent → export (the preset JSON); a skill: Studio →
+   Skill → open it and copy the text.
+2. Turn it into the hub's folder format: `agents/<id>/agent.json` (strip anything personal;
+   `visibility: "private"`, `model: null`, no knowledge) + `meta.json` + `README.md`, or
+   `skills/<id>/SKILL.md` + `meta.json`. Add the Italian/English variant if it is multilingual.
+3. Run `tools/build_index.py` and `tools/validate.py`, open a pull request (see
+   [CONTRIBUTING.md](CONTRIBUTING.md)).
+
+Follow-up (not built yet): a **«Pubblica nello shop»** button in Second Brain's Studio that
+exports a local skill or agent straight into this format (`meta.json` + `SKILL.md` / `agent.json`,
+languages, licence and source asked in the dialog, private data warned about) and opens the pull
+request for review.
 
 ## Licensing
 

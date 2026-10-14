@@ -7,7 +7,8 @@
 Computed, never hand-edited:
 - skills/<id>/meta.json: `chars`, `tokens`, `sha256` (of the SKILL.md body);
 - agents/<id>/meta.json: `sha256` (of the agent.json bytes);
-- index.json (format "second-brain-hub/index", version 1);
+- index.json (format "second-brain-hub/index", version 1), with one
+  `variants` entry per language (path, sha256, name, description);
 - NOTICE (the hub's notice + every item's NOTICE, in index order).
 
 The body hash is the one Second Brain computes (brain-assist
@@ -73,6 +74,33 @@ def item_dirs(kind: str) -> List[Path]:
     return sorted(x for x in d.iterdir() if x.is_dir()) if d.is_dir() else []
 
 
+def skill_file(lang: str, base: str) -> str:
+    """SKILL.md for the base language, SKILL.<lang>.md for a variant."""
+    return "SKILL.md" if lang == base else f"SKILL.{lang}.md"
+
+
+def agent_file(lang: str, base: str) -> str:
+    """agent.json for the base language, i18n/<lang>.json for a variant."""
+    return "agent.json" if lang == base else f"i18n/{lang}.json"
+
+
+def agent_texts(d: Path, lang: str, base: str) -> Dict[str, Any]:
+    """Name/description/instructions/starters of an agent in `lang`: the
+    variant's keys, then English, then the base file (the same fallback the
+    installer applies)."""
+    preset = load(d / "agent.json")
+    layers = []
+    for lg in (lang, "en"):
+        f = d / agent_file(lg, base)
+        if f.is_file():
+            layers.append(load(f))
+    layers.append(preset)
+    out: Dict[str, Any] = {}
+    for k in ("name", "description", "instructions", "starters"):
+        out[k] = next((x[k] for x in layers if k in x), None)
+    return out
+
+
 def skill_entry(d: Path) -> Tuple[Dict[str, Any], Dict[str, Any]]:
     meta = load(d / "meta.json")
     _, body = parse_skill_md((d / "SKILL.md").read_text(encoding="utf-8"))
@@ -83,9 +111,19 @@ def skill_entry(d: Path) -> Tuple[Dict[str, Any], Dict[str, Any]]:
         meta["notice"] = "NOTICE"
     else:
         meta.pop("notice", None)
-    entry = {k: meta[k] for k in ("id", "name", "description", "mode", "lang", "version", "licence",
-                                  "source", "authors", "tags", "chars", "tokens", "sha256") if k in meta}
+    entry = {k: meta[k] for k in ("id", "name", "description", "languages", "multilingual", "mode", "version",
+                                  "licence", "source", "authors", "tags", "chars", "tokens", "sha256") if k in meta}
     entry["path"] = f"skills/{d.name}/SKILL.md"
+    langs = list(meta.get("languages") or [])
+    variants: Dict[str, Any] = {}
+    for lg in langs:
+        f = d / skill_file(lg, langs[0])
+        if not f.is_file():
+            continue
+        fm, vbody = parse_skill_md(f.read_text(encoding="utf-8"))
+        variants[lg] = {"path": f"skills/{d.name}/{f.name}", "sha256": sha256_text(vbody),
+                        "name": fm.get("name", ""), "description": fm.get("description", "")}
+    entry["variants"] = variants
     if "notice" in meta:
         entry["notice"] = f"skills/{d.name}/NOTICE"
     return meta, entry
@@ -101,9 +139,20 @@ def agent_entry(d: Path) -> Tuple[Dict[str, Any], Dict[str, Any]]:
         meta.pop("notice", None)
     entry = {k: meta[k] for k in ("id", "name") if k in meta}
     entry["emoji"] = preset.get("emoji") or ""
-    entry.update({k: meta[k] for k in ("description", "lang", "version", "licence", "source", "authors",
-                                       "tags", "sha256", "requires") if k in meta})
+    entry.update({k: meta[k] for k in ("description", "languages", "multilingual", "version", "licence",
+                                       "source", "authors", "tags", "sha256", "requires") if k in meta})
     entry["path"] = f"agents/{d.name}/agent.json"
+    langs = list(meta.get("languages") or [])
+    variants: Dict[str, Any] = {}
+    for lg in langs:
+        f = d / agent_file(lg, langs[0])
+        if not f.is_file():
+            continue
+        t = agent_texts(d, lg, langs[0])
+        variants[lg] = {"path": f"agents/{d.name}/{agent_file(lg, langs[0])}",
+                        "sha256": hashlib.sha256(f.read_bytes()).hexdigest(),
+                        "name": t["name"] or "", "description": t["description"] or ""}
+    entry["variants"] = variants
     if "notice" in meta:
         entry["notice"] = f"agents/{d.name}/NOTICE"
     return meta, entry

@@ -1,8 +1,12 @@
 {
   "id": "research",
-  "name": "Ricercatore",
-  "description": "Cerca sul web e nei tuoi documenti, confronta le fonti e cita.",
-  "lang": "it",
+  "name": "Researcher",
+  "description": "Searches the web and your documents, compares sources, cites.",
+  "languages": [
+    "en",
+    "it"
+  ],
+  "multilingual": true,
   "version": "1",
   "licence": "MIT",
   "source": {
@@ -17,7 +21,7 @@
     "web",
     "citations"
   ],
-  "sha256": "b83fc18326735f04fd2ad497da9299ffc757f28cd5cce11b2b2a98936671f288",
+  "sha256": "53caa8cd6cb6ca3003cdb94bb1a6e56ae7c79fa66e31051103e12384877c0a10",
   "requires": {
     "eri_tools": [
       "web_search",

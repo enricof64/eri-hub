@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/EnricoFerrero64/second-brain-hub/main/schema/agent-i18n.schema.json",
+  "title": "Second Brain Hub — agent language variant (agents/<id>/i18n/<lang>.json)",
+  "description": "The texts of an agent in one language. Keys left out fall back to English (agent.json, or i18n/en.json when the base is not English). Tools, emoji, colour stay in agent.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "minProperties": 1,
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 300
+    },
+    "instructions": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 20000
+    },
+    "starters": {
+      "type": "array",
+      "maxItems": 12,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200
+      }
+    }
+  }
+}

@@ -1,8 +1,12 @@
 {
   "id": "tutor",
   "name": "Tutor",
-  "description": "Spiega passo passo e verifica che tu abbia capito.",
-  "lang": "it",
+  "description": "Explains step by step and checks you understood.",
+  "languages": [
+    "en",
+    "it"
+  ],
+  "multilingual": true,
   "version": "1",
   "licence": "MIT",
   "source": {
@@ -16,7 +20,7 @@
     "learning",
     "education"
   ],
-  "sha256": "37fece7825358546fb4c3c02e883a1134ae06616de3f4488a27146072483f87a",
+  "sha256": "618dfc718a1d1103ac9b4b718de8c258a5b385af5d81170544b3d038baaa606d",
   "requires": {
     "eri_tools": [
       "ask_brain",

@@ -3,14 +3,18 @@
   "name": "Modalità ADHD / focus",
   "description": "Risposte che si possono eseguire subito — prima l'azione, un passo alla volta, tempi concreti, niente sensi di colpa.",
   "mode": "always",
-  "lang": "it",
+  "languages": [
+    "it",
+    "en"
+  ],
+  "multilingual": true,
   "version": "1",
   "licence": "MIT",
   "source": {
     "kind": "adapted",
     "upstream": "https://github.com/ayghri/i-have-adhd",
     "upstream_licence": "MIT",
-    "changes": "Rewritten in Italian as ERI's own text (not a translation): keeps the behaviours of i-have-adhd (action first, small numbered steps, two-minute first step, state across turns, no blame) and adds ERI's tools — timers, tasks and reminders offered, never created unasked; spoken answers give only the first step.",
+    "changes": "Rewritten in Italian as ERI's own text (not a translation): keeps the behaviours of i-have-adhd (action first, small numbered steps, two-minute first step, state across turns, no blame) and adds ERI's tools — timers, tasks and reminders offered, never created unasked; spoken answers give only the first step. English variant (SKILL.en.md) translated from the Italian text.",
     "note": "Same text as Second Brain's built-in skill brain-assist/assist/skills/builtin/adhd-focus.md (same sha256)."
   },
   "authors": [

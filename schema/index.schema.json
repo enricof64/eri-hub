@@ -32,7 +32,8 @@
           "name",
           "description",
           "mode",
-          "lang",
+          "languages",
+          "multilingual",
           "version",
           "licence",
           "source",
@@ -41,7 +42,8 @@
           "chars",
           "tokens",
           "sha256",
-          "path"
+          "path",
+          "variants"
         ],
         "properties": {
           "id": {
@@ -58,10 +60,19 @@
             "minLength": 1,
             "maxLength": 300
           },
-          "lang": {
-            "type": "string",
-            "pattern": "^[a-z]{2}(-[A-Z]{2})?$",
-            "description": "Language of the text (BCP 47)."
+          "languages": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z]{2}(-[A-Z]{2})?$"
+            },
+            "description": "Languages the item ships (BCP 47). The FIRST one is the language of the base file (SKILL.md / agent.json); every other one has a variant: skills/<id>/SKILL.<lang>.md or agents/<id>/i18n/<lang>.json."
+          },
+          "multilingual": {
+            "type": "boolean",
+            "description": "true = the item is meant for every language: it must ship at least it and en complete, and the installer picks the person's language (missing agent keys fall back to en). false = language-specific: offered as-is, in its languages only."
           },
           "version": {
             "type": "string",
@@ -117,6 +128,38 @@
           "notice": {
             "type": "string",
             "pattern": "^skills/[a-z0-9-]+/NOTICE$"
+          },
+          "variants": {
+            "type": "object",
+            "propertyNames": {
+              "pattern": "^[a-z]{2}(-[A-Z]{2})?$"
+            },
+            "additionalProperties": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "path",
+                "sha256",
+                "name",
+                "description"
+              ],
+              "properties": {
+                "path": {
+                  "type": "string"
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "One entry per language in `languages` (the base one included): the file to fetch, its sha256 and the name/description to list in that language. Agents: a non-base variant is a partial preset (i18n file) merged over the English texts."
           }
         }
       }
@@ -131,7 +174,8 @@
           "name",
           "emoji",
           "description",
-          "lang",
+          "languages",
+          "multilingual",
           "version",
           "licence",
           "source",
@@ -139,7 +183,8 @@
           "tags",
           "sha256",
           "path",
-          "requires"
+          "requires",
+          "variants"
         ],
         "properties": {
           "id": {
@@ -156,10 +201,19 @@
             "minLength": 1,
             "maxLength": 300
           },
-          "lang": {
-            "type": "string",
-            "pattern": "^[a-z]{2}(-[A-Z]{2})?$",
-            "description": "Language of the text (BCP 47)."
+          "languages": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z]{2}(-[A-Z]{2})?$"
+            },
+            "description": "Languages the item ships (BCP 47). The FIRST one is the language of the base file (SKILL.md / agent.json); every other one has a variant: skills/<id>/SKILL.<lang>.md or agents/<id>/i18n/<lang>.json."
+          },
+          "multilingual": {
+            "type": "boolean",
+            "description": "true = the item is meant for every language: it must ship at least it and en complete, and the installer picks the person's language (missing agent keys fall back to en). false = language-specific: offered as-is, in its languages only."
           },
           "version": {
             "type": "string",
@@ -208,6 +262,38 @@
           "notice": {
             "type": "string",
             "pattern": "^agents/[a-z0-9-]+/NOTICE$"
+          },
+          "variants": {
+            "type": "object",
+            "propertyNames": {
+              "pattern": "^[a-z]{2}(-[A-Z]{2})?$"
+            },
+            "additionalProperties": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "path",
+                "sha256",
+                "name",
+                "description"
+              ],
+              "properties": {
+                "path": {
+                  "type": "string"
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "One entry per language in `languages` (the base one included): the file to fetch, its sha256 and the name/description to list in that language. Agents: a non-base variant is a partial preset (i18n file) merged over the English texts."
           }
         }
       }

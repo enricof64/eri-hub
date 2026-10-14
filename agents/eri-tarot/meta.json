@@ -1,13 +1,17 @@
 {
   "id": "eri-tarot",
   "name": "ERI Tarot",
-  "description": "Registra le tue letture di tarocchi in Tarot: raccoglie domanda, spread, carte (anche da una foto) e carta del fondo, fa fare a Tarot l'analisi completa, te la riporta con il link e la aggiunge a un percorso.",
-  "lang": "it",
+  "description": "Records your tarot readings in Tarot: collects question, spread, cards (also from a photo) and the bottom card, lets Tarot run its full analysis, gives it back to you with the link and adds it to a path.",
+  "languages": [
+    "en",
+    "it"
+  ],
+  "multilingual": true,
   "version": "1",
   "licence": "MIT",
   "source": {
     "kind": "original",
-    "note": "Second Brain's packaged preset brain-assist/presets/eri-tarot.json (SPEC §43), unchanged."
+    "note": "Second Brain's packaged preset brain-assist/presets/eri-tarot.json (SPEC §43): Italian text unchanged (i18n/it.json); English base translated for the hub."
   },
   "authors": [
     "Enrico Ferrero"
@@ -16,7 +20,7 @@
     "tarot",
     "self-hosted"
   ],
-  "sha256": "773dfc3138ca4f49bd71f2d44be6812e99029d89a3d78b33a4ffc46788dfb799",
+  "sha256": "2a3598f07bf08ce1a507cf2f5203ca70736b918db4c4c4f7baeaa5e42bfcdea1",
   "requires": {
     "eri_tools": [
       "ask_user"

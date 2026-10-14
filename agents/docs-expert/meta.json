@@ -1,8 +1,12 @@
 {
   "id": "docs-expert",
-  "name": "Esperto dei documenti",
-  "description": "Risponde solo dai documenti che gli dai.",
-  "lang": "it",
+  "name": "Document expert",
+  "description": "Answers only from the documents you give it.",
+  "languages": [
+    "en",
+    "it"
+  ],
+  "multilingual": true,
   "version": "1",
   "licence": "MIT",
   "source": {
@@ -16,7 +20,7 @@
     "documents",
     "knowledge"
   ],
-  "sha256": "2d7d3f395c4423839aa828faa260d65030d96aa19394033da9735d00fcfbfd68",
+  "sha256": "65a9e67a86e171e524d72c87ab288480831032a2e795696e4d874179ada158b3",
   "requires": {
     "eri_tools": [
       "ask_brain",
