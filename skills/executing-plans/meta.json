@@ -45,7 +45,6 @@
   ],
   "has_scripts": true,
   "flags": [
-    "bundled_files",
-    "too_long_for_eri"
+    "bundled_files"
   ]
 }

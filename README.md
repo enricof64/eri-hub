@@ -50,8 +50,9 @@ evaluation: [CANDIDATES.md](CANDIDATES.md).
 `assets/` are never fetched or run there. **ERI Code** (the sandboxed coding agent) may use the
 bundled files, as the upstream authors designed them. Each skill's index entry says what is
 bundled (`bundle`; the per-file list with sha256 is in the skill's `meta.json`), whether it has scripts (`has_scripts`) and anything the installer
-should show (`flags`, e.g. `too_long_for_eri` when the body is over ERI's 20000-character limit:
-diagram-design, executing-plans, subagent-driven-development, writing-skills).
+should show (`flags`, e.g. `bundled_files`, `multiline_front_matter`, or `too_long_for_eri` when
+a body is over ERI's 40000-character limit — none today; the longest, subagent-driven-development,
+is 32215).
 
 ## Languages
 

@@ -185,7 +185,7 @@
                 "hidden_chars"
               ]
             },
-            "description": "Computed notes for the installer to show: too_long_for_eri (body over 20000 characters, ERI refuses the import), too_long_for_always, bundled_files, declares_tools (allowed-tools/tools in the front matter, ignored by ERI), multiline_front_matter (YAML block scalars), shell_pipe, email, private_address, hidden_chars (found in some upstream file)."
+            "description": "Computed notes for the installer to show: too_long_for_eri (body over 40000 characters, ERI's SKILLS_MAX_CHARS: it refuses the import), too_long_for_always, bundled_files, declares_tools (allowed-tools/tools in the front matter, ignored by ERI), multiline_front_matter (YAML block scalars), shell_pipe, email, private_address, hidden_chars (found in some upstream file)."
           },
           "bundle": {
             "type": "object",

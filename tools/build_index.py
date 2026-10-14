@@ -92,7 +92,7 @@ def front_matter(text: str) -> Tuple[Dict[str, str], str]:
     return meta, text[m.end():].strip()
 
 
-ERI_MAX_CHARS = 20000           # brain-assist SKILLS_MAX_CHARS default
+ERI_MAX_CHARS = 40000           # brain-assist SKILLS_MAX_CHARS default (SPEC §42.8)
 ERI_ALWAYS_MAX_CHARS = 6000     # brain-assist SKILLS_ALWAYS_MAX_CHARS default
 HUB_FILES = {"meta.json", "NOTICE"}
 SCRIPT_SUFFIXES = {".sh", ".bash", ".zsh", ".py", ".js", ".cjs", ".mjs", ".ts", ".rb", ".pl", ".ps1",

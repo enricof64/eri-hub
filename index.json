@@ -376,8 +376,7 @@
       "sha256": "27d2075dd2424e3d244610e8b74ba99aa97e43374f6095b936a6c51fdbbb4afc",
       "has_scripts": true,
       "flags": [
-        "bundled_files",
-        "too_long_for_eri"
+        "bundled_files"
       ],
       "bundle": {
         "files": 286,
@@ -469,8 +468,7 @@
       "sha256": "6533298b9e001edd8a5076c7e57a7f368da613455aeb9144dc7719827af30562",
       "has_scripts": true,
       "flags": [
-        "bundled_files",
-        "too_long_for_eri"
+        "bundled_files"
       ],
       "bundle": {
         "files": 3,
@@ -1172,8 +1170,7 @@
       "sha256": "99505cec240a82e8b9afac162047ad5622f1d0946ea94b41d593744aeb1732f1",
       "has_scripts": true,
       "flags": [
-        "bundled_files",
-        "too_long_for_eri"
+        "bundled_files"
       ],
       "bundle": {
         "files": 7,
@@ -1638,8 +1635,7 @@
       "sha256": "9e7984d2d54321095d7ba1cee8168a26d7b0f16e3fd4c981644f0fc46c08a89c",
       "has_scripts": true,
       "flags": [
-        "bundled_files",
-        "too_long_for_eri"
+        "bundled_files"
       ],
       "bundle": {
         "files": 7,
