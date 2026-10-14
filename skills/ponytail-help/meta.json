@@ -1,0 +1,40 @@
+{
+  "id": "ponytail-help",
+  "name": "ponytail-help",
+  "description": "Quick reference for ponytail levels, skills and commands. One-shot display. Use for /ponytail-help, \"ponytail help\", \"how do I use ponytail\".",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "2961b52",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/DietrichGebert/ponytail/tree/2961b52fc1fe6a5a87c7a959a79512e5c2f3ffe5/skills/ponytail-help",
+    "upstream_licence": "MIT",
+    "upstream_ref": "2961b52fc1fe6a5a87c7a959a79512e5c2f3ffe5"
+  },
+  "authors": [
+    "DietrichGebert (DietrichGebert/ponytail)"
+  ],
+  "tags": [
+    "collection:ponytail",
+    "code"
+  ],
+  "chars": 2710,
+  "tokens": 678,
+  "sha256": "ffc797b84d0806149ea9a12b57bbe48b9c921816f88125c11b8b2fda9280227b",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 2901,
+      "sha256": "2927276bc9c10221ce8bcf80adb798db130cd70eb33a95db91ab3a0d105f5109"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "multiline_front_matter"
+  ]
+}

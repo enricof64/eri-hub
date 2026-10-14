@@ -39,3 +39,1595 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+==============================================================================
+skills/brainstorming/SKILL.md
+==============================================================================
+
+"brainstorming" (skills/brainstorming/) is a verbatim, unmodified copy of the "brainstorming" skill
+folder of obra/superpowers (https://github.com/obra/superpowers), path skills/brainstorming, commit
+bb92a77741419a4ab5f06e711a283343f1ada0c3. Copyright (c) 2025 Jesse Vincent.
+
+The original is distributed under this licence:
+
+MIT License
+
+Copyright (c) 2025 Jesse Vincent
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+skills/caveman/SKILL.md
+==============================================================================
+
+"caveman" (skills/caveman/) is a verbatim, unmodified copy of the "caveman" skill
+folder of JuliusBrussee/caveman (https://github.com/JuliusBrussee/caveman), path skills/caveman, commit
+d262ab3882952a59312ff3537cd86d894523c5ab. Copyright 2026 Julius Brussee.
+
+The original is distributed under this licence:
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+these files except in compliance with the License. A copy of the License is in
+this repository at LICENSES/Apache-2.0.txt and at
+http://www.apache.org/licenses/LICENSE-2.0. Unless required by applicable law or
+agreed to in writing, software distributed under the License is distributed on
+an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express
+or implied. See the License for the specific language governing permissions and
+limitations under the License.
+
+"Caveman" is a trademark of Julius Brussee; it is used here only to name the
+upstream project (see TRADEMARKS.md in the upstream repository).
+
+The upstream repository's NOTICE file follows.
+
+Caveman
+Copyright 2026 Julius Brussee
+
+Before Caveman 3.0.0, the parts of this repository outside the Engine-linked
+runtime were licensed under the MIT License (see LICENSING.md). Contributions
+made to those parts before 3.0.0 were received under the MIT License and remain
+available under it. Its copyright and permission notice is retained in
+LICENSE-MIT.
+
+This product includes third-party software:
+
+- engine/pixel/ is a Go port of pxpipe (https://github.com/teamchong/pxpipe),
+  used under the MIT License.
+  Copyright (c) 2026 claude-image-proxy contributors
+
+- The glyph atlases embedded in engine/pixel/assets/ are rasterized from:
+  - Spleen 5x8, Copyright (c) 2018-2026, Frederic Cambus.
+    BSD 2-Clause License.
+  - GNU Unifont 16.0.04, dual-licensed under the SIL Open Font License 1.1 and
+    the GNU GPL version 2 (or later) with the GNU font-embedding exception.
+
+- browse/ links these MIT-licensed Go modules:
+  - github.com/chromedp/chromedp, Copyright (c) 2016-2025 Kenneth Shaw
+  - github.com/chromedp/cdproto, Copyright (c) 2016-2025 Kenneth Shaw
+  - github.com/chromedp/sysutil, Copyright (c) 2016-2017 Kenneth Shaw
+
+- The runtime binaries and the container image link third-party Go modules
+  under the MIT, BSD-3-Clause and Apache-2.0 licenses. Their license texts, and
+  the Go runtime's, ship with every binary release as
+  THIRD_PARTY_GO_LICENSES.tar.gz and in the image under /licenses/third_party/.
+
+- packages/cli/src/index.ts contains a port, with changes, of Qwen Code
+  0.22.3's MCP server and permission-rule matchers and its tool-name
+  normalization (https://github.com/QwenLM/qwen-code), used under the Apache
+  License, Version 2.0.
+  Copyright 2025 Google LLC
+  Copyright 2025 Qwen
+
+- The @caveman-ai/cli package bundles MIT-licensed npm packages
+  (@clack/prompts, @clack/core, sisteransi, fast-string-width,
+  fast-string-truncated-width, fast-wrap-ansi); see packages/cli/NOTICE.
+
+- extension/fonts/ holds the Geist and Geist Mono fonts,
+  Copyright (c) 2023 Vercel, in collaboration with basement.studio,
+  under the SIL Open Font License 1.1.
+
+Full license texts: engine/pixel/NOTICE, engine/pixel/assets/SPLEEN_LICENSE.txt,
+engine/pixel/assets/UNIFONT_LICENSE.txt, browse/NOTICE, packages/cli/NOTICE, and
+extension/fonts/GEIST_LICENSE.txt.
+
+==============================================================================
+skills/caveman-commit/SKILL.md
+==============================================================================
+
+"caveman-commit" (skills/caveman-commit/) is a verbatim, unmodified copy of the "caveman-commit" skill
+folder of JuliusBrussee/caveman (https://github.com/JuliusBrussee/caveman), path skills/caveman-commit, commit
+d262ab3882952a59312ff3537cd86d894523c5ab. Copyright 2026 Julius Brussee.
+
+The original is distributed under this licence:
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+these files except in compliance with the License. A copy of the License is in
+this repository at LICENSES/Apache-2.0.txt and at
+http://www.apache.org/licenses/LICENSE-2.0. Unless required by applicable law or
+agreed to in writing, software distributed under the License is distributed on
+an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express
+or implied. See the License for the specific language governing permissions and
+limitations under the License.
+
+"Caveman" is a trademark of Julius Brussee; it is used here only to name the
+upstream project (see TRADEMARKS.md in the upstream repository).
+
+The upstream repository's NOTICE file follows.
+
+Caveman
+Copyright 2026 Julius Brussee
+
+Before Caveman 3.0.0, the parts of this repository outside the Engine-linked
+runtime were licensed under the MIT License (see LICENSING.md). Contributions
+made to those parts before 3.0.0 were received under the MIT License and remain
+available under it. Its copyright and permission notice is retained in
+LICENSE-MIT.
+
+This product includes third-party software:
+
+- engine/pixel/ is a Go port of pxpipe (https://github.com/teamchong/pxpipe),
+  used under the MIT License.
+  Copyright (c) 2026 claude-image-proxy contributors
+
+- The glyph atlases embedded in engine/pixel/assets/ are rasterized from:
+  - Spleen 5x8, Copyright (c) 2018-2026, Frederic Cambus.
+    BSD 2-Clause License.
+  - GNU Unifont 16.0.04, dual-licensed under the SIL Open Font License 1.1 and
+    the GNU GPL version 2 (or later) with the GNU font-embedding exception.
+
+- browse/ links these MIT-licensed Go modules:
+  - github.com/chromedp/chromedp, Copyright (c) 2016-2025 Kenneth Shaw
+  - github.com/chromedp/cdproto, Copyright (c) 2016-2025 Kenneth Shaw
+  - github.com/chromedp/sysutil, Copyright (c) 2016-2017 Kenneth Shaw
+
+- The runtime binaries and the container image link third-party Go modules
+  under the MIT, BSD-3-Clause and Apache-2.0 licenses. Their license texts, and
+  the Go runtime's, ship with every binary release as
+  THIRD_PARTY_GO_LICENSES.tar.gz and in the image under /licenses/third_party/.
+
+- packages/cli/src/index.ts contains a port, with changes, of Qwen Code
+  0.22.3's MCP server and permission-rule matchers and its tool-name
+  normalization (https://github.com/QwenLM/qwen-code), used under the Apache
+  License, Version 2.0.
+  Copyright 2025 Google LLC
+  Copyright 2025 Qwen
+
+- The @caveman-ai/cli package bundles MIT-licensed npm packages
+  (@clack/prompts, @clack/core, sisteransi, fast-string-width,
+  fast-string-truncated-width, fast-wrap-ansi); see packages/cli/NOTICE.
+
+- extension/fonts/ holds the Geist and Geist Mono fonts,
+  Copyright (c) 2023 Vercel, in collaboration with basement.studio,
+  under the SIL Open Font License 1.1.
+
+Full license texts: engine/pixel/NOTICE, engine/pixel/assets/SPLEEN_LICENSE.txt,
+engine/pixel/assets/UNIFONT_LICENSE.txt, browse/NOTICE, packages/cli/NOTICE, and
+extension/fonts/GEIST_LICENSE.txt.
+
+==============================================================================
+skills/caveman-help/SKILL.md
+==============================================================================
+
+"caveman-help" (skills/caveman-help/) is a verbatim, unmodified copy of the "caveman-help" skill
+folder of JuliusBrussee/caveman (https://github.com/JuliusBrussee/caveman), path skills/caveman-help, commit
+d262ab3882952a59312ff3537cd86d894523c5ab. Copyright 2026 Julius Brussee.
+
+The original is distributed under this licence:
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+these files except in compliance with the License. A copy of the License is in
+this repository at LICENSES/Apache-2.0.txt and at
+http://www.apache.org/licenses/LICENSE-2.0. Unless required by applicable law or
+agreed to in writing, software distributed under the License is distributed on
+an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express
+or implied. See the License for the specific language governing permissions and
+limitations under the License.
+
+"Caveman" is a trademark of Julius Brussee; it is used here only to name the
+upstream project (see TRADEMARKS.md in the upstream repository).
+
+The upstream repository's NOTICE file follows.
+
+Caveman
+Copyright 2026 Julius Brussee
+
+Before Caveman 3.0.0, the parts of this repository outside the Engine-linked
+runtime were licensed under the MIT License (see LICENSING.md). Contributions
+made to those parts before 3.0.0 were received under the MIT License and remain
+available under it. Its copyright and permission notice is retained in
+LICENSE-MIT.
+
+This product includes third-party software:
+
+- engine/pixel/ is a Go port of pxpipe (https://github.com/teamchong/pxpipe),
+  used under the MIT License.
+  Copyright (c) 2026 claude-image-proxy contributors
+
+- The glyph atlases embedded in engine/pixel/assets/ are rasterized from:
+  - Spleen 5x8, Copyright (c) 2018-2026, Frederic Cambus.
+    BSD 2-Clause License.
+  - GNU Unifont 16.0.04, dual-licensed under the SIL Open Font License 1.1 and
+    the GNU GPL version 2 (or later) with the GNU font-embedding exception.
+
+- browse/ links these MIT-licensed Go modules:
+  - github.com/chromedp/chromedp, Copyright (c) 2016-2025 Kenneth Shaw
+  - github.com/chromedp/cdproto, Copyright (c) 2016-2025 Kenneth Shaw
+  - github.com/chromedp/sysutil, Copyright (c) 2016-2017 Kenneth Shaw
+
+- The runtime binaries and the container image link third-party Go modules
+  under the MIT, BSD-3-Clause and Apache-2.0 licenses. Their license texts, and
+  the Go runtime's, ship with every binary release as
+  THIRD_PARTY_GO_LICENSES.tar.gz and in the image under /licenses/third_party/.
+
+- packages/cli/src/index.ts contains a port, with changes, of Qwen Code
+  0.22.3's MCP server and permission-rule matchers and its tool-name
+  normalization (https://github.com/QwenLM/qwen-code), used under the Apache
+  License, Version 2.0.
+  Copyright 2025 Google LLC
+  Copyright 2025 Qwen
+
+- The @caveman-ai/cli package bundles MIT-licensed npm packages
+  (@clack/prompts, @clack/core, sisteransi, fast-string-width,
+  fast-string-truncated-width, fast-wrap-ansi); see packages/cli/NOTICE.
+
+- extension/fonts/ holds the Geist and Geist Mono fonts,
+  Copyright (c) 2023 Vercel, in collaboration with basement.studio,
+  under the SIL Open Font License 1.1.
+
+Full license texts: engine/pixel/NOTICE, engine/pixel/assets/SPLEEN_LICENSE.txt,
+engine/pixel/assets/UNIFONT_LICENSE.txt, browse/NOTICE, packages/cli/NOTICE, and
+extension/fonts/GEIST_LICENSE.txt.
+
+==============================================================================
+skills/caveman-review/SKILL.md
+==============================================================================
+
+"caveman-review" (skills/caveman-review/) is a verbatim, unmodified copy of the "caveman-review" skill
+folder of JuliusBrussee/caveman (https://github.com/JuliusBrussee/caveman), path skills/caveman-review, commit
+d262ab3882952a59312ff3537cd86d894523c5ab. Copyright 2026 Julius Brussee.
+
+The original is distributed under this licence:
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+these files except in compliance with the License. A copy of the License is in
+this repository at LICENSES/Apache-2.0.txt and at
+http://www.apache.org/licenses/LICENSE-2.0. Unless required by applicable law or
+agreed to in writing, software distributed under the License is distributed on
+an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express
+or implied. See the License for the specific language governing permissions and
+limitations under the License.
+
+"Caveman" is a trademark of Julius Brussee; it is used here only to name the
+upstream project (see TRADEMARKS.md in the upstream repository).
+
+The upstream repository's NOTICE file follows.
+
+Caveman
+Copyright 2026 Julius Brussee
+
+Before Caveman 3.0.0, the parts of this repository outside the Engine-linked
+runtime were licensed under the MIT License (see LICENSING.md). Contributions
+made to those parts before 3.0.0 were received under the MIT License and remain
+available under it. Its copyright and permission notice is retained in
+LICENSE-MIT.
+
+This product includes third-party software:
+
+- engine/pixel/ is a Go port of pxpipe (https://github.com/teamchong/pxpipe),
+  used under the MIT License.
+  Copyright (c) 2026 claude-image-proxy contributors
+
+- The glyph atlases embedded in engine/pixel/assets/ are rasterized from:
+  - Spleen 5x8, Copyright (c) 2018-2026, Frederic Cambus.
+    BSD 2-Clause License.
+  - GNU Unifont 16.0.04, dual-licensed under the SIL Open Font License 1.1 and
+    the GNU GPL version 2 (or later) with the GNU font-embedding exception.
+
+- browse/ links these MIT-licensed Go modules:
+  - github.com/chromedp/chromedp, Copyright (c) 2016-2025 Kenneth Shaw
+  - github.com/chromedp/cdproto, Copyright (c) 2016-2025 Kenneth Shaw
+  - github.com/chromedp/sysutil, Copyright (c) 2016-2017 Kenneth Shaw
+
+- The runtime binaries and the container image link third-party Go modules
+  under the MIT, BSD-3-Clause and Apache-2.0 licenses. Their license texts, and
+  the Go runtime's, ship with every binary release as
+  THIRD_PARTY_GO_LICENSES.tar.gz and in the image under /licenses/third_party/.
+
+- packages/cli/src/index.ts contains a port, with changes, of Qwen Code
+  0.22.3's MCP server and permission-rule matchers and its tool-name
+  normalization (https://github.com/QwenLM/qwen-code), used under the Apache
+  License, Version 2.0.
+  Copyright 2025 Google LLC
+  Copyright 2025 Qwen
+
+- The @caveman-ai/cli package bundles MIT-licensed npm packages
+  (@clack/prompts, @clack/core, sisteransi, fast-string-width,
+  fast-string-truncated-width, fast-wrap-ansi); see packages/cli/NOTICE.
+
+- extension/fonts/ holds the Geist and Geist Mono fonts,
+  Copyright (c) 2023 Vercel, in collaboration with basement.studio,
+  under the SIL Open Font License 1.1.
+
+Full license texts: engine/pixel/NOTICE, engine/pixel/assets/SPLEEN_LICENSE.txt,
+engine/pixel/assets/UNIFONT_LICENSE.txt, browse/NOTICE, packages/cli/NOTICE, and
+extension/fonts/GEIST_LICENSE.txt.
+
+==============================================================================
+skills/diagnosing-superpowers/SKILL.md
+==============================================================================
+
+"diagnosing-superpowers" (skills/diagnosing-superpowers/) is a verbatim, unmodified copy of the "diagnosing-superpowers" skill
+folder of obra/superpowers (https://github.com/obra/superpowers), path skills/diagnosing-superpowers, commit
+bb92a77741419a4ab5f06e711a283343f1ada0c3. Copyright (c) 2025 Jesse Vincent.
+
+The original is distributed under this licence:
+
+MIT License
+
+Copyright (c) 2025 Jesse Vincent
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+skills/diagram-design/SKILL.md
+==============================================================================
+
+"diagram-design" (skills/diagram-design/) is a verbatim, unmodified copy of the "diagram-design" skill
+folder of cathrynlavery/diagram-design (https://github.com/cathrynlavery/diagram-design), path skills/diagram-design, commit
+11b08eade8049c441ed3df1895e3b527c26c0fbe. Copyright (c) 2025 Cathryn Lavery.
+
+The original is distributed under this licence:
+
+MIT License
+
+Copyright (c) 2025 Cathryn Lavery
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+skills/dispatching-parallel-agents/SKILL.md
+==============================================================================
+
+"dispatching-parallel-agents" (skills/dispatching-parallel-agents/) is a verbatim, unmodified copy of the "dispatching-parallel-agents" skill
+folder of obra/superpowers (https://github.com/obra/superpowers), path skills/dispatching-parallel-agents, commit
+bb92a77741419a4ab5f06e711a283343f1ada0c3. Copyright (c) 2025 Jesse Vincent.
+
+The original is distributed under this licence:
+
+MIT License
+
+Copyright (c) 2025 Jesse Vincent
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+skills/executing-plans/SKILL.md
+==============================================================================
+
+"executing-plans" (skills/executing-plans/) is a verbatim, unmodified copy of the "executing-plans" skill
+folder of obra/superpowers (https://github.com/obra/superpowers), path skills/executing-plans, commit
+bb92a77741419a4ab5f06e711a283343f1ada0c3. Copyright (c) 2025 Jesse Vincent.
+
+The original is distributed under this licence:
+
+MIT License
+
+Copyright (c) 2025 Jesse Vincent
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+skills/finishing-a-development-branch/SKILL.md
+==============================================================================
+
+"finishing-a-development-branch" (skills/finishing-a-development-branch/) is a verbatim, unmodified copy of the "finishing-a-development-branch" skill
+folder of obra/superpowers (https://github.com/obra/superpowers), path skills/finishing-a-development-branch, commit
+bb92a77741419a4ab5f06e711a283343f1ada0c3. Copyright (c) 2025 Jesse Vincent.
+
+The original is distributed under this licence:
+
+MIT License
+
+Copyright (c) 2025 Jesse Vincent
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+skills/investigate-first/SKILL.md
+==============================================================================
+
+"investigate-first" (skills/investigate-first/) is a verbatim, unmodified copy of the "investigate-first" skill
+folder of JuliusBrussee/caveman (https://github.com/JuliusBrussee/caveman), path skills/investigate-first, commit
+d262ab3882952a59312ff3537cd86d894523c5ab. Copyright 2026 Julius Brussee.
+
+The original is distributed under this licence:
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+these files except in compliance with the License. A copy of the License is in
+this repository at LICENSES/Apache-2.0.txt and at
+http://www.apache.org/licenses/LICENSE-2.0. Unless required by applicable law or
+agreed to in writing, software distributed under the License is distributed on
+an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express
+or implied. See the License for the specific language governing permissions and
+limitations under the License.
+
+"Caveman" is a trademark of Julius Brussee; it is used here only to name the
+upstream project (see TRADEMARKS.md in the upstream repository).
+
+The upstream repository's NOTICE file follows.
+
+Caveman
+Copyright 2026 Julius Brussee
+
+Before Caveman 3.0.0, the parts of this repository outside the Engine-linked
+runtime were licensed under the MIT License (see LICENSING.md). Contributions
+made to those parts before 3.0.0 were received under the MIT License and remain
+available under it. Its copyright and permission notice is retained in
+LICENSE-MIT.
+
+This product includes third-party software:
+
+- engine/pixel/ is a Go port of pxpipe (https://github.com/teamchong/pxpipe),
+  used under the MIT License.
+  Copyright (c) 2026 claude-image-proxy contributors
+
+- The glyph atlases embedded in engine/pixel/assets/ are rasterized from:
+  - Spleen 5x8, Copyright (c) 2018-2026, Frederic Cambus.
+    BSD 2-Clause License.
+  - GNU Unifont 16.0.04, dual-licensed under the SIL Open Font License 1.1 and
+    the GNU GPL version 2 (or later) with the GNU font-embedding exception.
+
+- browse/ links these MIT-licensed Go modules:
+  - github.com/chromedp/chromedp, Copyright (c) 2016-2025 Kenneth Shaw
+  - github.com/chromedp/cdproto, Copyright (c) 2016-2025 Kenneth Shaw
+  - github.com/chromedp/sysutil, Copyright (c) 2016-2017 Kenneth Shaw
+
+- The runtime binaries and the container image link third-party Go modules
+  under the MIT, BSD-3-Clause and Apache-2.0 licenses. Their license texts, and
+  the Go runtime's, ship with every binary release as
+  THIRD_PARTY_GO_LICENSES.tar.gz and in the image under /licenses/third_party/.
+
+- packages/cli/src/index.ts contains a port, with changes, of Qwen Code
+  0.22.3's MCP server and permission-rule matchers and its tool-name
+  normalization (https://github.com/QwenLM/qwen-code), used under the Apache
+  License, Version 2.0.
+  Copyright 2025 Google LLC
+  Copyright 2025 Qwen
+
+- The @caveman-ai/cli package bundles MIT-licensed npm packages
+  (@clack/prompts, @clack/core, sisteransi, fast-string-width,
+  fast-string-truncated-width, fast-wrap-ansi); see packages/cli/NOTICE.
+
+- extension/fonts/ holds the Geist and Geist Mono fonts,
+  Copyright (c) 2023 Vercel, in collaboration with basement.studio,
+  under the SIL Open Font License 1.1.
+
+Full license texts: engine/pixel/NOTICE, engine/pixel/assets/SPLEEN_LICENSE.txt,
+engine/pixel/assets/UNIFONT_LICENSE.txt, browse/NOTICE, packages/cli/NOTICE, and
+extension/fonts/GEIST_LICENSE.txt.
+
+==============================================================================
+skills/lean-build/SKILL.md
+==============================================================================
+
+"lean-build" (skills/lean-build/) is a verbatim, unmodified copy of the "lean-build" skill
+folder of JuliusBrussee/caveman (https://github.com/JuliusBrussee/caveman), path skills/lean-build, commit
+d262ab3882952a59312ff3537cd86d894523c5ab. Copyright 2026 Julius Brussee.
+
+The original is distributed under this licence:
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+these files except in compliance with the License. A copy of the License is in
+this repository at LICENSES/Apache-2.0.txt and at
+http://www.apache.org/licenses/LICENSE-2.0. Unless required by applicable law or
+agreed to in writing, software distributed under the License is distributed on
+an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express
+or implied. See the License for the specific language governing permissions and
+limitations under the License.
+
+"Caveman" is a trademark of Julius Brussee; it is used here only to name the
+upstream project (see TRADEMARKS.md in the upstream repository).
+
+The upstream repository's NOTICE file follows.
+
+Caveman
+Copyright 2026 Julius Brussee
+
+Before Caveman 3.0.0, the parts of this repository outside the Engine-linked
+runtime were licensed under the MIT License (see LICENSING.md). Contributions
+made to those parts before 3.0.0 were received under the MIT License and remain
+available under it. Its copyright and permission notice is retained in
+LICENSE-MIT.
+
+This product includes third-party software:
+
+- engine/pixel/ is a Go port of pxpipe (https://github.com/teamchong/pxpipe),
+  used under the MIT License.
+  Copyright (c) 2026 claude-image-proxy contributors
+
+- The glyph atlases embedded in engine/pixel/assets/ are rasterized from:
+  - Spleen 5x8, Copyright (c) 2018-2026, Frederic Cambus.
+    BSD 2-Clause License.
+  - GNU Unifont 16.0.04, dual-licensed under the SIL Open Font License 1.1 and
+    the GNU GPL version 2 (or later) with the GNU font-embedding exception.
+
+- browse/ links these MIT-licensed Go modules:
+  - github.com/chromedp/chromedp, Copyright (c) 2016-2025 Kenneth Shaw
+  - github.com/chromedp/cdproto, Copyright (c) 2016-2025 Kenneth Shaw
+  - github.com/chromedp/sysutil, Copyright (c) 2016-2017 Kenneth Shaw
+
+- The runtime binaries and the container image link third-party Go modules
+  under the MIT, BSD-3-Clause and Apache-2.0 licenses. Their license texts, and
+  the Go runtime's, ship with every binary release as
+  THIRD_PARTY_GO_LICENSES.tar.gz and in the image under /licenses/third_party/.
+
+- packages/cli/src/index.ts contains a port, with changes, of Qwen Code
+  0.22.3's MCP server and permission-rule matchers and its tool-name
+  normalization (https://github.com/QwenLM/qwen-code), used under the Apache
+  License, Version 2.0.
+  Copyright 2025 Google LLC
+  Copyright 2025 Qwen
+
+- The @caveman-ai/cli package bundles MIT-licensed npm packages
+  (@clack/prompts, @clack/core, sisteransi, fast-string-width,
+  fast-string-truncated-width, fast-wrap-ansi); see packages/cli/NOTICE.
+
+- extension/fonts/ holds the Geist and Geist Mono fonts,
+  Copyright (c) 2023 Vercel, in collaboration with basement.studio,
+  under the SIL Open Font License 1.1.
+
+Full license texts: engine/pixel/NOTICE, engine/pixel/assets/SPLEEN_LICENSE.txt,
+engine/pixel/assets/UNIFONT_LICENSE.txt, browse/NOTICE, packages/cli/NOTICE, and
+extension/fonts/GEIST_LICENSE.txt.
+
+==============================================================================
+skills/megacave/SKILL.md
+==============================================================================
+
+"megacave" (skills/megacave/) is a verbatim, unmodified copy of the "megacave" skill
+folder of JuliusBrussee/caveman (https://github.com/JuliusBrussee/caveman), path skills/megacave, commit
+d262ab3882952a59312ff3537cd86d894523c5ab. Copyright 2026 Julius Brussee.
+
+The original is distributed under this licence:
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+these files except in compliance with the License. A copy of the License is in
+this repository at LICENSES/Apache-2.0.txt and at
+http://www.apache.org/licenses/LICENSE-2.0. Unless required by applicable law or
+agreed to in writing, software distributed under the License is distributed on
+an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express
+or implied. See the License for the specific language governing permissions and
+limitations under the License.
+
+"Caveman" is a trademark of Julius Brussee; it is used here only to name the
+upstream project (see TRADEMARKS.md in the upstream repository).
+
+The upstream repository's NOTICE file follows.
+
+Caveman
+Copyright 2026 Julius Brussee
+
+Before Caveman 3.0.0, the parts of this repository outside the Engine-linked
+runtime were licensed under the MIT License (see LICENSING.md). Contributions
+made to those parts before 3.0.0 were received under the MIT License and remain
+available under it. Its copyright and permission notice is retained in
+LICENSE-MIT.
+
+This product includes third-party software:
+
+- engine/pixel/ is a Go port of pxpipe (https://github.com/teamchong/pxpipe),
+  used under the MIT License.
+  Copyright (c) 2026 claude-image-proxy contributors
+
+- The glyph atlases embedded in engine/pixel/assets/ are rasterized from:
+  - Spleen 5x8, Copyright (c) 2018-2026, Frederic Cambus.
+    BSD 2-Clause License.
+  - GNU Unifont 16.0.04, dual-licensed under the SIL Open Font License 1.1 and
+    the GNU GPL version 2 (or later) with the GNU font-embedding exception.
+
+- browse/ links these MIT-licensed Go modules:
+  - github.com/chromedp/chromedp, Copyright (c) 2016-2025 Kenneth Shaw
+  - github.com/chromedp/cdproto, Copyright (c) 2016-2025 Kenneth Shaw
+  - github.com/chromedp/sysutil, Copyright (c) 2016-2017 Kenneth Shaw
+
+- The runtime binaries and the container image link third-party Go modules
+  under the MIT, BSD-3-Clause and Apache-2.0 licenses. Their license texts, and
+  the Go runtime's, ship with every binary release as
+  THIRD_PARTY_GO_LICENSES.tar.gz and in the image under /licenses/third_party/.
+
+- packages/cli/src/index.ts contains a port, with changes, of Qwen Code
+  0.22.3's MCP server and permission-rule matchers and its tool-name
+  normalization (https://github.com/QwenLM/qwen-code), used under the Apache
+  License, Version 2.0.
+  Copyright 2025 Google LLC
+  Copyright 2025 Qwen
+
+- The @caveman-ai/cli package bundles MIT-licensed npm packages
+  (@clack/prompts, @clack/core, sisteransi, fast-string-width,
+  fast-string-truncated-width, fast-wrap-ansi); see packages/cli/NOTICE.
+
+- extension/fonts/ holds the Geist and Geist Mono fonts,
+  Copyright (c) 2023 Vercel, in collaboration with basement.studio,
+  under the SIL Open Font License 1.1.
+
+Full license texts: engine/pixel/NOTICE, engine/pixel/assets/SPLEEN_LICENSE.txt,
+engine/pixel/assets/UNIFONT_LICENSE.txt, browse/NOTICE, packages/cli/NOTICE, and
+extension/fonts/GEIST_LICENSE.txt.
+
+==============================================================================
+skills/migration/SKILL.md
+==============================================================================
+
+"migration" (skills/migration/) is a verbatim, unmodified copy of the "migration" skill
+folder of JuliusBrussee/caveman (https://github.com/JuliusBrussee/caveman), path skills/migration, commit
+d262ab3882952a59312ff3537cd86d894523c5ab. Copyright 2026 Julius Brussee.
+
+The original is distributed under this licence:
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+these files except in compliance with the License. A copy of the License is in
+this repository at LICENSES/Apache-2.0.txt and at
+http://www.apache.org/licenses/LICENSE-2.0. Unless required by applicable law or
+agreed to in writing, software distributed under the License is distributed on
+an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express
+or implied. See the License for the specific language governing permissions and
+limitations under the License.
+
+"Caveman" is a trademark of Julius Brussee; it is used here only to name the
+upstream project (see TRADEMARKS.md in the upstream repository).
+
+The upstream repository's NOTICE file follows.
+
+Caveman
+Copyright 2026 Julius Brussee
+
+Before Caveman 3.0.0, the parts of this repository outside the Engine-linked
+runtime were licensed under the MIT License (see LICENSING.md). Contributions
+made to those parts before 3.0.0 were received under the MIT License and remain
+available under it. Its copyright and permission notice is retained in
+LICENSE-MIT.
+
+This product includes third-party software:
+
+- engine/pixel/ is a Go port of pxpipe (https://github.com/teamchong/pxpipe),
+  used under the MIT License.
+  Copyright (c) 2026 claude-image-proxy contributors
+
+- The glyph atlases embedded in engine/pixel/assets/ are rasterized from:
+  - Spleen 5x8, Copyright (c) 2018-2026, Frederic Cambus.
+    BSD 2-Clause License.
+  - GNU Unifont 16.0.04, dual-licensed under the SIL Open Font License 1.1 and
+    the GNU GPL version 2 (or later) with the GNU font-embedding exception.
+
+- browse/ links these MIT-licensed Go modules:
+  - github.com/chromedp/chromedp, Copyright (c) 2016-2025 Kenneth Shaw
+  - github.com/chromedp/cdproto, Copyright (c) 2016-2025 Kenneth Shaw
+  - github.com/chromedp/sysutil, Copyright (c) 2016-2017 Kenneth Shaw
+
+- The runtime binaries and the container image link third-party Go modules
+  under the MIT, BSD-3-Clause and Apache-2.0 licenses. Their license texts, and
+  the Go runtime's, ship with every binary release as
+  THIRD_PARTY_GO_LICENSES.tar.gz and in the image under /licenses/third_party/.
+
+- packages/cli/src/index.ts contains a port, with changes, of Qwen Code
+  0.22.3's MCP server and permission-rule matchers and its tool-name
+  normalization (https://github.com/QwenLM/qwen-code), used under the Apache
+  License, Version 2.0.
+  Copyright 2025 Google LLC
+  Copyright 2025 Qwen
+
+- The @caveman-ai/cli package bundles MIT-licensed npm packages
+  (@clack/prompts, @clack/core, sisteransi, fast-string-width,
+  fast-string-truncated-width, fast-wrap-ansi); see packages/cli/NOTICE.
+
+- extension/fonts/ holds the Geist and Geist Mono fonts,
+  Copyright (c) 2023 Vercel, in collaboration with basement.studio,
+  under the SIL Open Font License 1.1.
+
+Full license texts: engine/pixel/NOTICE, engine/pixel/assets/SPLEEN_LICENSE.txt,
+engine/pixel/assets/UNIFONT_LICENSE.txt, browse/NOTICE, packages/cli/NOTICE, and
+extension/fonts/GEIST_LICENSE.txt.
+
+==============================================================================
+skills/ponytail/SKILL.md
+==============================================================================
+
+"ponytail" (skills/ponytail/) is a verbatim, unmodified copy of the "ponytail" skill
+folder of DietrichGebert/ponytail (https://github.com/DietrichGebert/ponytail), path skills/ponytail, commit
+2961b52fc1fe6a5a87c7a959a79512e5c2f3ffe5. Copyright (c) 2026 DietrichGebert.
+
+The original is distributed under this licence:
+
+MIT License
+
+Copyright (c) 2026 DietrichGebert
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+skills/ponytail-audit/SKILL.md
+==============================================================================
+
+"ponytail-audit" (skills/ponytail-audit/) is a verbatim, unmodified copy of the "ponytail-audit" skill
+folder of DietrichGebert/ponytail (https://github.com/DietrichGebert/ponytail), path skills/ponytail-audit, commit
+2961b52fc1fe6a5a87c7a959a79512e5c2f3ffe5. Copyright (c) 2026 DietrichGebert.
+
+The original is distributed under this licence:
+
+MIT License
+
+Copyright (c) 2026 DietrichGebert
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+skills/ponytail-debt/SKILL.md
+==============================================================================
+
+"ponytail-debt" (skills/ponytail-debt/) is a verbatim, unmodified copy of the "ponytail-debt" skill
+folder of DietrichGebert/ponytail (https://github.com/DietrichGebert/ponytail), path skills/ponytail-debt, commit
+2961b52fc1fe6a5a87c7a959a79512e5c2f3ffe5. Copyright (c) 2026 DietrichGebert.
+
+The original is distributed under this licence:
+
+MIT License
+
+Copyright (c) 2026 DietrichGebert
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+skills/ponytail-gain/SKILL.md
+==============================================================================
+
+"ponytail-gain" (skills/ponytail-gain/) is a verbatim, unmodified copy of the "ponytail-gain" skill
+folder of DietrichGebert/ponytail (https://github.com/DietrichGebert/ponytail), path skills/ponytail-gain, commit
+2961b52fc1fe6a5a87c7a959a79512e5c2f3ffe5. Copyright (c) 2026 DietrichGebert.
+
+The original is distributed under this licence:
+
+MIT License
+
+Copyright (c) 2026 DietrichGebert
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+skills/ponytail-help/SKILL.md
+==============================================================================
+
+"ponytail-help" (skills/ponytail-help/) is a verbatim, unmodified copy of the "ponytail-help" skill
+folder of DietrichGebert/ponytail (https://github.com/DietrichGebert/ponytail), path skills/ponytail-help, commit
+2961b52fc1fe6a5a87c7a959a79512e5c2f3ffe5. Copyright (c) 2026 DietrichGebert.
+
+The original is distributed under this licence:
+
+MIT License
+
+Copyright (c) 2026 DietrichGebert
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+skills/ponytail-review/SKILL.md
+==============================================================================
+
+"ponytail-review" (skills/ponytail-review/) is a verbatim, unmodified copy of the "ponytail-review" skill
+folder of DietrichGebert/ponytail (https://github.com/DietrichGebert/ponytail), path skills/ponytail-review, commit
+2961b52fc1fe6a5a87c7a959a79512e5c2f3ffe5. Copyright (c) 2026 DietrichGebert.
+
+The original is distributed under this licence:
+
+MIT License
+
+Copyright (c) 2026 DietrichGebert
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+skills/receiving-code-review/SKILL.md
+==============================================================================
+
+"receiving-code-review" (skills/receiving-code-review/) is a verbatim, unmodified copy of the "receiving-code-review" skill
+folder of obra/superpowers (https://github.com/obra/superpowers), path skills/receiving-code-review, commit
+bb92a77741419a4ab5f06e711a283343f1ada0c3. Copyright (c) 2025 Jesse Vincent.
+
+The original is distributed under this licence:
+
+MIT License
+
+Copyright (c) 2025 Jesse Vincent
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+skills/requesting-code-review/SKILL.md
+==============================================================================
+
+"requesting-code-review" (skills/requesting-code-review/) is a verbatim, unmodified copy of the "requesting-code-review" skill
+folder of obra/superpowers (https://github.com/obra/superpowers), path skills/requesting-code-review, commit
+bb92a77741419a4ab5f06e711a283343f1ada0c3. Copyright (c) 2025 Jesse Vincent.
+
+The original is distributed under this licence:
+
+MIT License
+
+Copyright (c) 2025 Jesse Vincent
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+skills/safe-refactor/SKILL.md
+==============================================================================
+
+"safe-refactor" (skills/safe-refactor/) is a verbatim, unmodified copy of the "safe-refactor" skill
+folder of JuliusBrussee/caveman (https://github.com/JuliusBrussee/caveman), path skills/safe-refactor, commit
+d262ab3882952a59312ff3537cd86d894523c5ab. Copyright 2026 Julius Brussee.
+
+The original is distributed under this licence:
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+these files except in compliance with the License. A copy of the License is in
+this repository at LICENSES/Apache-2.0.txt and at
+http://www.apache.org/licenses/LICENSE-2.0. Unless required by applicable law or
+agreed to in writing, software distributed under the License is distributed on
+an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express
+or implied. See the License for the specific language governing permissions and
+limitations under the License.
+
+"Caveman" is a trademark of Julius Brussee; it is used here only to name the
+upstream project (see TRADEMARKS.md in the upstream repository).
+
+The upstream repository's NOTICE file follows.
+
+Caveman
+Copyright 2026 Julius Brussee
+
+Before Caveman 3.0.0, the parts of this repository outside the Engine-linked
+runtime were licensed under the MIT License (see LICENSING.md). Contributions
+made to those parts before 3.0.0 were received under the MIT License and remain
+available under it. Its copyright and permission notice is retained in
+LICENSE-MIT.
+
+This product includes third-party software:
+
+- engine/pixel/ is a Go port of pxpipe (https://github.com/teamchong/pxpipe),
+  used under the MIT License.
+  Copyright (c) 2026 claude-image-proxy contributors
+
+- The glyph atlases embedded in engine/pixel/assets/ are rasterized from:
+  - Spleen 5x8, Copyright (c) 2018-2026, Frederic Cambus.
+    BSD 2-Clause License.
+  - GNU Unifont 16.0.04, dual-licensed under the SIL Open Font License 1.1 and
+    the GNU GPL version 2 (or later) with the GNU font-embedding exception.
+
+- browse/ links these MIT-licensed Go modules:
+  - github.com/chromedp/chromedp, Copyright (c) 2016-2025 Kenneth Shaw
+  - github.com/chromedp/cdproto, Copyright (c) 2016-2025 Kenneth Shaw
+  - github.com/chromedp/sysutil, Copyright (c) 2016-2017 Kenneth Shaw
+
+- The runtime binaries and the container image link third-party Go modules
+  under the MIT, BSD-3-Clause and Apache-2.0 licenses. Their license texts, and
+  the Go runtime's, ship with every binary release as
+  THIRD_PARTY_GO_LICENSES.tar.gz and in the image under /licenses/third_party/.
+
+- packages/cli/src/index.ts contains a port, with changes, of Qwen Code
+  0.22.3's MCP server and permission-rule matchers and its tool-name
+  normalization (https://github.com/QwenLM/qwen-code), used under the Apache
+  License, Version 2.0.
+  Copyright 2025 Google LLC
+  Copyright 2025 Qwen
+
+- The @caveman-ai/cli package bundles MIT-licensed npm packages
+  (@clack/prompts, @clack/core, sisteransi, fast-string-width,
+  fast-string-truncated-width, fast-wrap-ansi); see packages/cli/NOTICE.
+
+- extension/fonts/ holds the Geist and Geist Mono fonts,
+  Copyright (c) 2023 Vercel, in collaboration with basement.studio,
+  under the SIL Open Font License 1.1.
+
+Full license texts: engine/pixel/NOTICE, engine/pixel/assets/SPLEEN_LICENSE.txt,
+engine/pixel/assets/UNIFONT_LICENSE.txt, browse/NOTICE, packages/cli/NOTICE, and
+extension/fonts/GEIST_LICENSE.txt.
+
+==============================================================================
+skills/subagent-driven-development/SKILL.md
+==============================================================================
+
+"subagent-driven-development" (skills/subagent-driven-development/) is a verbatim, unmodified copy of the "subagent-driven-development" skill
+folder of obra/superpowers (https://github.com/obra/superpowers), path skills/subagent-driven-development, commit
+bb92a77741419a4ab5f06e711a283343f1ada0c3. Copyright (c) 2025 Jesse Vincent.
+
+The original is distributed under this licence:
+
+MIT License
+
+Copyright (c) 2025 Jesse Vincent
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+skills/surgical-patch/SKILL.md
+==============================================================================
+
+"surgical-patch" (skills/surgical-patch/) is a verbatim, unmodified copy of the "surgical-patch" skill
+folder of JuliusBrussee/caveman (https://github.com/JuliusBrussee/caveman), path skills/surgical-patch, commit
+d262ab3882952a59312ff3537cd86d894523c5ab. Copyright 2026 Julius Brussee.
+
+The original is distributed under this licence:
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+these files except in compliance with the License. A copy of the License is in
+this repository at LICENSES/Apache-2.0.txt and at
+http://www.apache.org/licenses/LICENSE-2.0. Unless required by applicable law or
+agreed to in writing, software distributed under the License is distributed on
+an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express
+or implied. See the License for the specific language governing permissions and
+limitations under the License.
+
+"Caveman" is a trademark of Julius Brussee; it is used here only to name the
+upstream project (see TRADEMARKS.md in the upstream repository).
+
+The upstream repository's NOTICE file follows.
+
+Caveman
+Copyright 2026 Julius Brussee
+
+Before Caveman 3.0.0, the parts of this repository outside the Engine-linked
+runtime were licensed under the MIT License (see LICENSING.md). Contributions
+made to those parts before 3.0.0 were received under the MIT License and remain
+available under it. Its copyright and permission notice is retained in
+LICENSE-MIT.
+
+This product includes third-party software:
+
+- engine/pixel/ is a Go port of pxpipe (https://github.com/teamchong/pxpipe),
+  used under the MIT License.
+  Copyright (c) 2026 claude-image-proxy contributors
+
+- The glyph atlases embedded in engine/pixel/assets/ are rasterized from:
+  - Spleen 5x8, Copyright (c) 2018-2026, Frederic Cambus.
+    BSD 2-Clause License.
+  - GNU Unifont 16.0.04, dual-licensed under the SIL Open Font License 1.1 and
+    the GNU GPL version 2 (or later) with the GNU font-embedding exception.
+
+- browse/ links these MIT-licensed Go modules:
+  - github.com/chromedp/chromedp, Copyright (c) 2016-2025 Kenneth Shaw
+  - github.com/chromedp/cdproto, Copyright (c) 2016-2025 Kenneth Shaw
+  - github.com/chromedp/sysutil, Copyright (c) 2016-2017 Kenneth Shaw
+
+- The runtime binaries and the container image link third-party Go modules
+  under the MIT, BSD-3-Clause and Apache-2.0 licenses. Their license texts, and
+  the Go runtime's, ship with every binary release as
+  THIRD_PARTY_GO_LICENSES.tar.gz and in the image under /licenses/third_party/.
+
+- packages/cli/src/index.ts contains a port, with changes, of Qwen Code
+  0.22.3's MCP server and permission-rule matchers and its tool-name
+  normalization (https://github.com/QwenLM/qwen-code), used under the Apache
+  License, Version 2.0.
+  Copyright 2025 Google LLC
+  Copyright 2025 Qwen
+
+- The @caveman-ai/cli package bundles MIT-licensed npm packages
+  (@clack/prompts, @clack/core, sisteransi, fast-string-width,
+  fast-string-truncated-width, fast-wrap-ansi); see packages/cli/NOTICE.
+
+- extension/fonts/ holds the Geist and Geist Mono fonts,
+  Copyright (c) 2023 Vercel, in collaboration with basement.studio,
+  under the SIL Open Font License 1.1.
+
+Full license texts: engine/pixel/NOTICE, engine/pixel/assets/SPLEEN_LICENSE.txt,
+engine/pixel/assets/UNIFONT_LICENSE.txt, browse/NOTICE, packages/cli/NOTICE, and
+extension/fonts/GEIST_LICENSE.txt.
+
+==============================================================================
+skills/systematic-debugging/SKILL.md
+==============================================================================
+
+"systematic-debugging" (skills/systematic-debugging/) is a verbatim, unmodified copy of the "systematic-debugging" skill
+folder of obra/superpowers (https://github.com/obra/superpowers), path skills/systematic-debugging, commit
+bb92a77741419a4ab5f06e711a283343f1ada0c3. Copyright (c) 2025 Jesse Vincent.
+
+The original is distributed under this licence:
+
+MIT License
+
+Copyright (c) 2025 Jesse Vincent
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+skills/test-driven-development/SKILL.md
+==============================================================================
+
+"test-driven-development" (skills/test-driven-development/) is a verbatim, unmodified copy of the "test-driven-development" skill
+folder of obra/superpowers (https://github.com/obra/superpowers), path skills/test-driven-development, commit
+bb92a77741419a4ab5f06e711a283343f1ada0c3. Copyright (c) 2025 Jesse Vincent.
+
+The original is distributed under this licence:
+
+MIT License
+
+Copyright (c) 2025 Jesse Vincent
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+skills/ultracave/SKILL.md
+==============================================================================
+
+"ultracave" (skills/ultracave/) is a verbatim, unmodified copy of the "ultracave" skill
+folder of JuliusBrussee/caveman (https://github.com/JuliusBrussee/caveman), path skills/ultracave, commit
+d262ab3882952a59312ff3537cd86d894523c5ab. Copyright 2026 Julius Brussee.
+
+The original is distributed under this licence:
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+these files except in compliance with the License. A copy of the License is in
+this repository at LICENSES/Apache-2.0.txt and at
+http://www.apache.org/licenses/LICENSE-2.0. Unless required by applicable law or
+agreed to in writing, software distributed under the License is distributed on
+an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express
+or implied. See the License for the specific language governing permissions and
+limitations under the License.
+
+"Caveman" is a trademark of Julius Brussee; it is used here only to name the
+upstream project (see TRADEMARKS.md in the upstream repository).
+
+The upstream repository's NOTICE file follows.
+
+Caveman
+Copyright 2026 Julius Brussee
+
+Before Caveman 3.0.0, the parts of this repository outside the Engine-linked
+runtime were licensed under the MIT License (see LICENSING.md). Contributions
+made to those parts before 3.0.0 were received under the MIT License and remain
+available under it. Its copyright and permission notice is retained in
+LICENSE-MIT.
+
+This product includes third-party software:
+
+- engine/pixel/ is a Go port of pxpipe (https://github.com/teamchong/pxpipe),
+  used under the MIT License.
+  Copyright (c) 2026 claude-image-proxy contributors
+
+- The glyph atlases embedded in engine/pixel/assets/ are rasterized from:
+  - Spleen 5x8, Copyright (c) 2018-2026, Frederic Cambus.
+    BSD 2-Clause License.
+  - GNU Unifont 16.0.04, dual-licensed under the SIL Open Font License 1.1 and
+    the GNU GPL version 2 (or later) with the GNU font-embedding exception.
+
+- browse/ links these MIT-licensed Go modules:
+  - github.com/chromedp/chromedp, Copyright (c) 2016-2025 Kenneth Shaw
+  - github.com/chromedp/cdproto, Copyright (c) 2016-2025 Kenneth Shaw
+  - github.com/chromedp/sysutil, Copyright (c) 2016-2017 Kenneth Shaw
+
+- The runtime binaries and the container image link third-party Go modules
+  under the MIT, BSD-3-Clause and Apache-2.0 licenses. Their license texts, and
+  the Go runtime's, ship with every binary release as
+  THIRD_PARTY_GO_LICENSES.tar.gz and in the image under /licenses/third_party/.
+
+- packages/cli/src/index.ts contains a port, with changes, of Qwen Code
+  0.22.3's MCP server and permission-rule matchers and its tool-name
+  normalization (https://github.com/QwenLM/qwen-code), used under the Apache
+  License, Version 2.0.
+  Copyright 2025 Google LLC
+  Copyright 2025 Qwen
+
+- The @caveman-ai/cli package bundles MIT-licensed npm packages
+  (@clack/prompts, @clack/core, sisteransi, fast-string-width,
+  fast-string-truncated-width, fast-wrap-ansi); see packages/cli/NOTICE.
+
+- extension/fonts/ holds the Geist and Geist Mono fonts,
+  Copyright (c) 2023 Vercel, in collaboration with basement.studio,
+  under the SIL Open Font License 1.1.
+
+Full license texts: engine/pixel/NOTICE, engine/pixel/assets/SPLEEN_LICENSE.txt,
+engine/pixel/assets/UNIFONT_LICENSE.txt, browse/NOTICE, packages/cli/NOTICE, and
+extension/fonts/GEIST_LICENSE.txt.
+
+==============================================================================
+skills/using-git-worktrees/SKILL.md
+==============================================================================
+
+"using-git-worktrees" (skills/using-git-worktrees/) is a verbatim, unmodified copy of the "using-git-worktrees" skill
+folder of obra/superpowers (https://github.com/obra/superpowers), path skills/using-git-worktrees, commit
+bb92a77741419a4ab5f06e711a283343f1ada0c3. Copyright (c) 2025 Jesse Vincent.
+
+The original is distributed under this licence:
+
+MIT License
+
+Copyright (c) 2025 Jesse Vincent
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+skills/using-superpowers/SKILL.md
+==============================================================================
+
+"using-superpowers" (skills/using-superpowers/) is a verbatim, unmodified copy of the "using-superpowers" skill
+folder of obra/superpowers (https://github.com/obra/superpowers), path skills/using-superpowers, commit
+bb92a77741419a4ab5f06e711a283343f1ada0c3. Copyright (c) 2025 Jesse Vincent.
+
+The original is distributed under this licence:
+
+MIT License
+
+Copyright (c) 2025 Jesse Vincent
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+skills/verification-before-completion/SKILL.md
+==============================================================================
+
+"verification-before-completion" (skills/verification-before-completion/) is a verbatim, unmodified copy of the "verification-before-completion" skill
+folder of obra/superpowers (https://github.com/obra/superpowers), path skills/verification-before-completion, commit
+bb92a77741419a4ab5f06e711a283343f1ada0c3. Copyright (c) 2025 Jesse Vincent.
+
+The original is distributed under this licence:
+
+MIT License
+
+Copyright (c) 2025 Jesse Vincent
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+skills/verify-and-stop/SKILL.md
+==============================================================================
+
+"verify-and-stop" (skills/verify-and-stop/) is a verbatim, unmodified copy of the "verify-and-stop" skill
+folder of JuliusBrussee/caveman (https://github.com/JuliusBrussee/caveman), path skills/verify-and-stop, commit
+d262ab3882952a59312ff3537cd86d894523c5ab. Copyright 2026 Julius Brussee.
+
+The original is distributed under this licence:
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+these files except in compliance with the License. A copy of the License is in
+this repository at LICENSES/Apache-2.0.txt and at
+http://www.apache.org/licenses/LICENSE-2.0. Unless required by applicable law or
+agreed to in writing, software distributed under the License is distributed on
+an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express
+or implied. See the License for the specific language governing permissions and
+limitations under the License.
+
+"Caveman" is a trademark of Julius Brussee; it is used here only to name the
+upstream project (see TRADEMARKS.md in the upstream repository).
+
+The upstream repository's NOTICE file follows.
+
+Caveman
+Copyright 2026 Julius Brussee
+
+Before Caveman 3.0.0, the parts of this repository outside the Engine-linked
+runtime were licensed under the MIT License (see LICENSING.md). Contributions
+made to those parts before 3.0.0 were received under the MIT License and remain
+available under it. Its copyright and permission notice is retained in
+LICENSE-MIT.
+
+This product includes third-party software:
+
+- engine/pixel/ is a Go port of pxpipe (https://github.com/teamchong/pxpipe),
+  used under the MIT License.
+  Copyright (c) 2026 claude-image-proxy contributors
+
+- The glyph atlases embedded in engine/pixel/assets/ are rasterized from:
+  - Spleen 5x8, Copyright (c) 2018-2026, Frederic Cambus.
+    BSD 2-Clause License.
+  - GNU Unifont 16.0.04, dual-licensed under the SIL Open Font License 1.1 and
+    the GNU GPL version 2 (or later) with the GNU font-embedding exception.
+
+- browse/ links these MIT-licensed Go modules:
+  - github.com/chromedp/chromedp, Copyright (c) 2016-2025 Kenneth Shaw
+  - github.com/chromedp/cdproto, Copyright (c) 2016-2025 Kenneth Shaw
+  - github.com/chromedp/sysutil, Copyright (c) 2016-2017 Kenneth Shaw
+
+- The runtime binaries and the container image link third-party Go modules
+  under the MIT, BSD-3-Clause and Apache-2.0 licenses. Their license texts, and
+  the Go runtime's, ship with every binary release as
+  THIRD_PARTY_GO_LICENSES.tar.gz and in the image under /licenses/third_party/.
+
+- packages/cli/src/index.ts contains a port, with changes, of Qwen Code
+  0.22.3's MCP server and permission-rule matchers and its tool-name
+  normalization (https://github.com/QwenLM/qwen-code), used under the Apache
+  License, Version 2.0.
+  Copyright 2025 Google LLC
+  Copyright 2025 Qwen
+
+- The @caveman-ai/cli package bundles MIT-licensed npm packages
+  (@clack/prompts, @clack/core, sisteransi, fast-string-width,
+  fast-string-truncated-width, fast-wrap-ansi); see packages/cli/NOTICE.
+
+- extension/fonts/ holds the Geist and Geist Mono fonts,
+  Copyright (c) 2023 Vercel, in collaboration with basement.studio,
+  under the SIL Open Font License 1.1.
+
+Full license texts: engine/pixel/NOTICE, engine/pixel/assets/SPLEEN_LICENSE.txt,
+engine/pixel/assets/UNIFONT_LICENSE.txt, browse/NOTICE, packages/cli/NOTICE, and
+extension/fonts/GEIST_LICENSE.txt.
+
+==============================================================================
+skills/writing-plans/SKILL.md
+==============================================================================
+
+"writing-plans" (skills/writing-plans/) is a verbatim, unmodified copy of the "writing-plans" skill
+folder of obra/superpowers (https://github.com/obra/superpowers), path skills/writing-plans, commit
+bb92a77741419a4ab5f06e711a283343f1ada0c3. Copyright (c) 2025 Jesse Vincent.
+
+The original is distributed under this licence:
+
+MIT License
+
+Copyright (c) 2025 Jesse Vincent
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+skills/writing-skills/SKILL.md
+==============================================================================
+
+"writing-skills" (skills/writing-skills/) is a verbatim, unmodified copy of the "writing-skills" skill
+folder of obra/superpowers (https://github.com/obra/superpowers), path skills/writing-skills, commit
+bb92a77741419a4ab5f06e711a283343f1ada0c3. Copyright (c) 2025 Jesse Vincent.
+
+The original is distributed under this licence:
+
+MIT License
+
+Copyright (c) 2025 Jesse Vincent
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

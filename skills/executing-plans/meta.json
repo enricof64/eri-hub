@@ -1,0 +1,51 @@
+{
+  "id": "executing-plans",
+  "name": "executing-plans",
+  "description": "Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "bb92a77",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/obra/superpowers/tree/bb92a77741419a4ab5f06e711a283343f1ada0c3/skills/executing-plans",
+    "upstream_licence": "MIT",
+    "upstream_ref": "bb92a77741419a4ab5f06e711a283343f1ada0c3"
+  },
+  "authors": [
+    "Jesse Vincent (obra/superpowers)"
+  ],
+  "tags": [
+    "collection:superpowers",
+    "code"
+  ],
+  "chars": 20033,
+  "tokens": 5009,
+  "sha256": "6533298b9e001edd8a5076c7e57a7f368da613455aeb9144dc7719827af30562",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 20405,
+      "sha256": "f38e8f2ddcf079f65493adc713c1fed78421dfaf5f4dbf6b3a6b2b1d95466e71"
+    },
+    {
+      "path": "scripts/task-done",
+      "bytes": 1692,
+      "sha256": "d0d4f2397c85a4426443ea955e699ef12568b41b408ec6122d4ec2433ee3a5f6"
+    },
+    {
+      "path": "scripts/task-start",
+      "bytes": 963,
+      "sha256": "f833693c8fce3700fc9f841562d80f8015cd40f652c168a3405ac3e46947a1fe"
+    }
+  ],
+  "has_scripts": true,
+  "flags": [
+    "bundled_files",
+    "too_long_for_eri"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "megacave",
+  "name": "megacave",
+  "description": "Caveman in Classical Chinese: 文言文 register, far fewer characters, technical terms verbatim. Invoke only with /megacave or /caveman wenyan. Stays on until \"stop caveman\" or \"normal mode\".",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "d262ab3",
+  "licence": "Apache-2.0",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/JuliusBrussee/caveman/tree/d262ab3882952a59312ff3537cd86d894523c5ab/skills/megacave",
+    "upstream_licence": "Apache-2.0",
+    "upstream_ref": "d262ab3882952a59312ff3537cd86d894523c5ab"
+  },
+  "authors": [
+    "Julius Brussee (JuliusBrussee/caveman)"
+  ],
+  "tags": [
+    "collection:caveman",
+    "style"
+  ],
+  "chars": 2184,
+  "tokens": 546,
+  "sha256": "06ba29fc7e6e21651f9ca99b4db4ec4071f7a1742e9226bda2c5590c844db906",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 809,
+      "sha256": "abeda79940cf9368492e3376744b92e88d38700432b6b06da9125d98e6c25977"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 2858,
+      "sha256": "139105296c0686c1ee24610caca1db293ab84162beb0d94aa7a9ad7cbc3352bf"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "bundled_files",
+    "multiline_front_matter"
+  ]
+}

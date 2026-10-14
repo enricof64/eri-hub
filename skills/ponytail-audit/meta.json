@@ -1,0 +1,40 @@
+{
+  "id": "ponytail-audit",
+  "name": "ponytail-audit",
+  "description": "Quality audit of a whole repo: bugs, security holes, what breaks under real load, risky code without tests, slow paths, and what to delete, merge or split. Ranked, each finding explained in plain English. One-shot report, changes nothing. Use for \"audit this codebase\", \"review the whole repo\", \"find bloat\", \"what can I delete\", /ponytail-audit.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "2961b52",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/DietrichGebert/ponytail/tree/2961b52fc1fe6a5a87c7a959a79512e5c2f3ffe5/skills/ponytail-audit",
+    "upstream_licence": "MIT",
+    "upstream_ref": "2961b52fc1fe6a5a87c7a959a79512e5c2f3ffe5"
+  },
+  "authors": [
+    "DietrichGebert (DietrichGebert/ponytail)"
+  ],
+  "tags": [
+    "collection:ponytail",
+    "code"
+  ],
+  "chars": 5014,
+  "tokens": 1254,
+  "sha256": "09fa0f5db42ff3fa9293bf9af59e914dc780c772df8087ac1b129a390d537b5d",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 5417,
+      "sha256": "2b3223a02c386d1263e1b08343cb8eb3a53e444cdafb1d79e26c8ec2a8fcad28"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "multiline_front_matter"
+  ]
+}

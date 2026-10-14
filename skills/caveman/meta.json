@@ -1,0 +1,46 @@
+{
+  "id": "caveman",
+  "name": "caveman",
+  "description": "Terse caveman voice: answer first, fluff gone, every technical fact kept. Use for /caveman, \"caveman mode\", \"talk like caveman\", \"be brief\", \"less tokens\". Stays on until \"stop caveman\" or \"normal mode\".",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "d262ab3",
+  "licence": "Apache-2.0",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/JuliusBrussee/caveman/tree/d262ab3882952a59312ff3537cd86d894523c5ab/skills/caveman",
+    "upstream_licence": "Apache-2.0",
+    "upstream_ref": "d262ab3882952a59312ff3537cd86d894523c5ab"
+  },
+  "authors": [
+    "Julius Brussee (JuliusBrussee/caveman)"
+  ],
+  "tags": [
+    "collection:caveman",
+    "style"
+  ],
+  "chars": 4429,
+  "tokens": 1108,
+  "sha256": "947106a852e1e469df73556c329129aeab9b498dd8c9d14d5b0c86249b0d7527",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3030,
+      "sha256": "e8b22f37ccb204bd00cdf98c723c0df37aeda1f5863e9ad1d634f5c839d99e5d"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 4678,
+      "sha256": "415d43518f2b1a9498c15a445d4657117b129ee5e81b19454ce348439cc6672b"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "bundled_files",
+    "multiline_front_matter"
+  ]
+}

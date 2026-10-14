@@ -1,0 +1,40 @@
+{
+  "id": "ponytail",
+  "name": "ponytail",
+  "description": "Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy human understands in one read. Use on any coding task (writing, fixing, refactoring, reviewing, choosing dependencies) and when the user says \"ponytail\", \"be lazy\", \"simplest solution\", \"yagni\", or complains about over-engineering or bloat. Levels: lite, full (default), ultra.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "2961b52",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/DietrichGebert/ponytail/tree/2961b52fc1fe6a5a87c7a959a79512e5c2f3ffe5/skills/ponytail",
+    "upstream_licence": "MIT",
+    "upstream_ref": "2961b52fc1fe6a5a87c7a959a79512e5c2f3ffe5"
+  },
+  "authors": [
+    "DietrichGebert (DietrichGebert/ponytail)"
+  ],
+  "tags": [
+    "collection:ponytail",
+    "code"
+  ],
+  "chars": 3027,
+  "tokens": 757,
+  "sha256": "26a0cd68504a02b1944a2ba9c526cd551b350c17f333fe28f8c8fa4f02f577f4",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 3492,
+      "sha256": "ba68ff26239c3c3b05b2a9a47ee0d9a6b93a69639a2555ec87a5d44bffaf2f0c"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "multiline_front_matter"
+  ]
+}

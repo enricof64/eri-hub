@@ -1,0 +1,45 @@
+{
+  "id": "requesting-code-review",
+  "name": "requesting-code-review",
+  "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "bb92a77",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/obra/superpowers/tree/bb92a77741419a4ab5f06e711a283343f1ada0c3/skills/requesting-code-review",
+    "upstream_licence": "MIT",
+    "upstream_ref": "bb92a77741419a4ab5f06e711a283343f1ada0c3"
+  },
+  "authors": [
+    "Jesse Vincent (obra/superpowers)"
+  ],
+  "tags": [
+    "collection:superpowers",
+    "code"
+  ],
+  "chars": 2810,
+  "tokens": 703,
+  "sha256": "91ca825dd1d185a0e5da188357de018a3b43df3b3a6db0c4ee4a43e37b6e0842",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 2974,
+      "sha256": "2180e14a448e9410bec88e6646a2d1f0ce7fdd58de27388c1e052e929679d2bc"
+    },
+    {
+      "path": "code-reviewer.md",
+      "bytes": 6449,
+      "sha256": "82e370be6b3447523816286195571e4216ba56ba1ad6ad0e87862294c4c78dcb"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "bundled_files"
+  ]
+}

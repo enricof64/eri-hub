@@ -27,8 +27,31 @@ all for the installer.
 | [`docs-expert`](agents/docs-expert) 📚 Document expert | built-in tools only (+ your reference documents) | en, it | MIT |
 | [`eri-tarot`](agents/eri-tarot) 🔮 ERI Tarot | **a self-hosted Tarot server** (bring your own; tool server template `eri-tarot`) | en, it | MIT |
 
-Third-party skill collections under evaluation are listed in [CANDIDATES.md](CANDIDATES.md);
-none is in the hub yet.
+### Third-party skills (verbatim, mode `catalog`)
+
+Well-known skill collections, copied **verbatim**: each folder is byte-identical to upstream at a
+pinned commit (SKILL.md plus its references, scripts and assets), with the upstream licence and
+a hub `NOTICE`. They are recommended in `catalog` mode: installed but not listed in ERI's prompt,
+loaded when the person asks.
+
+| Collection | Licence | Commit | Skills |
+|---|---|---|---|
+| [obra/superpowers](https://github.com/obra/superpowers) | MIT | `bb92a77` | brainstorming, diagnosing-superpowers, dispatching-parallel-agents, executing-plans, finishing-a-development-branch, receiving-code-review, requesting-code-review, subagent-driven-development, systematic-debugging, test-driven-development, using-git-worktrees, using-superpowers, verification-before-completion, writing-plans, writing-skills |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | MIT | `2961b52` | ponytail, ponytail-audit, ponytail-debt, ponytail-gain, ponytail-help, ponytail-review |
+| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | Apache-2.0 | `d262ab3` | caveman, ultracave, megacave, caveman-commit, caveman-review, caveman-help, investigate-first, lean-build, migration, safe-refactor, surgical-patch, verify-and-stop |
+| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | MIT | `11b08ea` | diagram-design |
+
+Caveman skills that need its CLI, cloud, hooks or sub-agents (cavecrew, caveman-compress,
+caveman-discover, caveman-evidence-review, caveman-explore, caveman-learn, caveman-manage,
+caveman-optimize, caveman-setup, caveman-stats) are not included. Other collections under
+evaluation: [CANDIDATES.md](CANDIDATES.md).
+
+**ERI chat uses the text only** (the SKILL.md body); bundled `references/`, `scripts/` and
+`assets/` are never fetched or run there. **ERI Code** (the sandboxed coding agent) may use the
+bundled files, as the upstream authors designed them. Each skill's index entry says what is
+bundled (`files`, with sha256), whether it has scripts (`has_scripts`) and anything the installer
+should show (`flags`, e.g. `too_long_for_eri` when the body is over ERI's 20000-character limit:
+diagram-design, executing-plans, subagent-driven-development, writing-skills).
 
 ## Languages
 
@@ -100,6 +123,10 @@ if it is stale.
     "authors": ["…"], "tags": ["focus"],
     "chars": 1234, "tokens": 309,       // body length; tokens = ceil(chars / 4), as ERI estimates
     "sha256": "…",                      // sha256 of the SKILL.md body (front matter removed, CRLF→LF, stripped)
+    "files": [{ "path": "SKILL.md", "bytes": 1650, "sha256": "…" }],  // every file but meta.json/NOTICE
+    "has_scripts": false,               // bundled scripts/executables (ERI Code only, never run by ERI chat)
+    "flags": [],                        // too_long_for_eri, too_long_for_always, bundled_files, declares_tools,
+                                        // multiline_front_matter, shell_pipe, email, private_address, hidden_chars
     "path": "skills/adhd-focus/SKILL.md",  // base file (= variants[languages[0]])
     "variants": {
       "it": { "path": "skills/adhd-focus/SKILL.md",    "sha256": "…", "name": "…", "description": "…" },
@@ -133,8 +160,12 @@ Clients must ignore unknown keys; a breaking change bumps `version`.
 
 ## Safety model
 
-- **Skills are text, never code.** Only `SKILL.md` and its `SKILL.<lang>.md` translations (plus
-  `meta.json`, `NOTICE`, `README.md`) are allowed in a skill folder: no scripts, references or assets, and no `allowed-tools`. ERI puts
+- **Skills are text, never code — in ERI chat.** A skill written for the hub has only `SKILL.md`
+  and its `SKILL.<lang>.md` translations (plus `meta.json`, `NOTICE`, `README.md`): no scripts,
+  references or assets, and no `allowed-tools`. A **verbatim third-party** skill keeps its
+  upstream folder as is; ERI chat still reads only the SKILL.md text, the bundled files are
+  listed with their sha256 for ERI Code, and `has_scripts`/`flags` tell the installer what is
+  there. ERI puts
   non-built-in skills inside its untrusted-content wrapper: a skill guides style and method, it
   grants no tool, permission or approval.
 - **Agents ship no secrets and no hosts.** `agent.json` is exactly the Second Brain preset format
@@ -145,6 +176,9 @@ Clients must ignore unknown keys; a breaking change bumps `version`.
   `index.json` and `NOTICE` regenerated and compared, licence allow-list, source and NOTICE for
   derived items, no secrets (gitleaks over the whole history), and forbidden content — private
   domains and LAN addresses, e-mail addresses, tokens, hidden Unicode characters, piping a download into a shell.
+  In verbatim upstream files these are not refused but reported in the item's `flags`
+  (`shell_pipe`, `email`, `private_address`, `hidden_chars`) so the installer shows them; the
+  hub's own files and gitleaks still apply everywhere.
 - **Hash-pinned install.** What the person reviewed is what gets stored (see above).
 
 ## Publishing from your Second Brain
@@ -174,6 +208,9 @@ request for review.
 - **Each item keeps its own licence** (recorded in `meta.json`, the SKILL.md front matter and
   `index.json`) and its upstream attribution in a per-item `NOTICE`; the root [NOTICE](NOTICE)
   collects them (generated).
+- Apache-2.0 items keep the upstream NOTICE in theirs; the licence text is in
+  [LICENSES/Apache-2.0.txt](LICENSES/Apache-2.0.txt). Trademarks (e.g. «Caveman») are used only to
+  name the upstream project.
 - **No item without a compatible licence.** Allowed today: permissive and attribution-only
   licences (MIT, MIT-0, Apache-2.0, BSD-2/3-Clause, ISC, 0BSD, CC0-1.0, CC-BY-4.0, Unlicense,
   Zlib). No licence, non-commercial or copyleft → not accepted.

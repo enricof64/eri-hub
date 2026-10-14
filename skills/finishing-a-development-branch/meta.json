@@ -1,0 +1,38 @@
+{
+  "id": "finishing-a-development-branch",
+  "name": "finishing-a-development-branch",
+  "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "bb92a77",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/obra/superpowers/tree/bb92a77741419a4ab5f06e711a283343f1ada0c3/skills/finishing-a-development-branch",
+    "upstream_licence": "MIT",
+    "upstream_ref": "bb92a77741419a4ab5f06e711a283343f1ada0c3"
+  },
+  "authors": [
+    "Jesse Vincent (obra/superpowers)"
+  ],
+  "tags": [
+    "collection:superpowers",
+    "code"
+  ],
+  "chars": 7567,
+  "tokens": 1892,
+  "sha256": "1566c66e6081d6cc220a039704a3f870230153916c72be88c852c75687a5d68d",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 7781,
+      "sha256": "8db5a922b242dd4e1bf824cb91c13b3e8d8e8a86d6ceaf7f0774eb9cce909d65"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

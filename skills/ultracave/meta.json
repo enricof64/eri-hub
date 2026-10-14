@@ -1,0 +1,46 @@
+{
+  "id": "ultracave",
+  "name": "ultracave",
+  "description": "Caveman at maximum compression: fragments, one word when one word is enough, each fact once. Invoke only with /ultracave or /caveman ultra. Stays on until \"stop caveman\" or \"normal mode\".",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "d262ab3",
+  "licence": "Apache-2.0",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/JuliusBrussee/caveman/tree/d262ab3882952a59312ff3537cd86d894523c5ab/skills/ultracave",
+    "upstream_licence": "Apache-2.0",
+    "upstream_ref": "d262ab3882952a59312ff3537cd86d894523c5ab"
+  },
+  "authors": [
+    "Julius Brussee (JuliusBrussee/caveman)"
+  ],
+  "tags": [
+    "collection:caveman",
+    "style"
+  ],
+  "chars": 2247,
+  "tokens": 562,
+  "sha256": "36fe50fe3dc55e84954771edea050462c31233e08f3e4fb0c01ab7a1a3e4679f",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 885,
+      "sha256": "3f4138ddc07c08bb41946f96a41e4cee8800d979ed458d0eec35959686ea781a"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 2513,
+      "sha256": "a8da5b0b3501b853e1b98f2ae09fe8dc9c0edf481b1d3fa9529f8557011c1ef8"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "bundled_files",
+    "multiline_front_matter"
+  ]
+}

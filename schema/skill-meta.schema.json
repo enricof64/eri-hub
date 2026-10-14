@@ -18,7 +18,10 @@
     "tags",
     "chars",
     "tokens",
-    "sha256"
+    "sha256",
+    "files",
+    "has_scripts",
+    "flags"
   ],
   "properties": {
     "id": {
@@ -33,7 +36,7 @@
     "description": {
       "type": "string",
       "minLength": 1,
-      "maxLength": 300
+      "maxLength": 1024
     },
     "languages": {
       "type": "array",
@@ -149,9 +152,10 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^[a-z0-9][a-z0-9-]{0,30}$"
+        "pattern": "^[a-z0-9][a-z0-9-]{0,30}(:[a-z0-9][a-z0-9-]{0,30})?$"
       },
-      "uniqueItems": true
+      "uniqueItems": true,
+      "description": "Lowercase tags; a namespaced tag uses one colon, e.g. collection:superpowers."
     },
     "sha256": {
       "type": "string",
@@ -180,6 +184,55 @@
       "type": "string",
       "const": "NOTICE",
       "description": "Present when the folder has a NOTICE file (required for adapted/verbatim items)."
+    },
+    "files": {
+      "type": "array",
+      "description": "Every file of the skill folder except the hub's meta.json and NOTICE (computed): SKILL.md and, for verbatim third-party skills, the bundled upstream files byte-identical. ERI chat uses only the SKILL.md text; ERI Code may use the bundled files.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "bytes",
+          "sha256"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "bytes": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    },
+    "has_scripts": {
+      "type": "boolean",
+      "description": "Computed: the folder bundles scripts or executables (scripts/, .sh/.py/.js…, executable bit). Never run by ERI chat."
+    },
+    "flags": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "too_long_for_eri",
+          "too_long_for_always",
+          "bundled_files",
+          "declares_tools",
+          "multiline_front_matter",
+          "shell_pipe",
+          "email",
+          "private_address",
+          "hidden_chars"
+        ]
+      },
+      "description": "Computed notes for the installer to show: too_long_for_eri (body over 20000 characters, ERI refuses the import), too_long_for_always, bundled_files, declares_tools (allowed-tools/tools in the front matter, ignored by ERI), multiline_front_matter (YAML block scalars), shell_pipe, email, private_address, hidden_chars (found in some upstream file)."
     }
   }
 }

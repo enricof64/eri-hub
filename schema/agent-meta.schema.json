@@ -147,9 +147,10 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^[a-z0-9][a-z0-9-]{0,30}$"
+        "pattern": "^[a-z0-9][a-z0-9-]{0,30}(:[a-z0-9][a-z0-9-]{0,30})?$"
       },
-      "uniqueItems": true
+      "uniqueItems": true,
+      "description": "Lowercase tags; a namespaced tag uses one colon, e.g. collection:superpowers."
     },
     "sha256": {
       "type": "string",

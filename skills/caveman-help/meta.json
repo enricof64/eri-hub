@@ -1,0 +1,46 @@
+{
+  "id": "caveman-help",
+  "name": "caveman-help",
+  "description": "Quick-reference card for the three caveman skills and their commands. Trigger: /caveman-help or \"caveman help\".",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "d262ab3",
+  "licence": "Apache-2.0",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/JuliusBrussee/caveman/tree/d262ab3882952a59312ff3537cd86d894523c5ab/skills/caveman-help",
+    "upstream_licence": "Apache-2.0",
+    "upstream_ref": "d262ab3882952a59312ff3537cd86d894523c5ab"
+  },
+  "authors": [
+    "Julius Brussee (JuliusBrussee/caveman)"
+  ],
+  "tags": [
+    "collection:caveman",
+    "style"
+  ],
+  "chars": 2599,
+  "tokens": 650,
+  "sha256": "06b3f571f4ffa68437c9a4af98a80ee08a53266d5c4e179902948641003241dd",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1085,
+      "sha256": "b88d5e36dfab3a681f52d6b4bfcdbe188aebd2ef9decf7f58b025a75867810e3"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 2771,
+      "sha256": "0bf9ee3fc8a9258b2d5f6b8bf24ac21f0bf2e4b9b4641dbc426b74f18186f81d"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "bundled_files",
+    "multiline_front_matter"
+  ]
+}

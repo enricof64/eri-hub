@@ -1,0 +1,40 @@
+{
+  "id": "ponytail-debt",
+  "name": "ponytail-debt",
+  "description": "List every `shortcut:` comment (and older `ponytail:` ones) as a debt ledger. One-shot report, changes nothing. Use for \"ponytail debt\", \"what did ponytail defer\", \"list the shortcuts\", /ponytail-debt.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "2961b52",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/DietrichGebert/ponytail/tree/2961b52fc1fe6a5a87c7a959a79512e5c2f3ffe5/skills/ponytail-debt",
+    "upstream_licence": "MIT",
+    "upstream_ref": "2961b52fc1fe6a5a87c7a959a79512e5c2f3ffe5"
+  },
+  "authors": [
+    "DietrichGebert (DietrichGebert/ponytail)"
+  ],
+  "tags": [
+    "collection:ponytail",
+    "code"
+  ],
+  "chars": 1565,
+  "tokens": 392,
+  "sha256": "40198a8474ffa91cc23586ddb05f71843f6963971c2f7439ffea215e7a2c4ebf",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 1818,
+      "sha256": "c82bb352bab21e081e71b70430af451b91750760fa776a4a807c8cfa52d4c85f"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "multiline_front_matter"
+  ]
+}

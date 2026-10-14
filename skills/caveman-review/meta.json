@@ -1,0 +1,47 @@
+{
+  "id": "caveman-review",
+  "name": "caveman-review",
+  "description": "Compressed code review - one line per finding with location, problem and fix. Use for /caveman-review, \"review this PR\", or \"review the diff\".",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "d262ab3",
+  "licence": "Apache-2.0",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/JuliusBrussee/caveman/tree/d262ab3882952a59312ff3537cd86d894523c5ab/skills/caveman-review",
+    "upstream_licence": "Apache-2.0",
+    "upstream_ref": "d262ab3882952a59312ff3537cd86d894523c5ab"
+  },
+  "authors": [
+    "Julius Brussee (JuliusBrussee/caveman)"
+  ],
+  "tags": [
+    "collection:caveman",
+    "style",
+    "code"
+  ],
+  "chars": 2323,
+  "tokens": 581,
+  "sha256": "70af939fd5f67a2097bad258b789031c0992293e601c752ef1d3edce80ad4ffe",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1210,
+      "sha256": "a06403b2722a069a9a2b0011772ae73296e68b4e46ace2f4b42b4ea546052b64"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 2567,
+      "sha256": "599330563f19b5c59c3efddffcd7e8d9098b74c29817ab422ccd3253b103fcb8"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "bundled_files",
+    "multiline_front_matter"
+  ]
+}

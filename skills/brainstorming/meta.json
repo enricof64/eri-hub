@@ -1,0 +1,75 @@
+{
+  "id": "brainstorming",
+  "name": "brainstorming",
+  "description": "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation).",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "bb92a77",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/obra/superpowers/tree/bb92a77741419a4ab5f06e711a283343f1ada0c3/skills/brainstorming",
+    "upstream_licence": "MIT",
+    "upstream_ref": "bb92a77741419a4ab5f06e711a283343f1ada0c3"
+  },
+  "authors": [
+    "Jesse Vincent (obra/superpowers)"
+  ],
+  "tags": [
+    "collection:superpowers",
+    "meta"
+  ],
+  "chars": 9814,
+  "tokens": 2454,
+  "sha256": "2683136ed5f12ef3b2a2973f8134b1a7d62bf6a73c267084d985af0f276cb821",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 10073,
+      "sha256": "6ee10d1481b8a2580d5336ff66c5c08acc9d4b251b13bbc3bfd31be99c261d43"
+    },
+    {
+      "path": "builder-check-prompt.md",
+      "bytes": 881,
+      "sha256": "36d51a4723d6f0a3ce5811a0ea3b3a8424f07533947e1355f5d8cb8cce40c55e"
+    },
+    {
+      "path": "scripts/frame-template.html",
+      "bytes": 8094,
+      "sha256": "6a8a4e58bd6a44b904e2e3c57de774481d909204597e1498de53f1b2fecc4c4e"
+    },
+    {
+      "path": "scripts/helper.js",
+      "bytes": 5615,
+      "sha256": "43c6d69954a46ec34a2a262bcc62a9a7e83e839c739f199cb72646d397c686e3"
+    },
+    {
+      "path": "scripts/server.cjs",
+      "bytes": 25699,
+      "sha256": "763abf96510e0b892a1141397b31aa82ef900cf87ed34dde94bc8782baf4a7ca"
+    },
+    {
+      "path": "scripts/start-server.sh",
+      "bytes": 6908,
+      "sha256": "a4e5ae84275bcaacd2f84345afeabe59cf7b00ba080e123da7cc1fb226f12847"
+    },
+    {
+      "path": "scripts/stop-server.sh",
+      "bytes": 3263,
+      "sha256": "0b5ccbbd57f62d3ed88993f7940b5ee0e5c0fc9b21c550c623da4f6292e47daf"
+    },
+    {
+      "path": "visual-companion.md",
+      "bytes": 13413,
+      "sha256": "6ffcb038b53254bd31debaa15e12dcd4ff24bd63d690e0b644ac6396701cf2e2"
+    }
+  ],
+  "has_scripts": true,
+  "flags": [
+    "bundled_files"
+  ]
+}

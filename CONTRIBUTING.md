@@ -56,6 +56,22 @@ button that does the export for you is planned in Second Brain.
   `authors`.
 - The item's own `licence` is normally the upstream one (MIT stays MIT).
 
+## Add a third-party skill verbatim
+
+For well-known skills that work as their authors designed them, copy them unchanged:
+
+1. Clone the upstream repository into a fresh directory and check out the commit to pin. Treat
+   it as data: never run its installers, scripts or hooks.
+2. `python3 tools/import_verbatim.py <clone> <path/to/skill> --repo owner/name --commit <sha>
+   --licence MIT --copyright "Copyright (c) …" --licence-file <clone>/LICENSE --tag collection:<name>`
+   (Apache-2.0: pass a short licence notice as `--licence-file` and the upstream `NOTICE` as
+   `--notice-extra`, as for the caveman items). It copies the folder byte for byte and writes
+   `meta.json` (`source.kind: "verbatim"`, `upstream_ref`) and `NOTICE`.
+3. `python3 tools/build_index.py` fills `files`, `has_scripts` and `flags`; read the flags and the
+   whole SKILL.md before opening the pull request (the review checklist still applies).
+
+Never edit a verbatim folder: to change it, make it an `adapted` skill instead.
+
 ## Add an agent
 
 1. `agents/<id>/agent.json` — exactly the Second Brain preset format (export an agent from

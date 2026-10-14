@@ -57,6 +57,103 @@ def parse_skill_md(text: str) -> Tuple[Dict[str, str], str]:
     return meta, text[m.end():].strip()
 
 
+def front_matter(text: str) -> Tuple[Dict[str, str], str]:
+    """Like parse_skill_md, but also reads YAML block scalars (`key: >` /
+    `key: |` followed by indented lines) and quoted strings, as upstream
+    skills use them. Used for verbatim third-party skills' name/description."""
+    text = (text or "").replace("\r\n", "\n")
+    m = _FM.match(text)
+    if not m:
+        return {}, text.strip()
+    meta: Dict[str, str] = {}
+    lines = m.group(1).split("\n")
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+        i += 1
+        if not line or line[0] in " \t#-" or ":" not in line:
+            continue
+        k, v = line.split(":", 1)
+        k, v = k.strip().lower(), v.strip()
+        if not re.fullmatch(r"[a-z0-9_-]+", k) or k in meta:
+            continue
+        if v[:1] in (">", "|"):
+            block = []
+            while i < len(lines) and (not lines[i].strip() or lines[i][:1] in " \t"):
+                block.append(lines[i].strip())
+                i += 1
+            if v[0] == ">":
+                v = " ".join(x for x in block if x)
+            else:
+                v = "\n".join(block).strip()
+        elif v[:1] in "'\"" and v[-1:] == v[:1] and len(v) >= 2:
+            v = v[1:-1]
+        meta[k] = v
+    return meta, text[m.end():].strip()
+
+
+ERI_MAX_CHARS = 20000           # brain-assist SKILLS_MAX_CHARS default
+ERI_ALWAYS_MAX_CHARS = 6000     # brain-assist SKILLS_ALWAYS_MAX_CHARS default
+HUB_FILES = {"meta.json", "NOTICE"}
+SCRIPT_SUFFIXES = {".sh", ".bash", ".zsh", ".py", ".js", ".cjs", ".mjs", ".ts", ".rb", ".pl", ".ps1",
+                   ".bat", ".cmd", ".php", ".go", ".rs", ".lua", ".exe", ".jar", ".wasm"}
+FLAG_RX = [
+    ("shell_pipe", re.compile(r"\b(curl|wget)\b[^\n|]*\|\s*(sudo\s+)?(ba|z)?sh\b")),
+    ("email", re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b")),
+    ("private_address", re.compile(r"\b(192\.168|10\.\d{1,3}|172\.(1[6-9]|2\d|3[01]))\.\d{1,3}\.\d{1,3}\b")),
+    ("hidden_chars", re.compile("[\u200b-\u200f\u202a-\u202e\u2060-\u2064\u2066-\u2069\ufeff]")),
+]
+
+
+def skill_files(d: Path) -> List[Dict[str, Any]]:
+    """Every file of a skill folder except the hub's own (meta.json, NOTICE):
+    path relative to the folder, size, sha256."""
+    out = []
+    for p in sorted(d.rglob("*")):
+        if not p.is_file():
+            continue
+        rel = p.relative_to(d).as_posix()
+        if rel in HUB_FILES:
+            continue
+        data = p.read_bytes()
+        out.append({"path": rel, "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()})
+    return out
+
+
+def is_script(d: Path, rel: str) -> bool:
+    p = d / rel
+    return (Path(rel).suffix.lower() in SCRIPT_SUFFIXES or "scripts/" in f"/{rel}"
+            or bool(p.stat().st_mode & 0o111))
+
+
+def skill_flags(d: Path, files: List[Dict[str, Any]], fm: Dict[str, str], body: str, mode: str) -> List[str]:
+    """What the installer should show next to a skill (never a reason to
+    refuse it here: verbatim upstream content is reported, not edited)."""
+    flags = set()
+    if len(body) > ERI_MAX_CHARS:
+        flags.add("too_long_for_eri")
+    if mode == "always" and len(body) > ERI_ALWAYS_MAX_CHARS:
+        flags.add("too_long_for_always")
+    if any(not re.fullmatch(r"SKILL(\.[a-z]{2}(-[A-Z]{2})?)?\.md", f["path"]) for f in files):
+        flags.add("bundled_files")
+    if any(k in fm for k in ("allowed-tools", "tools")):
+        flags.add("declares_tools")
+    raw = (d / "SKILL.md").read_text(encoding="utf-8")
+    fm_raw = raw.split("\n---", 1)[0]
+    if re.search(r"^[a-z0-9_-]+:\s*[>|]", fm_raw, re.M):
+        flags.add("multiline_front_matter")
+    for f in files:
+        p = d / f["path"]
+        try:
+            text = p.read_text(encoding="utf-8")
+        except (UnicodeDecodeError, OSError):
+            continue
+        for name, rx in FLAG_RX:
+            if rx.search(text):
+                flags.add(name)
+    return sorted(flags)
+
+
 def sha256_text(text: str) -> str:
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
@@ -103,7 +200,14 @@ def agent_texts(d: Path, lang: str, base: str) -> Dict[str, Any]:
 
 def skill_entry(d: Path) -> Tuple[Dict[str, Any], Dict[str, Any]]:
     meta = load(d / "meta.json")
-    _, body = parse_skill_md((d / "SKILL.md").read_text(encoding="utf-8"))
+    raw = (d / "SKILL.md").read_text(encoding="utf-8")
+    _, body = parse_skill_md(raw)
+    fm, _ = front_matter(raw)
+    verbatim = (meta.get("source") or {}).get("kind") == "verbatim"
+    if verbatim:
+        # upstream's own words, read properly (block scalars included)
+        meta["name"] = fm.get("name") or meta.get("name")
+        meta["description"] = (fm.get("description") or meta.get("description") or "")[:1024]
     meta["chars"] = len(body)
     meta["tokens"] = (len(body) + 3) // 4
     meta["sha256"] = sha256_text(body)
@@ -111,8 +215,13 @@ def skill_entry(d: Path) -> Tuple[Dict[str, Any], Dict[str, Any]]:
         meta["notice"] = "NOTICE"
     else:
         meta.pop("notice", None)
+    files = skill_files(d)
+    meta["files"] = files
+    meta["has_scripts"] = any(is_script(d, f["path"]) for f in files)
+    meta["flags"] = skill_flags(d, files, fm, body, meta.get("mode", ""))
     entry = {k: meta[k] for k in ("id", "name", "description", "languages", "multilingual", "mode", "version",
-                                  "licence", "source", "authors", "tags", "chars", "tokens", "sha256") if k in meta}
+                                  "licence", "source", "authors", "tags", "chars", "tokens", "sha256",
+                                  "has_scripts", "flags", "files") if k in meta}
     entry["path"] = f"skills/{d.name}/SKILL.md"
     langs = list(meta.get("languages") or [])
     variants: Dict[str, Any] = {}
@@ -120,9 +229,9 @@ def skill_entry(d: Path) -> Tuple[Dict[str, Any], Dict[str, Any]]:
         f = d / skill_file(lg, langs[0])
         if not f.is_file():
             continue
-        fm, vbody = parse_skill_md(f.read_text(encoding="utf-8"))
+        vfm, vbody = front_matter(f.read_text(encoding="utf-8"))
         variants[lg] = {"path": f"skills/{d.name}/{f.name}", "sha256": sha256_text(vbody),
-                        "name": fm.get("name", ""), "description": fm.get("description", "")}
+                        "name": vfm.get("name", ""), "description": vfm.get("description", "")[:1024]}
     entry["variants"] = variants
     if "notice" in meta:
         entry["notice"] = f"skills/{d.name}/NOTICE"

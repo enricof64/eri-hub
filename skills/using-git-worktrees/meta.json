@@ -1,0 +1,38 @@
+{
+  "id": "using-git-worktrees",
+  "name": "using-git-worktrees",
+  "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "bb92a77",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/obra/superpowers/tree/bb92a77741419a4ab5f06e711a283343f1ada0c3/skills/using-git-worktrees",
+    "upstream_licence": "MIT",
+    "upstream_ref": "bb92a77741419a4ab5f06e711a283343f1ada0c3"
+  },
+  "authors": [
+    "Jesse Vincent (obra/superpowers)"
+  ],
+  "tags": [
+    "collection:superpowers",
+    "code"
+  ],
+  "chars": 6557,
+  "tokens": 1640,
+  "sha256": "19f0be3885bee0b5abe3089656416fd6c5e0b7e2e09cb6e640cdb02129a7ad75",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 6813,
+      "sha256": "8cfb86f121269e8f7f12361e6795c4f6738828340e28964c9229d365666c9edd"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

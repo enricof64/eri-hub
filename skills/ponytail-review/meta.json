@@ -1,0 +1,40 @@
+{
+  "id": "ponytail-review",
+  "name": "ponytail-review",
+  "description": "Quality review of a change: is the logic right, is it safe, does it hold under real load, is risky code tested, is it fast enough, and is every line needed. Reads the connected code, not only the diff. Each finding is explained in plain English. Use for \"review this\", \"code review\", \"review the last commit\", \"review my PR\", \"is this over-engineered\", /ponytail-review.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "2961b52",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/DietrichGebert/ponytail/tree/2961b52fc1fe6a5a87c7a959a79512e5c2f3ffe5/skills/ponytail-review",
+    "upstream_licence": "MIT",
+    "upstream_ref": "2961b52fc1fe6a5a87c7a959a79512e5c2f3ffe5"
+  },
+  "authors": [
+    "DietrichGebert (DietrichGebert/ponytail)"
+  ],
+  "tags": [
+    "collection:ponytail",
+    "code"
+  ],
+  "chars": 4715,
+  "tokens": 1179,
+  "sha256": "4b5c4c1317e1700b9ee578da840d1ee1ee4565d9f6b5fa247676407656b0230f",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 5143,
+      "sha256": "33fe4ebe22a460924e5d4a261e223df22e409cc94ab76182bee9fb91a3ef022e"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "multiline_front_matter"
+  ]
+}

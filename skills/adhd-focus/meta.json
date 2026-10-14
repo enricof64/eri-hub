@@ -30,5 +30,19 @@
   "chars": 1409,
   "tokens": 353,
   "sha256": "ac0c3fe88f1632d8d447294f00dfa136af3fc135813734431932758a9155709a",
-  "notice": "NOTICE"
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.en.md",
+      "bytes": 1601,
+      "sha256": "92f1c08eb275d3eca1fcf37c86887b7b0328c6d2f215454b281137561772607c"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 1630,
+      "sha256": "a04f6f89f18ff81da947042470bc7f12c11380eb58a79015783b6022e08fadbc"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
 }

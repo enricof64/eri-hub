@@ -1,0 +1,45 @@
+{
+  "id": "surgical-patch",
+  "name": "surgical-patch",
+  "description": "Fix bugs and small behavior changes at the narrowest responsible layer. Use when regression proof, preserved surrounding behavior, and task-relevant tests matter.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "d262ab3",
+  "licence": "Apache-2.0",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/JuliusBrussee/caveman/tree/d262ab3882952a59312ff3537cd86d894523c5ab/skills/surgical-patch",
+    "upstream_licence": "Apache-2.0",
+    "upstream_ref": "d262ab3882952a59312ff3537cd86d894523c5ab"
+  },
+  "authors": [
+    "Julius Brussee (JuliusBrussee/caveman)"
+  ],
+  "tags": [
+    "collection:caveman",
+    "code"
+  ],
+  "chars": 457,
+  "tokens": 115,
+  "sha256": "39410ba6896b04725eeccb32cff10dab1b56348b6428afbfb7664e2b7d9bded2",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 664,
+      "sha256": "81ea9f7b51409970099e04b98875dd65806cd35472f9a774b847030328187387"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "bytes": 194,
+      "sha256": "269d7ea7ce5a40499236f7b70d711727f5650a94686283b657076e3cbd56d92f"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "bundled_files"
+  ]
+}

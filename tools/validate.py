@@ -17,7 +17,9 @@ Checks:
    mode) matches meta.json; an agent's tools match `requires`
    (built-in tools, tool servers by slug, device actions);
 5. forbidden content: private hosts and addresses, e-mail addresses,
-   tokens, hidden Unicode, pipe-to-shell (see FORBIDDEN);
+   tokens, hidden Unicode, pipe-to-shell (see FORBIDDEN). The upstream files
+   of a VERBATIM third-party skill are not refused for these: build_index
+   reports them as `flags` (and `has_scripts`) for the installer to show;
 6. sizes: within ERI's limits (SKILLS_MAX_CHARS 20000; an `always` skill
    at most 6000 characters; a preset at most 64000 bytes).
 
@@ -50,6 +52,7 @@ AGENT_FILES = {"agent.json", "meta.json", "README.md", "NOTICE"}
 MAX_SKILL_CHARS = 20000
 MAX_ALWAYS_CHARS = 6000
 MAX_PRESET_BYTES = 64000
+MAX_VERBATIM_BYTES = 10_000_000     # one verbatim skill folder, all files
 
 # (name, regex) — applied to every tracked text file except this one.
 FORBIDDEN = [
@@ -157,7 +160,39 @@ def check_skill_text(where: str, fname: str, fm, body, meta, base: bool) -> None
         err(where, f"{fname}: an always-on skill is at most {MAX_ALWAYS_CHARS} characters (body: {len(body)})")
 
 
+def is_verbatim(d: Path) -> bool:
+    try:
+        return (json.loads((d / "meta.json").read_text(encoding="utf-8")).get("source") or {}).get("kind") == "verbatim"
+    except (OSError, ValueError):
+        return False
+
+
+def check_verbatim_skill(d: Path, v) -> None:
+    """A third-party skill folder copied byte-identical: its files are not
+    judged here (build_index lists them with sha256, has_scripts and flags for
+    the installer); only the hub's own meta.json and NOTICE are."""
+    where = d.relative_to(ROOT).as_posix()
+    for f in ("SKILL.md", "meta.json", "NOTICE"):
+        if not (d / f).is_file():
+            err(where, f"missing {f}")
+    meta = load(d / "meta.json")
+    if meta is None:
+        return
+    check_schema(v["skill-meta"], meta, f"{where}/meta.json")
+    if meta.get("id") != d.name:
+        err(where, f"meta.json id {meta.get('id')!r} differs from the folder name")
+    if meta.get("languages", [None])[1:]:
+        err(where, "a verbatim skill ships only its upstream language")
+    total = sum(f.get("bytes", 0) for f in meta.get("files") or [])
+    if total > MAX_VERBATIM_BYTES:
+        err(where, f"{total} bytes of upstream files (max {MAX_VERBATIM_BYTES})")
+    check_licence(meta, where, d)
+
+
 def check_skill(d: Path, v) -> None:
+    if is_verbatim(d):
+        check_verbatim_skill(d, v)
+        return
     where = d.relative_to(ROOT).as_posix()
     files = {p.name for p in d.iterdir()}
     for f in ("SKILL.md", "meta.json"):
@@ -253,9 +288,15 @@ def check_forbidden() -> None:
     except (OSError, subprocess.CalledProcessError):
         paths = [p.relative_to(ROOT).as_posix() for p in ROOT.rglob("*")
                  if p.is_file() and ".git" not in p.parts]
+    verbatim = {f"skills/{d.name}/" for d in (ROOT / "skills").iterdir()
+                if d.is_dir() and is_verbatim(d)} if (ROOT / "skills").is_dir() else set()
     for rel in paths:
         p = ROOT / rel
         if rel in FORBIDDEN_EXEMPT or p.suffix not in TEXT_SUFFIXES or not p.is_file():
+            continue
+        # upstream files of a verbatim skill are reported as `flags`, not refused;
+        # the hub's own meta.json and NOTICE there are still checked
+        if any(rel.startswith(x) for x in verbatim) and rel.rsplit("/", 1)[-1] not in ("meta.json", "NOTICE"):
             continue
         try:
             text = p.read_text(encoding="utf-8")
