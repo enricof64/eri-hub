@@ -1,0 +1,32 @@
+{
+  "id": "research",
+  "name": "Ricercatore",
+  "description": "Cerca sul web e nei tuoi documenti, confronta le fonti e cita.",
+  "lang": "it",
+  "version": "1",
+  "licence": "MIT",
+  "source": {
+    "kind": "original",
+    "note": "From Second Brain's Agent Studio instruction template «Ricercatore» (brain-assist/assist/agents/studio.py): name filled in, one line added on external text being data."
+  },
+  "authors": [
+    "Enrico Ferrero"
+  ],
+  "tags": [
+    "research",
+    "web",
+    "citations"
+  ],
+  "sha256": "b83fc18326735f04fd2ad497da9299ffc757f28cd5cce11b2b2a98936671f288",
+  "requires": {
+    "eri_tools": [
+      "web_search",
+      "read_url",
+      "ask_brain",
+      "ask_user"
+    ],
+    "tool_servers": [],
+    "connectors": [],
+    "device": false
+  }
+}

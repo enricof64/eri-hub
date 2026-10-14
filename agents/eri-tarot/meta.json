@@ -1,0 +1,36 @@
+{
+  "id": "eri-tarot",
+  "name": "ERI Tarot",
+  "description": "Registra le tue letture di tarocchi in Tarot: raccoglie domanda, spread, carte (anche da una foto) e carta del fondo, fa fare a Tarot l'analisi completa, te la riporta con il link e la aggiunge a un percorso.",
+  "lang": "it",
+  "version": "1",
+  "licence": "MIT",
+  "source": {
+    "kind": "original",
+    "note": "Second Brain's packaged preset brain-assist/presets/eri-tarot.json (SPEC §43), unchanged."
+  },
+  "authors": [
+    "Enrico Ferrero"
+  ],
+  "tags": [
+    "tarot",
+    "self-hosted"
+  ],
+  "sha256": "773dfc3138ca4f49bd71f2d44be6812e99029d89a3d78b33a4ffc46788dfb799",
+  "requires": {
+    "eri_tools": [
+      "ask_user"
+    ],
+    "tool_servers": [
+      {
+        "template": "eri-tarot",
+        "slug": "tarot",
+        "protocol": "mcp",
+        "self_hosted": true,
+        "note": "Requires a self-hosted Tarot server (FastAPI + Postgres + web app) with its tarot-mcp MCP server. Register it in Studio → Sorgenti di strumenti → ERI Tarot with your own base URL and token; the hub ships neither."
+      }
+    ],
+    "connectors": [],
+    "device": false
+  }
+}

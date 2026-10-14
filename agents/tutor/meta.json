@@ -1,0 +1,31 @@
+{
+  "id": "tutor",
+  "name": "Tutor",
+  "description": "Spiega passo passo e verifica che tu abbia capito.",
+  "lang": "it",
+  "version": "1",
+  "licence": "MIT",
+  "source": {
+    "kind": "original",
+    "note": "From Second Brain's Agent Studio instruction templates (brain-assist/assist/agents/studio.py), name filled in."
+  },
+  "authors": [
+    "Enrico Ferrero"
+  ],
+  "tags": [
+    "learning",
+    "education"
+  ],
+  "sha256": "37fece7825358546fb4c3c02e883a1134ae06616de3f4488a27146072483f87a",
+  "requires": {
+    "eri_tools": [
+      "ask_brain",
+      "web_search",
+      "read_url",
+      "ask_user"
+    ],
+    "tool_servers": [],
+    "connectors": [],
+    "device": false
+  }
+}

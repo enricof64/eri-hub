@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/EnricoFerrero64/second-brain-hub/main/schema/agent.schema.json",
+  "title": "Second Brain Hub — agent preset (agents/<id>/agent.json)",
+  "description": "Exactly the brain-assist preset format (SPEC §17.7): importable unchanged with POST /v1/agents/import or as a file in AGENT_PRESETS_DIR. No other keys.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "name",
+    "emoji",
+    "color",
+    "description",
+    "visibility",
+    "model",
+    "tools",
+    "starters",
+    "instructions"
+  ],
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "emoji": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 16
+    },
+    "color": {
+      "type": "string",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 300
+    },
+    "visibility": {
+      "const": "private",
+      "description": "Imports are always private; publishing is the installer's choice."
+    },
+    "model": {
+      "type": "null",
+      "description": "Always null: the installer's default model."
+    },
+    "tools": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^((mcp|oapi)__[a-z0-9][a-z0-9-]{0,23}__[A-Za-z0-9_*?-]+|device:[a-z0-9_*]+|[a-z0-9_]+\\*?)$"
+      },
+      "uniqueItems": true
+    },
+    "starters": {
+      "type": "array",
+      "maxItems": 12,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200
+      }
+    },
+    "instructions": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 20000
+    },
+    "knowledge": {
+      "type": "array",
+      "maxItems": 0,
+      "description": "Reference documents are per installation: hub presets ship none."
+    }
+  }
+}

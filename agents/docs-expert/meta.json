@@ -1,0 +1,29 @@
+{
+  "id": "docs-expert",
+  "name": "Esperto dei documenti",
+  "description": "Risponde solo dai documenti che gli dai.",
+  "lang": "it",
+  "version": "1",
+  "licence": "MIT",
+  "source": {
+    "kind": "original",
+    "note": "From Second Brain's Agent Studio instruction templates (brain-assist/assist/agents/studio.py), name filled in."
+  },
+  "authors": [
+    "Enrico Ferrero"
+  ],
+  "tags": [
+    "documents",
+    "knowledge"
+  ],
+  "sha256": "2d7d3f395c4423839aa828faa260d65030d96aa19394033da9735d00fcfbfd68",
+  "requires": {
+    "eri_tools": [
+      "ask_brain",
+      "ask_user"
+    ],
+    "tool_servers": [],
+    "connectors": [],
+    "device": false
+  }
+}

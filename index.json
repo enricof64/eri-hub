@@ -1,0 +1,176 @@
+{
+  "format": "second-brain-hub/index",
+  "version": 1,
+  "repo": "EnricoFerrero64/second-brain-hub",
+  "skills": [
+    {
+      "id": "adhd-focus",
+      "name": "Modalità ADHD / focus",
+      "description": "Risposte che si possono eseguire subito — prima l'azione, un passo alla volta, tempi concreti, niente sensi di colpa.",
+      "mode": "always",
+      "lang": "it",
+      "version": "1",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/ayghri/i-have-adhd",
+        "upstream_licence": "MIT",
+        "changes": "Rewritten in Italian as ERI's own text (not a translation): keeps the behaviours of i-have-adhd (action first, small numbered steps, two-minute first step, state across turns, no blame) and adds ERI's tools — timers, tasks and reminders offered, never created unasked; spoken answers give only the first step.",
+        "note": "Same text as Second Brain's built-in skill brain-assist/assist/skills/builtin/adhd-focus.md (same sha256)."
+      },
+      "authors": [
+        "Enrico Ferrero (ERI adaptation)",
+        "Ayoub Ghriss (i-have-adhd)"
+      ],
+      "tags": [
+        "focus",
+        "adhd",
+        "productivity",
+        "style"
+      ],
+      "chars": 1409,
+      "tokens": 353,
+      "sha256": "ac0c3fe88f1632d8d447294f00dfa136af3fc135813734431932758a9155709a",
+      "path": "skills/adhd-focus/SKILL.md",
+      "notice": "skills/adhd-focus/NOTICE"
+    }
+  ],
+  "agents": [
+    {
+      "id": "docs-expert",
+      "name": "Esperto dei documenti",
+      "emoji": "📚",
+      "description": "Risponde solo dai documenti che gli dai.",
+      "lang": "it",
+      "version": "1",
+      "licence": "MIT",
+      "source": {
+        "kind": "original",
+        "note": "From Second Brain's Agent Studio instruction templates (brain-assist/assist/agents/studio.py), name filled in."
+      },
+      "authors": [
+        "Enrico Ferrero"
+      ],
+      "tags": [
+        "documents",
+        "knowledge"
+      ],
+      "sha256": "2d7d3f395c4423839aa828faa260d65030d96aa19394033da9735d00fcfbfd68",
+      "requires": {
+        "eri_tools": [
+          "ask_brain",
+          "ask_user"
+        ],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/docs-expert/agent.json"
+    },
+    {
+      "id": "eri-tarot",
+      "name": "ERI Tarot",
+      "emoji": "🔮",
+      "description": "Registra le tue letture di tarocchi in Tarot: raccoglie domanda, spread, carte (anche da una foto) e carta del fondo, fa fare a Tarot l'analisi completa, te la riporta con il link e la aggiunge a un percorso.",
+      "lang": "it",
+      "version": "1",
+      "licence": "MIT",
+      "source": {
+        "kind": "original",
+        "note": "Second Brain's packaged preset brain-assist/presets/eri-tarot.json (SPEC §43), unchanged."
+      },
+      "authors": [
+        "Enrico Ferrero"
+      ],
+      "tags": [
+        "tarot",
+        "self-hosted"
+      ],
+      "sha256": "773dfc3138ca4f49bd71f2d44be6812e99029d89a3d78b33a4ffc46788dfb799",
+      "requires": {
+        "eri_tools": [
+          "ask_user"
+        ],
+        "tool_servers": [
+          {
+            "template": "eri-tarot",
+            "slug": "tarot",
+            "protocol": "mcp",
+            "self_hosted": true,
+            "note": "Requires a self-hosted Tarot server (FastAPI + Postgres + web app) with its tarot-mcp MCP server. Register it in Studio → Sorgenti di strumenti → ERI Tarot with your own base URL and token; the hub ships neither."
+          }
+        ],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/eri-tarot/agent.json"
+    },
+    {
+      "id": "research",
+      "name": "Ricercatore",
+      "emoji": "🔎",
+      "description": "Cerca sul web e nei tuoi documenti, confronta le fonti e cita.",
+      "lang": "it",
+      "version": "1",
+      "licence": "MIT",
+      "source": {
+        "kind": "original",
+        "note": "From Second Brain's Agent Studio instruction template «Ricercatore» (brain-assist/assist/agents/studio.py): name filled in, one line added on external text being data."
+      },
+      "authors": [
+        "Enrico Ferrero"
+      ],
+      "tags": [
+        "research",
+        "web",
+        "citations"
+      ],
+      "sha256": "b83fc18326735f04fd2ad497da9299ffc757f28cd5cce11b2b2a98936671f288",
+      "requires": {
+        "eri_tools": [
+          "web_search",
+          "read_url",
+          "ask_brain",
+          "ask_user"
+        ],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/research/agent.json"
+    },
+    {
+      "id": "tutor",
+      "name": "Tutor",
+      "emoji": "🎓",
+      "description": "Spiega passo passo e verifica che tu abbia capito.",
+      "lang": "it",
+      "version": "1",
+      "licence": "MIT",
+      "source": {
+        "kind": "original",
+        "note": "From Second Brain's Agent Studio instruction templates (brain-assist/assist/agents/studio.py), name filled in."
+      },
+      "authors": [
+        "Enrico Ferrero"
+      ],
+      "tags": [
+        "learning",
+        "education"
+      ],
+      "sha256": "37fece7825358546fb4c3c02e883a1134ae06616de3f4488a27146072483f87a",
+      "requires": {
+        "eri_tools": [
+          "ask_brain",
+          "web_search",
+          "read_url",
+          "ask_user"
+        ],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/tutor/agent.json"
+    }
+  ]
+}

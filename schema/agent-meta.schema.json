@@ -1,0 +1,226 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/EnricoFerrero64/second-brain-hub/main/schema/agent-meta.schema.json",
+  "title": "Second Brain Hub — agent metadata (agents/<id>/meta.json)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "description",
+    "lang",
+    "version",
+    "licence",
+    "source",
+    "authors",
+    "tags",
+    "sha256",
+    "requires"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{0,39}$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 300
+    },
+    "lang": {
+      "type": "string",
+      "pattern": "^[a-z]{2}(-[A-Z]{2})?$",
+      "description": "Language of the text (BCP 47)."
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9A-Za-z][0-9A-Za-z.+-]{0,39}$"
+    },
+    "licence": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80,
+      "description": "SPDX identifier (or expression) of the item's own licence; must be in the hub's allow-list (tools/validate.py)."
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "original",
+            "adapted",
+            "verbatim"
+          ],
+          "description": "original = written for the hub / Second Brain; adapted = derived from an upstream work (say what changed); verbatim = copied unchanged, pinned to an upstream commit."
+        },
+        "upstream": {
+          "type": "string",
+          "pattern": "^https://",
+          "description": "Upstream project URL (adapted, verbatim)."
+        },
+        "upstream_licence": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "description": "SPDX identifier (or expression) of the item's own licence; must be in the hub's allow-list (tools/validate.py)."
+        },
+        "upstream_ref": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$",
+          "description": "Upstream commit the text was taken from (required for verbatim)."
+        },
+        "changes": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000,
+          "description": "What was changed from upstream (required for adapted)."
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 500
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "adapted"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "upstream",
+              "upstream_licence",
+              "changes"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "verbatim"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "upstream",
+              "upstream_licence",
+              "upstream_ref"
+            ]
+          }
+        }
+      ]
+    },
+    "authors": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 120
+      }
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]{0,30}$"
+      },
+      "uniqueItems": true
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$",
+      "description": "sha256 of the agent.json file bytes."
+    },
+    "requires": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "eri_tools",
+        "tool_servers",
+        "connectors",
+        "device"
+      ],
+      "description": "What the installer must have. Never hosts, URLs, tokens or other secrets: the installer supplies those when registering the tool server or connector.",
+      "properties": {
+        "eri_tools": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9_]+\\*?$"
+          },
+          "uniqueItems": true,
+          "description": "ERI built-in tools the preset lists."
+        },
+        "tool_servers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "slug",
+              "self_hosted"
+            ],
+            "properties": {
+              "template": {
+                "type": "string",
+                "pattern": "^[a-z0-9][a-z0-9-]{0,39}$",
+                "description": "Id of an ERI tool-server template (brain-assist mcp_client/templates.py) the installer can register; absent = any server registered with this slug."
+              },
+              "slug": {
+                "type": "string",
+                "pattern": "^[a-z0-9][a-z0-9-]{0,23}$",
+                "description": "Slug the agent's tools use: mcp__<slug>__… / oapi__<slug>__…"
+              },
+              "protocol": {
+                "enum": [
+                  "mcp",
+                  "openapi"
+                ]
+              },
+              "self_hosted": {
+                "type": "boolean",
+                "description": "true = the installer must run this server themselves."
+              },
+              "note": {
+                "type": "string",
+                "maxLength": 500
+              }
+            }
+          }
+        },
+        "connectors": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$"
+          },
+          "uniqueItems": true,
+          "description": "Second Brain connectors (per-person credentials, SPEC §32) the agent needs, by connector id."
+        },
+        "device": {
+          "type": "boolean",
+          "description": "true = uses phone actions (device:<name>), only in the Android app."
+        }
+      }
+    },
+    "notice": {
+      "type": "string",
+      "const": "NOTICE"
+    }
+  }
+}

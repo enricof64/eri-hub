@@ -1,0 +1,175 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/EnricoFerrero64/second-brain-hub/main/schema/skill-meta.schema.json",
+  "title": "Second Brain Hub — skill metadata (skills/<id>/meta.json)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "description",
+    "mode",
+    "lang",
+    "version",
+    "licence",
+    "source",
+    "authors",
+    "tags",
+    "chars",
+    "tokens",
+    "sha256"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{0,39}$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 300
+    },
+    "lang": {
+      "type": "string",
+      "pattern": "^[a-z]{2}(-[A-Z]{2})?$",
+      "description": "Language of the text (BCP 47)."
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9A-Za-z][0-9A-Za-z.+-]{0,39}$"
+    },
+    "licence": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80,
+      "description": "SPDX identifier (or expression) of the item's own licence; must be in the hub's allow-list (tools/validate.py)."
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "original",
+            "adapted",
+            "verbatim"
+          ],
+          "description": "original = written for the hub / Second Brain; adapted = derived from an upstream work (say what changed); verbatim = copied unchanged, pinned to an upstream commit."
+        },
+        "upstream": {
+          "type": "string",
+          "pattern": "^https://",
+          "description": "Upstream project URL (adapted, verbatim)."
+        },
+        "upstream_licence": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "description": "SPDX identifier (or expression) of the item's own licence; must be in the hub's allow-list (tools/validate.py)."
+        },
+        "upstream_ref": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$",
+          "description": "Upstream commit the text was taken from (required for verbatim)."
+        },
+        "changes": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000,
+          "description": "What was changed from upstream (required for adapted)."
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 500
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "adapted"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "upstream",
+              "upstream_licence",
+              "changes"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "verbatim"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "upstream",
+              "upstream_licence",
+              "upstream_ref"
+            ]
+          }
+        }
+      ]
+    },
+    "authors": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 120
+      }
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]{0,30}$"
+      },
+      "uniqueItems": true
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$",
+      "description": "sha256 of the UTF-8 body (SKILL.md after the front matter, CRLF→LF, stripped) — the same hash ERI's importer shows and verifies."
+    },
+    "mode": {
+      "enum": [
+        "always",
+        "on_request",
+        "catalog"
+      ],
+      "description": "Recommended ERI skill mode (SPEC §42): always = whole text in the system prompt; on_request = listed, read with load_skill; catalog = installed but not listed, loaded when the person asks."
+    },
+    "chars": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Characters of the body (SKILL.md after the front matter, stripped)."
+    },
+    "tokens": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Token estimate: ceil(chars / 4), the same estimate ERI uses."
+    },
+    "notice": {
+      "type": "string",
+      "const": "NOTICE",
+      "description": "Present when the folder has a NOTICE file (required for adapted/verbatim items)."
+    }
+  }
+}
