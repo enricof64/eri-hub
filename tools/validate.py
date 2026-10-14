@@ -52,6 +52,7 @@ AGENT_FILES = {"agent.json", "meta.json", "README.md", "NOTICE"}
 MAX_SKILL_CHARS = 20000
 MAX_ALWAYS_CHARS = 6000
 MAX_PRESET_BYTES = 64000
+MAX_INDEX_BYTES = 131072             # brain-assist SKILLS_IMPORT_MAX_BYTES default
 MAX_VERBATIM_BYTES = 10_000_000     # one verbatim skill folder, all files
 
 # (name, regex) — applied to every tracked text file except this one.
@@ -320,6 +321,10 @@ def main() -> int:
     idx = load(ROOT / "index.json")
     if idx is not None:
         check_schema(v["index"], idx, "index.json")
+        size = (ROOT / "index.json").stat().st_size
+        if size > MAX_INDEX_BYTES:
+            err("index.json", f"{size} bytes: ERI refuses an index over {MAX_INDEX_BYTES} "
+                              "(SKILLS_IMPORT_MAX_BYTES); keep per-file data in meta.json")
     check_forbidden()
     if errors:
         print(f"{len(errors)} problem(s):", *errors, sep="\n  ")

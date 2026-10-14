@@ -49,7 +49,7 @@ evaluation: [CANDIDATES.md](CANDIDATES.md).
 **ERI chat uses the text only** (the SKILL.md body); bundled `references/`, `scripts/` and
 `assets/` are never fetched or run there. **ERI Code** (the sandboxed coding agent) may use the
 bundled files, as the upstream authors designed them. Each skill's index entry says what is
-bundled (`files`, with sha256), whether it has scripts (`has_scripts`) and anything the installer
+bundled (`bundle`; the per-file list with sha256 is in the skill's `meta.json`), whether it has scripts (`has_scripts`) and anything the installer
 should show (`flags`, e.g. `too_long_for_eri` when the body is over ERI's 20000-character limit:
 diagram-design, executing-plans, subagent-driven-development, writing-skills).
 
@@ -123,7 +123,8 @@ if it is stale.
     "authors": ["…"], "tags": ["focus"],
     "chars": 1234, "tokens": 309,       // body length; tokens = ceil(chars / 4), as ERI estimates
     "sha256": "…",                      // sha256 of the SKILL.md body (front matter removed, CRLF→LF, stripped)
-    "files": [{ "path": "SKILL.md", "bytes": 1650, "sha256": "…" }],  // every file but meta.json/NOTICE
+    "bundle": { "files": 1, "bytes": 1650 },   // folder size without the hub files
+    "meta": "skills/adhd-focus/meta.json",     // full file list there: [{path, bytes, sha256}]
     "has_scripts": false,               // bundled scripts/executables (ERI Code only, never run by ERI chat)
     "flags": [],                        // too_long_for_eri, too_long_for_always, bundled_files, declares_tools,
                                         // multiline_front_matter, shell_pipe, email, private_address, hidden_chars

@@ -221,7 +221,11 @@ def skill_entry(d: Path) -> Tuple[Dict[str, Any], Dict[str, Any]]:
     meta["flags"] = skill_flags(d, files, fm, body, meta.get("mode", ""))
     entry = {k: meta[k] for k in ("id", "name", "description", "languages", "multilingual", "mode", "version",
                                   "licence", "source", "authors", "tags", "chars", "tokens", "sha256",
-                                  "has_scripts", "flags", "files") if k in meta}
+                                  "has_scripts", "flags") if k in meta}
+    # the per-file list (path, bytes, sha256) stays in meta.json: the index must
+    # stay small (ERI refuses an index over SKILLS_IMPORT_MAX_BYTES, 128 KiB)
+    entry["bundle"] = {"files": len(files), "bytes": sum(f["bytes"] for f in files)}
+    entry["meta"] = f"skills/{d.name}/meta.json"
     entry["path"] = f"skills/{d.name}/SKILL.md"
     langs = list(meta.get("languages") or [])
     variants: Dict[str, Any] = {}
