@@ -1,0 +1,46 @@
+{
+  "id": "frontend-design",
+  "name": "frontend-design",
+  "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "dbd4588",
+  "licence": "Apache-2.0",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/anthropics/skills/tree/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/frontend-design",
+    "upstream_licence": "Apache-2.0",
+    "upstream_ref": "dbd4588f9e1033efb41dad4bef2f7947c8993d44"
+  },
+  "authors": [
+    "Anthropic (anthropics/skills)"
+  ],
+  "tags": [
+    "collection:anthropics-skills",
+    "design",
+    "frontend"
+  ],
+  "chars": 9074,
+  "tokens": 2269,
+  "sha256": "f46b32cb11564c2f84db03b218e12b3c776692ce6d6a980312eb34b8b1a2785c",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "LICENSE.txt",
+      "bytes": 10174,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 9390,
+      "sha256": "d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "bundled_files"
+  ]
+}

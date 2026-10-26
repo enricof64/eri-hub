@@ -1,0 +1,43 @@
+{
+  "id": "r8-keep-rules",
+  "name": "r8-keep-rules",
+  "description": "Review an Android app's R8/ProGuard setup and keep rules — missing optimizations, global disable flags, package-wide or redundant library rules, reflection that really needs a rule — and diagnose release-only crashes caused by shrinking. Use when optimizing app size, cleaning proguard-rules.pro, or when a minified release build crashes and the debug build does not.",
+  "mode": "on_request",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "version": "1",
+  "licence": "Apache-2.0",
+  "source": {
+    "kind": "adapted",
+    "upstream": "https://github.com/android/skills/tree/4ebabf2b0fd6c04b7150023c8b612f80592a6226/performance/r8-analyzer",
+    "upstream_licence": "Apache-2.0",
+    "upstream_ref": "4ebabf2b0fd6c04b7150023c8b612f80592a6226",
+    "changes": "Adapted from the r8-analyzer skill of android/skills (performance/r8-analyzer): kept the configuration check, the heuristic analysis path, the keep-rule impact hierarchy, the redundant-library-rules guide, the reflection guide and the report format, condensed into one text-only file. Removed the paths that run Python conversion/analysis scripts (not shipped upstream either) and links to bundled references. Added a section on diagnosing release-only crashes after shrinking (retrace with mapping.txt, narrowest rule)."
+  },
+  "authors": [
+    "Google LLC (android/skills)",
+    "Second Brain hub (adaptation)"
+  ],
+  "tags": [
+    "collection:android-skills",
+    "android",
+    "r8",
+    "proguard",
+    "gradle"
+  ],
+  "chars": 8451,
+  "tokens": 2113,
+  "sha256": "f21fa00170ee0c17d7085cdd4b2ef914867c4e42e7ae9b294d573fc4afec70fd",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 8990,
+      "sha256": "6b0dd0576eec03ecea8b29ec691fcb58f079e22c6d8d34553ac80b11ab73da6a"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

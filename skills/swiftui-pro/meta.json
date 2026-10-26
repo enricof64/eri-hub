@@ -1,0 +1,117 @@
+{
+  "id": "swiftui-pro",
+  "name": "swiftui-pro",
+  "description": "Comprehensively reviews SwiftUI code for best practices on modern APIs, maintainability, and performance. Use when reading, writing, or reviewing SwiftUI projects.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "f2920b6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/twostraws/SwiftUI-Agent-Skill/tree/f2920b63995263f57b3e198674e89a602efba6d2/swiftui-pro",
+    "upstream_licence": "MIT",
+    "upstream_ref": "f2920b63995263f57b3e198674e89a602efba6d2"
+  },
+  "authors": [
+    "Paul Hudson (twostraws/SwiftUI-Agent-Skill)"
+  ],
+  "tags": [
+    "collection:twostraws",
+    "ios",
+    "swift",
+    "swiftui"
+  ],
+  "chars": 5740,
+  "tokens": 1435,
+  "sha256": "21a4413a6a3e5cc0939f41ef770d0b2e3b50e2fe85b10ee62e3ac19a62063b72",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 6019,
+      "sha256": "fc62139e262bd364cbbcab9b9f97557cd3fd6d2d4f73c4fab039d562fc324643"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "bytes": 330,
+      "sha256": "429c39b71692d4dc86e2b616f28b7e7f56207361c5b5a0b06df4746af96d5fa3"
+    },
+    {
+      "path": "assets/swiftui-pro-icon.png",
+      "bytes": 3117,
+      "sha256": "51a28a5834e6d251def3c562712db1e2124e6d67b62be89fe4c1ca628e37a70a"
+    },
+    {
+      "path": "assets/swiftui-pro-icon.svg",
+      "bytes": 1533,
+      "sha256": "a15c0a3030f08ffcc442aed9b7f2f19840877e43f980ad4dfdef515e9aeb44b3"
+    },
+    {
+      "path": "references/accessibility.md",
+      "bytes": 2698,
+      "sha256": "46f865d3e5cf63f4394e8d55628e06897bf9eec7409d69331931225eac69a198"
+    },
+    {
+      "path": "references/api.md",
+      "bytes": 10801,
+      "sha256": "a12fb9dcc02093b560dd82e2882556d7cd2d6652edc0006eb24ebc14bc669448"
+    },
+    {
+      "path": "references/data.md",
+      "bytes": 6769,
+      "sha256": "291a81fb0fc1befebcafe576d9e35cc8d47bb4d63baef50f6f2292300be797dd"
+    },
+    {
+      "path": "references/design.md",
+      "bytes": 3562,
+      "sha256": "8f2d05504e4d51dc2a0d91d2b0a580457cd98d0145826e4c0bc35dc67f006793"
+    },
+    {
+      "path": "references/hygiene.md",
+      "bytes": 1393,
+      "sha256": "18c945717a842912180c218c10e7e76b496c11a87a77c1be65a504c70850877c"
+    },
+    {
+      "path": "references/localization.md",
+      "bytes": 2320,
+      "sha256": "54f1d15bd8f726409a72622964005d2732148da614dc022bf7729f68ab246571"
+    },
+    {
+      "path": "references/navigation.md",
+      "bytes": 2172,
+      "sha256": "24b95bbaa01970ff0a6625a7a201d81191ab1746dbe317bd7583d1f3f7ce53a3"
+    },
+    {
+      "path": "references/performance-plus.md",
+      "bytes": 3101,
+      "sha256": "b7c77ac07548f9f8b6440daab607b0fa22796fc498ca644e3fa9890ee7912068"
+    },
+    {
+      "path": "references/performance.md",
+      "bytes": 6664,
+      "sha256": "82ee00cc74109dd7e6296dc872d410742a8584ad6d0bc4ae902fad0220392e38"
+    },
+    {
+      "path": "references/resizability.md",
+      "bytes": 11077,
+      "sha256": "2e1a88a675fe2eaf326fb1a50fafae4123725e6b4278c311c875335651a60226"
+    },
+    {
+      "path": "references/swift.md",
+      "bytes": 4822,
+      "sha256": "fda431d8d1cc58bddc38a2075d5818b3d41df9b69886e8b1f6e0370ba1f9f773"
+    },
+    {
+      "path": "references/views.md",
+      "bytes": 6827,
+      "sha256": "e9c7ce9ef17e23b713a2565ee9d7f5db11e036adbae1a6b9c14d21d8b3dddce7"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "bundled_files"
+  ]
+}

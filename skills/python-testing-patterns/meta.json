@@ -1,0 +1,52 @@
+{
+  "id": "python-testing-patterns",
+  "name": "python-testing-patterns",
+  "description": "Implement comprehensive testing strategies with pytest, fixtures, mocking, and test-driven development. Use when writing Python tests, setting up test suites, or implementing testing best practices.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "0874a27",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/wshobson/agents/tree/0874a27b17a22e2b7c2e2bcd725768e0803cad06/plugins/python-development/skills/python-testing-patterns",
+    "upstream_licence": "MIT",
+    "upstream_ref": "0874a27b17a22e2b7c2e2bcd725768e0803cad06"
+  },
+  "authors": [
+    "Seth Hobson (wshobson/agents)"
+  ],
+  "tags": [
+    "collection:wshobson-agents",
+    "python",
+    "testing"
+  ],
+  "chars": 7030,
+  "tokens": 1758,
+  "sha256": "19eb067d7cc80d832e4cc3af86e9c1ca2a50ec8b2de3d5241df720320a1bfb56",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 7282,
+      "sha256": "a1020718f31629c2a5b20731cad1804dbb81b18800495c5cebdf16e6cac9c175"
+    },
+    {
+      "path": "references/advanced-patterns.md",
+      "bytes": 9454,
+      "sha256": "f560ee8b3cffc0fe971e78269bed21dc74f541c2056eae58d34259d9e537176a"
+    },
+    {
+      "path": "references/details.md",
+      "bytes": 9261,
+      "sha256": "baaa88e2997d960c19f981248b9e3e850e36e2cdf4d97b50297f5d9764826349"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "bundled_files",
+    "email"
+  ]
+}

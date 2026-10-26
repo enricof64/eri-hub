@@ -60,6 +60,107 @@
       "notice": "skills/adhd-focus/NOTICE"
     },
     {
+      "id": "agp-9-upgrade",
+      "name": "agp-9-upgrade",
+      "description": "Upgrades, or migrates, an Android project to use Android Gradle Plugin (AGP) version 9. Do not use this skill for migrating Kotlin Multiplatform (KMP) projects.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4ebabf2",
+      "licence": "Apache-2.0",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/android/skills/tree/4ebabf2b0fd6c04b7150023c8b612f80592a6226/build-system/agp/agp-9-upgrade",
+        "upstream_licence": "Apache-2.0",
+        "upstream_ref": "4ebabf2b0fd6c04b7150023c8b612f80592a6226"
+      },
+      "authors": [
+        "Google LLC (android/skills)"
+      ],
+      "tags": [
+        "collection:android-skills",
+        "android",
+        "gradle",
+        "agp"
+      ],
+      "chars": 3091,
+      "tokens": 773,
+      "sha256": "21adfd14c60a9b84a8a0dd02fd494074e71b6b23402133e680847ed1af0d4d03",
+      "has_scripts": false,
+      "flags": [
+        "bundled_files",
+        "multiline_front_matter"
+      ],
+      "bundle": {
+        "files": 7,
+        "bytes": 76208
+      },
+      "meta": "skills/agp-9-upgrade/meta.json",
+      "path": "skills/agp-9-upgrade/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/agp-9-upgrade/SKILL.md",
+          "sha256": "21adfd14c60a9b84a8a0dd02fd494074e71b6b23402133e680847ed1af0d4d03",
+          "name": "agp-9-upgrade",
+          "description": "Upgrades, or migrates, an Android project to use Android Gradle Plugin (AGP) version 9. Do not use this skill for migrating Kotlin Multiplatform (KMP) projects."
+        }
+      },
+      "notice": "skills/agp-9-upgrade/NOTICE"
+    },
+    {
+      "id": "android-emulator",
+      "name": "Android emulator, headless",
+      "description": "Build and test an Android app on a Linux server with no screen — Gradle tests, lint and builds in an SDK container, a headless emulator, adb install, instrumentation tests, screenshots of screens and home-screen widgets, logcat and R8 crashes.",
+      "languages": [
+        "en",
+        "it"
+      ],
+      "multilingual": true,
+      "mode": "on_request",
+      "version": "1",
+      "licence": "MIT",
+      "source": {
+        "kind": "original"
+      },
+      "authors": [
+        "Second Brain hub"
+      ],
+      "tags": [
+        "android",
+        "emulator",
+        "testing",
+        "adb",
+        "gradle"
+      ],
+      "chars": 8809,
+      "tokens": 2203,
+      "sha256": "eaca2bb5ecba1e7dfec779fd6433ede0fd05cb34fc63e09240ba0f1d9bf6aa26",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 2,
+        "bytes": 18870
+      },
+      "meta": "skills/android-emulator/meta.json",
+      "path": "skills/android-emulator/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/android-emulator/SKILL.md",
+          "sha256": "eaca2bb5ecba1e7dfec779fd6433ede0fd05cb34fc63e09240ba0f1d9bf6aa26",
+          "name": "Android emulator, headless",
+          "description": "Build and test an Android app on a Linux server with no screen — Gradle tests, lint and builds in an SDK container, a headless emulator, adb install, instrumentation tests, screenshots of screens and home-screen widgets, logcat and R8 crashes."
+        },
+        "it": {
+          "path": "skills/android-emulator/SKILL.it.md",
+          "sha256": "4b57e281dcb1739505bb4fbe1c74f226480601e049bbede425863484e5af5f8a",
+          "name": "Emulatore Android senza schermo",
+          "description": "Costruire e provare un'app Android su un server Linux senza schermo — test, lint e build Gradle in un container con l'SDK, emulatore senza finestra, installazione con adb, test di strumentazione, screenshot di schermate e widget, logcat e crash da R8."
+        }
+      }
+    },
+    {
       "id": "brainstorming",
       "name": "brainstorming",
       "description": "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation).",
@@ -440,6 +541,104 @@
       "notice": "skills/dispatching-parallel-agents/NOTICE"
     },
     {
+      "id": "docker-unraid",
+      "name": "Docker on Unraid",
+      "description": "Safe Docker Compose work on an Unraid server — Compose Manager layout, backups before edits, in-place edits of bind-mounted files, restart vs recreate, healthchecks, logs and rollback.",
+      "languages": [
+        "en",
+        "it"
+      ],
+      "multilingual": true,
+      "mode": "on_request",
+      "version": "1",
+      "licence": "MIT",
+      "source": {
+        "kind": "original"
+      },
+      "authors": [
+        "Second Brain hub"
+      ],
+      "tags": [
+        "docker",
+        "unraid",
+        "homelab",
+        "ops"
+      ],
+      "chars": 9196,
+      "tokens": 2299,
+      "sha256": "989e78ee1e2b601848c5c399ded870adf113f1ec5997d1b58f140e621316bcc0",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 2,
+        "bytes": 19739
+      },
+      "meta": "skills/docker-unraid/meta.json",
+      "path": "skills/docker-unraid/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/docker-unraid/SKILL.md",
+          "sha256": "989e78ee1e2b601848c5c399ded870adf113f1ec5997d1b58f140e621316bcc0",
+          "name": "Docker on Unraid",
+          "description": "Safe Docker Compose work on an Unraid server — Compose Manager layout, backups before edits, in-place edits of bind-mounted files, restart vs recreate, healthchecks, logs and rollback."
+        },
+        "it": {
+          "path": "skills/docker-unraid/SKILL.it.md",
+          "sha256": "ca90d44ec7e40d859290cf88290a2785631dadba307854fe7b54d7beb1227df3",
+          "name": "Docker su Unraid",
+          "description": "Lavorare in sicurezza con Docker Compose su un server Unraid — struttura di Compose Manager, backup prima di modificare, modifiche sul posto dei file montati, restart o ricreazione, healthcheck, log e rollback."
+        }
+      }
+    },
+    {
+      "id": "edge-to-edge",
+      "name": "edge-to-edge",
+      "description": "Use this skill to migrate your Jetpack Compose app to add adaptive edge-to-edge support and troubleshoot common issues. Use this skill to fix UI components (like buttons or lists) that are obscured by or overlapping with the navigation bar or status bar, fix IME insets, and fix system bar legibility.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4ebabf2",
+      "licence": "Apache-2.0",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/android/skills/tree/4ebabf2b0fd6c04b7150023c8b612f80592a6226/system/edge-to-edge",
+        "upstream_licence": "Apache-2.0",
+        "upstream_ref": "4ebabf2b0fd6c04b7150023c8b612f80592a6226"
+      },
+      "authors": [
+        "Google LLC (android/skills)"
+      ],
+      "tags": [
+        "collection:android-skills",
+        "android",
+        "compose"
+      ],
+      "chars": 13881,
+      "tokens": 3471,
+      "sha256": "6f2d973c9467290cfe1d42acba00997cdb8440e45c1fc055c1a5375fae4e91ca",
+      "has_scripts": false,
+      "flags": [
+        "multiline_front_matter"
+      ],
+      "bundle": {
+        "files": 1,
+        "bytes": 14433
+      },
+      "meta": "skills/edge-to-edge/meta.json",
+      "path": "skills/edge-to-edge/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/edge-to-edge/SKILL.md",
+          "sha256": "6f2d973c9467290cfe1d42acba00997cdb8440e45c1fc055c1a5375fae4e91ca",
+          "name": "edge-to-edge",
+          "description": "Use this skill to migrate your Jetpack Compose app to add adaptive edge-to-edge support and troubleshoot common issues. Use this skill to fix UI components (like buttons or lists) that are obscured by or overlapping with the navigation bar or status bar, fix IME insets, and fix system bar legibility."
+        }
+      },
+      "notice": "skills/edge-to-edge/NOTICE"
+    },
+    {
       "id": "executing-plans",
       "name": "executing-plans",
       "description": "Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available",
@@ -487,6 +686,56 @@
       "notice": "skills/executing-plans/NOTICE"
     },
     {
+      "id": "fastapi-templates",
+      "name": "fastapi-templates",
+      "description": "Create production-ready FastAPI projects with async patterns, dependency injection, and comprehensive error handling. Use when building new FastAPI applications or setting up backend API projects.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "0874a27",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/wshobson/agents/tree/0874a27b17a22e2b7c2e2bcd725768e0803cad06/plugins/api-scaffolding/skills/fastapi-templates",
+        "upstream_licence": "MIT",
+        "upstream_ref": "0874a27b17a22e2b7c2e2bcd725768e0803cad06"
+      },
+      "authors": [
+        "Seth Hobson (wshobson/agents)"
+      ],
+      "tags": [
+        "collection:wshobson-agents",
+        "python",
+        "fastapi",
+        "api"
+      ],
+      "chars": 4037,
+      "tokens": 1010,
+      "sha256": "e270f3bab480dd2a458857fadae94fa23d0d1b8d499860be3eaef67ddcf7e23a",
+      "has_scripts": false,
+      "flags": [
+        "bundled_files",
+        "email"
+      ],
+      "bundle": {
+        "files": 2,
+        "bytes": 17516
+      },
+      "meta": "skills/fastapi-templates/meta.json",
+      "path": "skills/fastapi-templates/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/fastapi-templates/SKILL.md",
+          "sha256": "e270f3bab480dd2a458857fadae94fa23d0d1b8d499860be3eaef67ddcf7e23a",
+          "name": "fastapi-templates",
+          "description": "Create production-ready FastAPI projects with async patterns, dependency injection, and comprehensive error handling. Use when building new FastAPI applications or setting up backend API projects."
+        }
+      },
+      "notice": "skills/fastapi-templates/NOTICE"
+    },
+    {
       "id": "finishing-a-development-branch",
       "name": "finishing-a-development-branch",
       "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work",
@@ -530,6 +779,197 @@
         }
       },
       "notice": "skills/finishing-a-development-branch/NOTICE"
+    },
+    {
+      "id": "frontend-design",
+      "name": "frontend-design",
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "dbd4588",
+      "licence": "Apache-2.0",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/anthropics/skills/tree/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/frontend-design",
+        "upstream_licence": "Apache-2.0",
+        "upstream_ref": "dbd4588f9e1033efb41dad4bef2f7947c8993d44"
+      },
+      "authors": [
+        "Anthropic (anthropics/skills)"
+      ],
+      "tags": [
+        "collection:anthropics-skills",
+        "design",
+        "frontend"
+      ],
+      "chars": 9074,
+      "tokens": 2269,
+      "sha256": "f46b32cb11564c2f84db03b218e12b3c776692ce6d6a980312eb34b8b1a2785c",
+      "has_scripts": false,
+      "flags": [
+        "bundled_files"
+      ],
+      "bundle": {
+        "files": 2,
+        "bytes": 19564
+      },
+      "meta": "skills/frontend-design/meta.json",
+      "path": "skills/frontend-design/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/frontend-design/SKILL.md",
+          "sha256": "f46b32cb11564c2f84db03b218e12b3c776692ce6d6a980312eb34b8b1a2785c",
+          "name": "frontend-design",
+          "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults."
+        }
+      },
+      "notice": "skills/frontend-design/NOTICE"
+    },
+    {
+      "id": "frontend-ui-engineering",
+      "name": "frontend-ui-engineering",
+      "description": "Builds production-quality, accessible, responsive user-facing UIs. Use when building or modifying interfaces and pages, creating components, implementing layouts, meeting WCAG accessibility requirements, managing state, or when the output needs to look and feel production-quality rather than AI-generated.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "aeac41d",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/addyosmani/agent-skills/tree/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/frontend-ui-engineering",
+        "upstream_licence": "MIT",
+        "upstream_ref": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+      },
+      "authors": [
+        "Addy Osmani (addyosmani/agent-skills)"
+      ],
+      "tags": [
+        "collection:addyosmani-agent-skills",
+        "frontend",
+        "web",
+        "accessibility"
+      ],
+      "chars": 11329,
+      "tokens": 2833,
+      "sha256": "1849cf138dc118a414c96235edba0829e5ae3fe2a77812eee50360a01bc1f0f8",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 11721
+      },
+      "meta": "skills/frontend-ui-engineering/meta.json",
+      "path": "skills/frontend-ui-engineering/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/frontend-ui-engineering/SKILL.md",
+          "sha256": "1849cf138dc118a414c96235edba0829e5ae3fe2a77812eee50360a01bc1f0f8",
+          "name": "frontend-ui-engineering",
+          "description": "Builds production-quality, accessible, responsive user-facing UIs. Use when building or modifying interfaces and pages, creating components, implementing layouts, meeting WCAG accessibility requirements, managing state, or when the output needs to look and feel production-quality rather than AI-generated."
+        }
+      },
+      "notice": "skills/frontend-ui-engineering/NOTICE"
+    },
+    {
+      "id": "git-workflow-and-versioning",
+      "name": "git-workflow-and-versioning",
+      "description": "Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, splitting uncommitted work in a messy working tree into clean atomic commits, opening or reviewing a pull request (PR), pushing to a remote, or when you need to organize work across multiple parallel streams. Use when cutting a release, choosing a semantic version bump, tagging, or writing a changelog.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "aeac41d",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/addyosmani/agent-skills/tree/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/git-workflow-and-versioning",
+        "upstream_licence": "MIT",
+        "upstream_ref": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+      },
+      "authors": [
+        "Addy Osmani (addyosmani/agent-skills)"
+      ],
+      "tags": [
+        "collection:addyosmani-agent-skills",
+        "git",
+        "workflow"
+      ],
+      "chars": 13381,
+      "tokens": 3346,
+      "sha256": "ede12e2c70edac4d262753384de9f2049038bfe2280fa115502cb0e582b59179",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 14141
+      },
+      "meta": "skills/git-workflow-and-versioning/meta.json",
+      "path": "skills/git-workflow-and-versioning/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/git-workflow-and-versioning/SKILL.md",
+          "sha256": "ede12e2c70edac4d262753384de9f2049038bfe2280fa115502cb0e582b59179",
+          "name": "git-workflow-and-versioning",
+          "description": "Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, splitting uncommitted work in a messy working tree into clean atomic commits, opening or reviewing a pull request (PR), pushing to a remote, or when you need to organize work across multiple parallel streams. Use when cutting a release, choosing a semantic version bump, tagging, or writing a changelog."
+        }
+      },
+      "notice": "skills/git-workflow-and-versioning/NOTICE"
+    },
+    {
+      "id": "glance-canonical-layouts",
+      "name": "glance-canonical-layouts",
+      "description": "Use this skill to create home screen widgets using Jetpack Glance Canonical Layouts from the Android Platform Samples project, or when asked to implement standard widget layout patterns (including Check List, Image Grid, Snap Scrolling, and Standard Toolbar).",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4ebabf2",
+      "licence": "Apache-2.0",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/android/skills/tree/4ebabf2b0fd6c04b7150023c8b612f80592a6226/system/glance-canonical-layouts",
+        "upstream_licence": "Apache-2.0",
+        "upstream_ref": "4ebabf2b0fd6c04b7150023c8b612f80592a6226"
+      },
+      "authors": [
+        "Google LLC (android/skills)"
+      ],
+      "tags": [
+        "collection:android-skills",
+        "android",
+        "glance",
+        "widgets"
+      ],
+      "chars": 23835,
+      "tokens": 5959,
+      "sha256": "8eb2a6f20a909e3f05eac22756d5464422822c339f8c7b32da814947a5523d44",
+      "has_scripts": false,
+      "flags": [
+        "bundled_files",
+        "multiline_front_matter"
+      ],
+      "bundle": {
+        "files": 88,
+        "bytes": 362148
+      },
+      "meta": "skills/glance-canonical-layouts/meta.json",
+      "path": "skills/glance-canonical-layouts/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/glance-canonical-layouts/SKILL.md",
+          "sha256": "8eb2a6f20a909e3f05eac22756d5464422822c339f8c7b32da814947a5523d44",
+          "name": "glance-canonical-layouts",
+          "description": "Use this skill to create home screen widgets using Jetpack Glance Canonical Layouts from the Android Platform Samples project, or when asked to implement standard widget layout patterns (including Check List, Image Grid, Snap Scrolling, and Standard Toolbar)."
+        }
+      },
+      "notice": "skills/glance-canonical-layouts/NOTICE"
     },
     {
       "id": "investigate-first",
@@ -577,6 +1017,57 @@
         }
       },
       "notice": "skills/investigate-first/NOTICE"
+    },
+    {
+      "id": "jetpack-compose-performance",
+      "name": "jetpack-compose-performance",
+      "description": "Diagnose and optimize Android Jetpack Compose UI code. Use this skill when analyzing performance bottlenecks of existing code to minimize recomposition overhead and prevent dropped frames and UI lag.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4ebabf2",
+      "licence": "Apache-2.0",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/android/skills/tree/4ebabf2b0fd6c04b7150023c8b612f80592a6226/jetpack-compose/jetpack-compose-performance",
+        "upstream_licence": "Apache-2.0",
+        "upstream_ref": "4ebabf2b0fd6c04b7150023c8b612f80592a6226"
+      },
+      "authors": [
+        "Google LLC (android/skills)"
+      ],
+      "tags": [
+        "collection:android-skills",
+        "android",
+        "compose",
+        "performance"
+      ],
+      "chars": 20229,
+      "tokens": 5058,
+      "sha256": "00cac185ae5a43af0c0c0cc0cc227bd0edfd54e63616713ccb9278f58f73a5e3",
+      "has_scripts": false,
+      "flags": [
+        "bundled_files",
+        "email",
+        "multiline_front_matter"
+      ],
+      "bundle": {
+        "files": 10,
+        "bytes": 152836
+      },
+      "meta": "skills/jetpack-compose-performance/meta.json",
+      "path": "skills/jetpack-compose-performance/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/jetpack-compose-performance/SKILL.md",
+          "sha256": "00cac185ae5a43af0c0c0cc0cc227bd0edfd54e63616713ccb9278f58f73a5e3",
+          "name": "jetpack-compose-performance",
+          "description": "Diagnose and optimize Android Jetpack Compose UI code. Use this skill when analyzing performance bottlenecks of existing code to minimize recomposition overhead and prevent dropped frames and UI lag."
+        }
+      },
+      "notice": "skills/jetpack-compose-performance/NOTICE"
     },
     {
       "id": "lean-build",
@@ -1003,6 +1494,105 @@
       "notice": "skills/ponytail-review/NOTICE"
     },
     {
+      "id": "python-testing-patterns",
+      "name": "python-testing-patterns",
+      "description": "Implement comprehensive testing strategies with pytest, fixtures, mocking, and test-driven development. Use when writing Python tests, setting up test suites, or implementing testing best practices.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "0874a27",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/wshobson/agents/tree/0874a27b17a22e2b7c2e2bcd725768e0803cad06/plugins/python-development/skills/python-testing-patterns",
+        "upstream_licence": "MIT",
+        "upstream_ref": "0874a27b17a22e2b7c2e2bcd725768e0803cad06"
+      },
+      "authors": [
+        "Seth Hobson (wshobson/agents)"
+      ],
+      "tags": [
+        "collection:wshobson-agents",
+        "python",
+        "testing"
+      ],
+      "chars": 7030,
+      "tokens": 1758,
+      "sha256": "19eb067d7cc80d832e4cc3af86e9c1ca2a50ec8b2de3d5241df720320a1bfb56",
+      "has_scripts": false,
+      "flags": [
+        "bundled_files",
+        "email"
+      ],
+      "bundle": {
+        "files": 3,
+        "bytes": 25997
+      },
+      "meta": "skills/python-testing-patterns/meta.json",
+      "path": "skills/python-testing-patterns/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/python-testing-patterns/SKILL.md",
+          "sha256": "19eb067d7cc80d832e4cc3af86e9c1ca2a50ec8b2de3d5241df720320a1bfb56",
+          "name": "python-testing-patterns",
+          "description": "Implement comprehensive testing strategies with pytest, fixtures, mocking, and test-driven development. Use when writing Python tests, setting up test suites, or implementing testing best practices."
+        }
+      },
+      "notice": "skills/python-testing-patterns/NOTICE"
+    },
+    {
+      "id": "r8-keep-rules",
+      "name": "r8-keep-rules",
+      "description": "Review an Android app's R8/ProGuard setup and keep rules — missing optimizations, global disable flags, package-wide or redundant library rules, reflection that really needs a rule — and diagnose release-only crashes caused by shrinking. Use when optimizing app size, cleaning proguard-rules.pro, or when a minified release build crashes and the debug build does not.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "1",
+      "licence": "Apache-2.0",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/android/skills/tree/4ebabf2b0fd6c04b7150023c8b612f80592a6226/performance/r8-analyzer",
+        "upstream_licence": "Apache-2.0",
+        "upstream_ref": "4ebabf2b0fd6c04b7150023c8b612f80592a6226",
+        "changes": "Adapted from the r8-analyzer skill of android/skills (performance/r8-analyzer): kept the configuration check, the heuristic analysis path, the keep-rule impact hierarchy, the redundant-library-rules guide, the reflection guide and the report format, condensed into one text-only file. Removed the paths that run Python conversion/analysis scripts (not shipped upstream either) and links to bundled references. Added a section on diagnosing release-only crashes after shrinking (retrace with mapping.txt, narrowest rule)."
+      },
+      "authors": [
+        "Google LLC (android/skills)",
+        "Second Brain hub (adaptation)"
+      ],
+      "tags": [
+        "collection:android-skills",
+        "android",
+        "r8",
+        "proguard",
+        "gradle"
+      ],
+      "chars": 8451,
+      "tokens": 2113,
+      "sha256": "f21fa00170ee0c17d7085cdd4b2ef914867c4e42e7ae9b294d573fc4afec70fd",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 8990
+      },
+      "meta": "skills/r8-keep-rules/meta.json",
+      "path": "skills/r8-keep-rules/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/r8-keep-rules/SKILL.md",
+          "sha256": "f21fa00170ee0c17d7085cdd4b2ef914867c4e42e7ae9b294d573fc4afec70fd",
+          "name": "r8-keep-rules",
+          "description": "Review an Android app's R8/ProGuard setup and keep rules — missing optimizations, global disable flags, package-wide or redundant library rules, reflection that really needs a rule — and diagnose release-only crashes caused by shrinking. Use when optimizing app size, cleaning proguard-rules.pro, or when a minified release build crashes and the debug build does not."
+        }
+      },
+      "notice": "skills/r8-keep-rules/NOTICE"
+    },
+    {
       "id": "receiving-code-review",
       "name": "receiving-code-review",
       "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind implementation",
@@ -1142,6 +1732,53 @@
       "notice": "skills/safe-refactor/NOTICE"
     },
     {
+      "id": "security-and-hardening",
+      "name": "security-and-hardening",
+      "description": "Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data storage, or external integrations, or when checking a login flow is safe against the OWASP Top Ten. Use when building any feature that accepts untrusted data, manages user sessions, or interacts with third-party services. Use when auditing dependencies for known vulnerabilities, triaging package-manager audit findings, or assessing supply-chain risk in a new package. Use when personal data or privacy compliance (GDPR, CCPA) is involved.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "aeac41d",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/addyosmani/agent-skills/tree/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/security-and-hardening",
+        "upstream_licence": "MIT",
+        "upstream_ref": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+      },
+      "authors": [
+        "Addy Osmani (addyosmani/agent-skills)"
+      ],
+      "tags": [
+        "collection:addyosmani-agent-skills",
+        "security"
+      ],
+      "chars": 16896,
+      "tokens": 4224,
+      "sha256": "dc91ff13d73058f0a685e6104fae5cac8244d3b93f97ad962a3a43d730683156",
+      "has_scripts": false,
+      "flags": [
+        "bundled_files"
+      ],
+      "bundle": {
+        "files": 2,
+        "bytes": 30595
+      },
+      "meta": "skills/security-and-hardening/meta.json",
+      "path": "skills/security-and-hardening/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/security-and-hardening/SKILL.md",
+          "sha256": "dc91ff13d73058f0a685e6104fae5cac8244d3b93f97ad962a3a43d730683156",
+          "name": "security-and-hardening",
+          "description": "Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data storage, or external integrations, or when checking a login flow is safe against the OWASP Top Ten. Use when building any feature that accepts untrusted data, manages user sessions, or interacts with third-party services. Use when auditing dependencies for known vulnerabilities, triaging package-manager audit findings, or assessing supply-chain risk in a new package. Use when personal data or privacy compliance (GDPR, CCPA) is involved."
+        }
+      },
+      "notice": "skills/security-and-hardening/NOTICE"
+    },
+    {
       "id": "subagent-driven-development",
       "name": "subagent-driven-development",
       "description": "Use when executing implementation plans with independent tasks in the current session",
@@ -1236,6 +1873,153 @@
       "notice": "skills/surgical-patch/NOTICE"
     },
     {
+      "id": "swift-testing-pro",
+      "name": "swift-testing-pro",
+      "description": "Writes, reviews, and improves Swift Testing code using modern APIs and best practices. Use when reading, writing, or reviewing projects that use Swift Testing.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "8a93db5",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/twostraws/Swift-Testing-Agent-Skill/tree/8a93db551ccc3954658094eb6123fd80fde581eb/swift-testing-pro",
+        "upstream_licence": "MIT",
+        "upstream_ref": "8a93db551ccc3954658094eb6123fd80fde581eb"
+      },
+      "authors": [
+        "Paul Hudson (twostraws/Swift-Testing-Agent-Skill)"
+      ],
+      "tags": [
+        "collection:twostraws",
+        "ios",
+        "swift",
+        "testing"
+      ],
+      "chars": 4029,
+      "tokens": 1008,
+      "sha256": "6d96bd68bf16ed175c65c0a10855d0cff22d9045811a3f5a99187cb804d8e03e",
+      "has_scripts": false,
+      "flags": [
+        "bundled_files"
+      ],
+      "bundle": {
+        "files": 9,
+        "bytes": 45120
+      },
+      "meta": "skills/swift-testing-pro/meta.json",
+      "path": "skills/swift-testing-pro/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/swift-testing-pro/SKILL.md",
+          "sha256": "6d96bd68bf16ed175c65c0a10855d0cff22d9045811a3f5a99187cb804d8e03e",
+          "name": "swift-testing-pro",
+          "description": "Writes, reviews, and improves Swift Testing code using modern APIs and best practices. Use when reading, writing, or reviewing projects that use Swift Testing."
+        }
+      },
+      "notice": "skills/swift-testing-pro/NOTICE"
+    },
+    {
+      "id": "swiftdata-pro",
+      "name": "swiftdata-pro",
+      "description": "Writes, reviews, and improves SwiftData code using modern APIs and best practices. Use when reading, writing, or reviewing projects that use SwiftData.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "8051f17",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/twostraws/SwiftData-Agent-Skill/tree/8051f177a0076e7fd45bdf4ee687b070ba58fdc6/swiftdata-pro",
+        "upstream_licence": "MIT",
+        "upstream_ref": "8051f177a0076e7fd45bdf4ee687b070ba58fdc6"
+      },
+      "authors": [
+        "Paul Hudson (twostraws/SwiftData-Agent-Skill)"
+      ],
+      "tags": [
+        "collection:twostraws",
+        "ios",
+        "swift",
+        "swiftdata"
+      ],
+      "chars": 3461,
+      "tokens": 866,
+      "sha256": "b37b6e731ed87cfd051af418e2c9577755f2928023f761f273496c78938c425d",
+      "has_scripts": false,
+      "flags": [
+        "bundled_files"
+      ],
+      "bundle": {
+        "files": 9,
+        "bytes": 20331
+      },
+      "meta": "skills/swiftdata-pro/meta.json",
+      "path": "skills/swiftdata-pro/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/swiftdata-pro/SKILL.md",
+          "sha256": "b37b6e731ed87cfd051af418e2c9577755f2928023f761f273496c78938c425d",
+          "name": "swiftdata-pro",
+          "description": "Writes, reviews, and improves SwiftData code using modern APIs and best practices. Use when reading, writing, or reviewing projects that use SwiftData."
+        }
+      },
+      "notice": "skills/swiftdata-pro/NOTICE"
+    },
+    {
+      "id": "swiftui-pro",
+      "name": "swiftui-pro",
+      "description": "Comprehensively reviews SwiftUI code for best practices on modern APIs, maintainability, and performance. Use when reading, writing, or reviewing SwiftUI projects.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "f2920b6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/twostraws/SwiftUI-Agent-Skill/tree/f2920b63995263f57b3e198674e89a602efba6d2/swiftui-pro",
+        "upstream_licence": "MIT",
+        "upstream_ref": "f2920b63995263f57b3e198674e89a602efba6d2"
+      },
+      "authors": [
+        "Paul Hudson (twostraws/SwiftUI-Agent-Skill)"
+      ],
+      "tags": [
+        "collection:twostraws",
+        "ios",
+        "swift",
+        "swiftui"
+      ],
+      "chars": 5740,
+      "tokens": 1435,
+      "sha256": "21a4413a6a3e5cc0939f41ef770d0b2e3b50e2fe85b10ee62e3ac19a62063b72",
+      "has_scripts": false,
+      "flags": [
+        "bundled_files"
+      ],
+      "bundle": {
+        "files": 16,
+        "bytes": 73205
+      },
+      "meta": "skills/swiftui-pro/meta.json",
+      "path": "skills/swiftui-pro/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/swiftui-pro/SKILL.md",
+          "sha256": "21a4413a6a3e5cc0939f41ef770d0b2e3b50e2fe85b10ee62e3ac19a62063b72",
+          "name": "swiftui-pro",
+          "description": "Comprehensively reviews SwiftUI code for best practices on modern APIs, maintainability, and performance. Use when reading, writing, or reviewing SwiftUI projects."
+        }
+      },
+      "notice": "skills/swiftui-pro/NOTICE"
+    },
+    {
       "id": "systematic-debugging",
       "name": "systematic-debugging",
       "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
@@ -1328,6 +2112,55 @@
         }
       },
       "notice": "skills/test-driven-development/NOTICE"
+    },
+    {
+      "id": "testing-setup",
+      "name": "testing-setup",
+      "description": "Analyze and create a testing strategy for Android apps - install testing libraries, set up test infrastructure, create harnesses for unit tests, UI tests, screenshot tests, and end-to-end tests.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4ebabf2",
+      "licence": "Apache-2.0",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/android/skills/tree/4ebabf2b0fd6c04b7150023c8b612f80592a6226/testing/testing-setup",
+        "upstream_licence": "Apache-2.0",
+        "upstream_ref": "4ebabf2b0fd6c04b7150023c8b612f80592a6226"
+      },
+      "authors": [
+        "Google LLC (android/skills)"
+      ],
+      "tags": [
+        "collection:android-skills",
+        "android",
+        "testing"
+      ],
+      "chars": 9810,
+      "tokens": 2453,
+      "sha256": "4a966fe68b2cc1a0ac6965ff1fa6a4aaefaa095769e6f25bdd05b75fcbea61a8",
+      "has_scripts": false,
+      "flags": [
+        "bundled_files",
+        "multiline_front_matter"
+      ],
+      "bundle": {
+        "files": 5,
+        "bytes": 61023
+      },
+      "meta": "skills/testing-setup/meta.json",
+      "path": "skills/testing-setup/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/testing-setup/SKILL.md",
+          "sha256": "4a966fe68b2cc1a0ac6965ff1fa6a4aaefaa095769e6f25bdd05b75fcbea61a8",
+          "name": "testing-setup",
+          "description": "Analyze and create a testing strategy for Android apps - install testing libraries, set up test infrastructure, create harnesses for unit tests, UI tests, screenshot tests, and end-to-end tests."
+        }
+      },
+      "notice": "skills/testing-setup/NOTICE"
     },
     {
       "id": "ultracave",
@@ -1560,6 +2393,55 @@
         }
       },
       "notice": "skills/verify-and-stop/NOTICE"
+    },
+    {
+      "id": "web-interface-guidelines",
+      "name": "web-interface-guidelines",
+      "description": "Review UI code (HTML, CSS, React/JSX) against the Web Interface Guidelines: accessibility, focus, forms, motion, typography, performance, i18n. Use when asked to \"review my UI\", \"check accessibility\", \"audit design\", \"review UX\" or \"check my site against best practices\".",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "1",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/vercel-labs/web-interface-guidelines/blob/434b7f91364665f2f733b310ec54809bf8f37937/command.md",
+        "upstream_licence": "MIT",
+        "changes": "Turned the upstream command (command.md) into a skill: hub front matter added, the \"$ARGUMENTS\" line replaced by an instruction to review the files the user names (or ask). Rules and output format unchanged. Ships the text instead of fetching it at run time as Vercel's web-design-guidelines skill does."
+      },
+      "authors": [
+        "Vercel Labs (vercel-labs/web-interface-guidelines)"
+      ],
+      "tags": [
+        "collection:vercel-web-interface-guidelines",
+        "frontend",
+        "web",
+        "accessibility",
+        "design",
+        "review"
+      ],
+      "chars": 7956,
+      "tokens": 1989,
+      "sha256": "944d50af850393694668e154c1434831ef34070135c7184873352ba097aa3728",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 8363
+      },
+      "meta": "skills/web-interface-guidelines/meta.json",
+      "path": "skills/web-interface-guidelines/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/web-interface-guidelines/SKILL.md",
+          "sha256": "944d50af850393694668e154c1434831ef34070135c7184873352ba097aa3728",
+          "name": "web-interface-guidelines",
+          "description": "Review UI code (HTML, CSS, React/JSX) against the Web Interface Guidelines: accessibility, focus, forms, motion, typography, performance, i18n. Use when asked to \"review my UI\", \"check accessibility\", \"audit design\", \"review UX\" or \"check my site against best practices\"."
+        }
+      },
+      "notice": "skills/web-interface-guidelines/NOTICE"
     },
     {
       "id": "writing-plans",

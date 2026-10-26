@@ -1,0 +1,45 @@
+{
+  "id": "security-and-hardening",
+  "name": "security-and-hardening",
+  "description": "Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data storage, or external integrations, or when checking a login flow is safe against the OWASP Top Ten. Use when building any feature that accepts untrusted data, manages user sessions, or interacts with third-party services. Use when auditing dependencies for known vulnerabilities, triaging package-manager audit findings, or assessing supply-chain risk in a new package. Use when personal data or privacy compliance (GDPR, CCPA) is involved.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "aeac41d",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/addyosmani/agent-skills/tree/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/security-and-hardening",
+    "upstream_licence": "MIT",
+    "upstream_ref": "aeac41d4d005999432bb7312f7ff06383a91d59d"
+  },
+  "authors": [
+    "Addy Osmani (addyosmani/agent-skills)"
+  ],
+  "tags": [
+    "collection:addyosmani-agent-skills",
+    "security"
+  ],
+  "chars": 16896,
+  "tokens": 4224,
+  "sha256": "dc91ff13d73058f0a685e6104fae5cac8244d3b93f97ad962a3a43d730683156",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 17559,
+      "sha256": "2e3fc60eed5aba97fe416f3f3c9317fdb014a682925ec70a733c3ff99e4b9858"
+    },
+    {
+      "path": "references/hardening-patterns.md",
+      "bytes": 13036,
+      "sha256": "2e1b93a502b4cdb0258404441f3aab029b0cce4003fbbcc61af9a2de18bab9ab"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "bundled_files"
+  ]
+}

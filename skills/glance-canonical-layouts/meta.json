@@ -1,0 +1,478 @@
+{
+  "id": "glance-canonical-layouts",
+  "name": "glance-canonical-layouts",
+  "description": "Use this skill to create home screen widgets using Jetpack Glance Canonical Layouts from the Android Platform Samples project, or when asked to implement standard widget layout patterns (including Check List, Image Grid, Snap Scrolling, and Standard Toolbar).",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4ebabf2",
+  "licence": "Apache-2.0",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/android/skills/tree/4ebabf2b0fd6c04b7150023c8b612f80592a6226/system/glance-canonical-layouts",
+    "upstream_licence": "Apache-2.0",
+    "upstream_ref": "4ebabf2b0fd6c04b7150023c8b612f80592a6226"
+  },
+  "authors": [
+    "Google LLC (android/skills)"
+  ],
+  "tags": [
+    "collection:android-skills",
+    "android",
+    "glance",
+    "widgets"
+  ],
+  "chars": 23835,
+  "tokens": 5959,
+  "sha256": "8eb2a6f20a909e3f05eac22756d5464422822c339f8c7b32da814947a5523d44",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 24521,
+      "sha256": "7a6db0d7d91774103c7892f8f8571647e64fa1bd825cc28d9e9bdc79b2ef2dba"
+    },
+    {
+      "path": "references/ActionDemonstrationActivity.kt",
+      "bytes": 1629,
+      "sha256": "448bdeba443b50f765f6aeea5d847f271291069709af1c02a209b9a550bb0877"
+    },
+    {
+      "path": "references/CanonicalLayoutActivity.kt",
+      "bytes": 14076,
+      "sha256": "177797b791c441904722e4c76249a217f9445ff16f3d9c12d9854d5e0c56fe0e"
+    },
+    {
+      "path": "references/CollectionsKtx.kt",
+      "bytes": 1323,
+      "sha256": "b79b9cda4ba9e1d46a1af5e03843ea933cca76d542baa771c7828269a7307fb2"
+    },
+    {
+      "path": "references/collections/ActionListAppWidget.kt",
+      "bytes": 3360,
+      "sha256": "6c7d8fa7d902a57d607dc2a351511673f9e919885177b597d73df60aa0da1503"
+    },
+    {
+      "path": "references/collections/CheckListAppWidget.kt",
+      "bytes": 3623,
+      "sha256": "92afd5ae7c7e78182a55254e9ed015e56a609a5d62141e9be9c485353ff690a3"
+    },
+    {
+      "path": "references/collections/ImageGridAppWidget.kt",
+      "bytes": 3393,
+      "sha256": "35a3b0265d5bf0c36181d9c6ab303a325666a10b61498975f5890ae7a795b9cb"
+    },
+    {
+      "path": "references/collections/ImageTextListAppWidget.kt",
+      "bytes": 3519,
+      "sha256": "0a6f84e1a753ca89309f572aa5fb0b69f549342e5c1b0edc53902983a766a986"
+    },
+    {
+      "path": "references/collections/data/FakeActionListDataRepository.kt",
+      "bytes": 4606,
+      "sha256": "3414def6f7482c4aa43becd3daf4791b5048bc86ef4f6f22fafd8e1f05f3ffb1"
+    },
+    {
+      "path": "references/collections/data/FakeCheckListDataRepository.kt",
+      "bytes": 3853,
+      "sha256": "9a7bc50c16cb5da56ad40de3006a48151b99093397d9ca8a6f1e36096eea5113"
+    },
+    {
+      "path": "references/collections/data/FakeImageGridDataRepository.kt",
+      "bytes": 8375,
+      "sha256": "880af0508c39c7c519c3e58d11d06d3f879b10ec19147875aabaa0718b3d0e89"
+    },
+    {
+      "path": "references/collections/data/FakeImageTextListDataRepository.kt",
+      "bytes": 7330,
+      "sha256": "bf561e3bbbfec545f6e54c1eda30687f09311662427e04e68c382bb05b360ddd"
+    },
+    {
+      "path": "references/collections/layout/ActionListLayout.kt",
+      "bytes": 20141,
+      "sha256": "09878c7ca9afcb6f1a659f3323b099c737eaee205ee43fb044767c601e26f700"
+    },
+    {
+      "path": "references/collections/layout/CheckListLayout.kt",
+      "bytes": 17067,
+      "sha256": "ef77162ff6fb57349b28d55841f580cfc2f93c63b6776d363473a94da01f2b79"
+    },
+    {
+      "path": "references/collections/layout/EmptyListContent.kt",
+      "bytes": 900,
+      "sha256": "8947872ea9802c75754775ee44b8334fcf067aa70556846cdee7463533180b7c"
+    },
+    {
+      "path": "references/collections/layout/ImageGridLayout.kt",
+      "bytes": 13655,
+      "sha256": "67c6b146644240c9a6b8141f0d7d89d0bac9f3a89f77cfd8d2533bcba2f8e04a"
+    },
+    {
+      "path": "references/collections/layout/ImageTextListLayout.kt",
+      "bytes": 17444,
+      "sha256": "009da058a5828b5966eecd689e604b4d6a140b84edd1dc3661a4fe2b6e95872d"
+    },
+    {
+      "path": "references/collections/layout/ListItem.kt",
+      "bytes": 3168,
+      "sha256": "40477e44480dbfb0368fc3905034350038535f0ea548db3558ff7ef651fb88a3"
+    },
+    {
+      "path": "references/collections/layout/NoDataContent.kt",
+      "bytes": 2765,
+      "sha256": "00013f81ccedee426a38f846b3cd7d09d1334ca62fd18c3aa28afeaa3f3b5710"
+    },
+    {
+      "path": "references/collections/layout/RoundedScrollingLazyColumn.kt",
+      "bytes": 2875,
+      "sha256": "2bf28c28df96adf21fd0f45e7bbe37cc333de85c6d7e32971950a0a4ea84cc43"
+    },
+    {
+      "path": "references/collections/layout/RoundedScrollingLazyVerticalGrid.kt",
+      "bytes": 4354,
+      "sha256": "664cac4d5069e21dd650f531c21f1e45ffd7c9ef2ec384c4380abf768d692d08"
+    },
+    {
+      "path": "references/collections/layout/VerticalListItem.kt",
+      "bytes": 3507,
+      "sha256": "8820af1cf29f9a10f403275b3ddf316f5d8e425545d5503ec60467daff5c1d43"
+    },
+    {
+      "path": "references/res/drawable/four_side_cookie_background.xml",
+      "bytes": 1445,
+      "sha256": "c5aed80edd89e40678eb0b117c72dc5c9d36d4a277cbd93f676d1dafb76168fe"
+    },
+    {
+      "path": "references/res/drawable/sample_ac_icon.xml",
+      "bytes": 1385,
+      "sha256": "f53e98407ddb12ae9565c1aafc525ee63086c745c5b36c688a5a875c47a4b4c4"
+    },
+    {
+      "path": "references/res/drawable/sample_add_icon.xml",
+      "bytes": 315,
+      "sha256": "39128d138ed95e12abc78815db974e482fa62ac7eaf8ee84048d6711ef54e64f"
+    },
+    {
+      "path": "references/res/drawable/sample_app_logo.xml",
+      "bytes": 1120,
+      "sha256": "ef9fb1cadd3bad34bfb579dfd1c978c439d40ee577ed448a051ade47d915f84c"
+    },
+    {
+      "path": "references/res/drawable/sample_arrow_right_icon.xml",
+      "bytes": 365,
+      "sha256": "994681608e88936506268c0e86e01b196ab01fa17d444c78071c31fbd68a60f2"
+    },
+    {
+      "path": "references/res/drawable/sample_bulb_icon.xml",
+      "bytes": 651,
+      "sha256": "999c47152c6807f6bc05fb1eb5795d77b9f553b25f1343affc78569bcaf9752c"
+    },
+    {
+      "path": "references/res/drawable/sample_camera_icon.xml",
+      "bytes": 1235,
+      "sha256": "612b330ffe8541e00bc9c0286d7d6d4a608d8ba2e199c80e6125b221a412a4fb"
+    },
+    {
+      "path": "references/res/drawable/sample_checked_circle_icon.xml",
+      "bytes": 402,
+      "sha256": "09fbb57a5f1721f8b9865b929cea8430b37daff1ea540ccd5e18b47af631517e"
+    },
+    {
+      "path": "references/res/drawable/sample_circle_icon.xml",
+      "bytes": 415,
+      "sha256": "4fd53c4b6cca428574426fa7b34db80da127644749551f148c0eb85601701aeb"
+    },
+    {
+      "path": "references/res/drawable/sample_delete_icon.xml",
+      "bytes": 389,
+      "sha256": "1e6c00b361076d57301c6d2116ccf6a208ced4256a879b291769aca8b5bb1a39"
+    },
+    {
+      "path": "references/res/drawable/sample_door_icon.xml",
+      "bytes": 810,
+      "sha256": "02efda8eb5b489a8a39e4944ddd2af97bbb67df1b54b43cff3252135a015f105"
+    },
+    {
+      "path": "references/res/drawable/sample_edit_icon.xml",
+      "bytes": 520,
+      "sha256": "f55c760cf769770231a581cc80edf61e89e74ad7af4536edc5cb08d5f4851903"
+    },
+    {
+      "path": "references/res/drawable/sample_file_upload_icon.xml",
+      "bytes": 1062,
+      "sha256": "1230fa42c7d3a5ae4df49eb3d4143889066e36e6c4942db14acd60df0be6b525"
+    },
+    {
+      "path": "references/res/drawable/sample_grid_icon.xml",
+      "bytes": 968,
+      "sha256": "75b2fca1c2ea9804a60c59463d9574baf7b4be958760285f4bf7c5624ec3ec56"
+    },
+    {
+      "path": "references/res/drawable/sample_heart_icon.xml",
+      "bytes": 1149,
+      "sha256": "e8a55be8692e53d513ee346abeb2dc5a685a7cd57fb35efb8b0d0e9642c54209"
+    },
+    {
+      "path": "references/res/drawable/sample_home_icon.xml",
+      "bytes": 517,
+      "sha256": "2c458863cfebbcc9069d591a0cf464be335b3860147f9c0470709847045052fe"
+    },
+    {
+      "path": "references/res/drawable/sample_image_icon.xml",
+      "bytes": 846,
+      "sha256": "93bad8561841dd249c2a556a047fe0ae2b53fee04ce6efa111c8e5fc809ec534"
+    },
+    {
+      "path": "references/res/drawable/sample_info_icon.xml",
+      "bytes": 449,
+      "sha256": "adc5f4eb4d9399a9ab89679a4b10ac4158fb6900420fad17dd49cf1b2447c8e8"
+    },
+    {
+      "path": "references/res/drawable/sample_mic_icon.xml",
+      "bytes": 1284,
+      "sha256": "8a709b42cc4195d871b567a443bac32507ac31fdf38b5a7046c1a39b8feb51fb"
+    },
+    {
+      "path": "references/res/drawable/sample_no_data_icon.xml",
+      "bytes": 546,
+      "sha256": "1f7fb7ba4898c41742861c4ac8372a4071b4806378f9389de28afac3e300566c"
+    },
+    {
+      "path": "references/res/drawable/sample_pin_icon.xml",
+      "bytes": 488,
+      "sha256": "2eb1b5b11803fdc9293011e3f514532c9c530855ed3901179cc837f6b94f1602"
+    },
+    {
+      "path": "references/res/drawable/sample_power_settings_icon.xml",
+      "bytes": 499,
+      "sha256": "e214ea8a4837b847bdb4f66f66482aafe6cce5645e5585fde30dae6392e6f3ae"
+    },
+    {
+      "path": "references/res/drawable/sample_refresh_icon.xml",
+      "bytes": 490,
+      "sha256": "47686b3ce7c2d3cdc044ce932b134ec36c2760f8d07ea9d4707d22359597f021"
+    },
+    {
+      "path": "references/res/drawable/sample_scrim_gradient.xml",
+      "bytes": 1476,
+      "sha256": "06b9c3b2599f6eda9e79a6457ca5404825900821efd10d2e217feb1c01bef7f8"
+    },
+    {
+      "path": "references/res/drawable/sample_search_icon.xml",
+      "bytes": 1184,
+      "sha256": "2edc5e2c67d5ff295ede780f880dc3f98548efb26a0bd131b4bd7e586c12f673"
+    },
+    {
+      "path": "references/res/drawable/sample_share_icon.xml",
+      "bytes": 711,
+      "sha256": "7b386b88a82782f425af565cc0b967e3646db1884871ebd22cb0b8b426e9c826"
+    },
+    {
+      "path": "references/res/drawable/sample_snooze_icon.xml",
+      "bytes": 569,
+      "sha256": "17863c44e858b3ce73c9850c61ef30d34dbfcd8110393e3d3989a61bb2654e74"
+    },
+    {
+      "path": "references/res/drawable/sample_text_icon.xml",
+      "bytes": 491,
+      "sha256": "543fbb550d5cc983aba44e7e4648c1f03a5b0e1f8a4f6e8c6bb24ae09c33e8b9"
+    },
+    {
+      "path": "references/res/drawable/sample_thermostat_icon.xml",
+      "bytes": 937,
+      "sha256": "8b3d482c68fbe9bf1c650bce8dcd6da0aa036eb87c6a8c62596dbfc7683f8d37"
+    },
+    {
+      "path": "references/res/drawable/sample_videocam_icon.xml",
+      "bytes": 1066,
+      "sha256": "57b812ba782f07314072a72abd6fe76be3b87309f5467345f3df527203cfc44a"
+    },
+    {
+      "path": "references/res/values/dimens.xml",
+      "bytes": 8589,
+      "sha256": "34bbd525b277b9a382b972f01910d302505b46cd23096331919aaf0204d55ec4"
+    },
+    {
+      "path": "references/res/values/strings.xml",
+      "bytes": 5985,
+      "sha256": "496ca8e69ba441fcb57b306359fadc840129a9fedb4e85a0829a4f77f680eb8b"
+    },
+    {
+      "path": "references/res/xml/sample_action_list_widget_info.xml",
+      "bytes": 1753,
+      "sha256": "ad556579db45f8609a25fa88b65a41182662683f351270122985dbca4340393f"
+    },
+    {
+      "path": "references/res/xml/sample_check_list_widget_info.xml",
+      "bytes": 1817,
+      "sha256": "4603b08c82c288d58ae8c89eb0eef468d8220ebddc203413143a5d0f6bf03bff"
+    },
+    {
+      "path": "references/res/xml/sample_expressive_toolbar_widget_info.xml",
+      "bytes": 1649,
+      "sha256": "a9c617ed39a33b7e0b02e58c7afd985a620a7f598b111c6b317910134a1417c1"
+    },
+    {
+      "path": "references/res/xml/sample_full_bleed_image_widget_info.xml",
+      "bytes": 1432,
+      "sha256": "f1498bfb1bc67897d4bdfdf76840204a8d9ef71f85ad7f8bdf21c42e99e14ff7"
+    },
+    {
+      "path": "references/res/xml/sample_image_grid_widget_info.xml",
+      "bytes": 1744,
+      "sha256": "baf66280a92b6035ed511ba79506c1120f321b7249d30a991a2522239ac6aea3"
+    },
+    {
+      "path": "references/res/xml/sample_image_text_list_widget_info.xml",
+      "bytes": 1829,
+      "sha256": "d98f05672df606ee6c2af3f3d532be5f2d45d83dd78f10755131130b00a9a967"
+    },
+    {
+      "path": "references/res/xml/sample_long_text_widget_info.xml",
+      "bytes": 1511,
+      "sha256": "c335b5caf75a8678863b3e9c9cee0e0fc2d05e881031a2972a4d066f995041e7"
+    },
+    {
+      "path": "references/res/xml/sample_search_toolbar_widget_info.xml",
+      "bytes": 1584,
+      "sha256": "15a2a2c3d411f0c4e2c923e15773d0994a2d63a016de584aac56b18947c01a25"
+    },
+    {
+      "path": "references/res/xml/sample_text_with_image_widget_info.xml",
+      "bytes": 1588,
+      "sha256": "467b822a1218345d805fd6b5a2f886e21a385b8d8b3a775e760b1897409de9a1"
+    },
+    {
+      "path": "references/res/xml/sample_toolbar_widget_info.xml",
+      "bytes": 1550,
+      "sha256": "3a00ae1a258a4f51ba2883e68bfc091fab6e748c1c8e328176ac1fabea5816e9"
+    },
+    {
+      "path": "references/text/FullBleedImageAppWidget.kt",
+      "bytes": 3625,
+      "sha256": "2aa36a5c99fe2a6bd46134b04cb085524c593d55013491223109549645ba6ce2"
+    },
+    {
+      "path": "references/text/LongTextAppWidget.kt",
+      "bytes": 3160,
+      "sha256": "d6c29c965e1fe578fd4d4e4f6a8483e67f140f854811291bb154f025fc2f4fac"
+    },
+    {
+      "path": "references/text/TextWithImageAppWidget.kt",
+      "bytes": 3864,
+      "sha256": "7caeddb6fa37fdd2791b3df3429cb4247cec8e39bfb29b23292fa3e24f73dba9"
+    },
+    {
+      "path": "references/text/data/FakeLongTextRespository.kt",
+      "bytes": 3036,
+      "sha256": "fd67639a9bf500ea603e58be3edcb5efb849d98443c9bede923085f133262142"
+    },
+    {
+      "path": "references/text/data/FakeTextWithImageRepository.kt",
+      "bytes": 6069,
+      "sha256": "d66ece297b8a0345c3e973e8d400324a51323a4537d9b6b15e00391a07f48ab7"
+    },
+    {
+      "path": "references/text/layout/FullBleedImageLayout.kt",
+      "bytes": 7884,
+      "sha256": "8ee73e973b5a92a09485b168e996537e04cf5d1abef5aaa3c51836dcf3bb5992"
+    },
+    {
+      "path": "references/text/layout/LongTextLayout.kt",
+      "bytes": 12115,
+      "sha256": "7b61241522e81ecc10c6633cda1030a960e63468b64b21187870b46e09e7fe59"
+    },
+    {
+      "path": "references/text/layout/TextWithImageLayout.kt",
+      "bytes": 17290,
+      "sha256": "ada0efa853b08ea6e11ae22357fe8663a42f960ee6821edc1b8c4d538fb53602"
+    },
+    {
+      "path": "references/toolbars/ExpressiveToolbarAppWidget.kt",
+      "bytes": 3815,
+      "sha256": "d0f4e39cc3f2a4372a31881eea89c09b77f35734fd649a4969cc72af6de9c485"
+    },
+    {
+      "path": "references/toolbars/SearchToolBarAppWidget.kt",
+      "bytes": 3275,
+      "sha256": "fd6dca45f34bd43bd077fe162267451afc43ca55331980f0c33fb0f182eee8d0"
+    },
+    {
+      "path": "references/toolbars/ToolBarAppWidget.kt",
+      "bytes": 3504,
+      "sha256": "57bf8af004a9b398aa31931f227f71908c32683fe196f9a39df176ee4449c662"
+    },
+    {
+      "path": "references/toolbars/layout/Buttons.kt",
+      "bytes": 4752,
+      "sha256": "b56ba41a9e0ba3f94f80a443546b151bb849788be41b861980f6e0733339b94e"
+    },
+    {
+      "path": "references/toolbars/layout/ExpressiveToolbarLayout.kt",
+      "bytes": 15231,
+      "sha256": "5c6f3519207d2d1e26c24b8fe6414e2866826a6d732f71ab261faa3ef677f1df"
+    },
+    {
+      "path": "references/toolbars/layout/LayoutComponents.kt",
+      "bytes": 5693,
+      "sha256": "31ed958fe592ff33e34c3abbfb189e74030e5e2677d12477a2cc655d1bfce646"
+    },
+    {
+      "path": "references/toolbars/layout/SearchToolBarLayout.kt",
+      "bytes": 14998,
+      "sha256": "fbd2462b2f8aefe4094d547a31014bdadfc7afec6ebbe876519439cb6fa01137"
+    },
+    {
+      "path": "references/toolbars/layout/ToolBarLayout.kt",
+      "bytes": 16248,
+      "sha256": "90360bf244b471d3a717dad7fb9b0c395561f866c1689faea81c922b5db35518"
+    },
+    {
+      "path": "references/ui/theme/Color.kt",
+      "bytes": 313,
+      "sha256": "2edbf57bbcdbc42178470cadf2cfca87a5a5c48def30b44543d4fec4a04c57fc"
+    },
+    {
+      "path": "references/ui/theme/Theme.kt",
+      "bytes": 2122,
+      "sha256": "b977b9f7bdaa726243431c9f57a73691f3024aa8375653bb4ae786741e9ea054"
+    },
+    {
+      "path": "references/ui/theme/Type.kt",
+      "bytes": 992,
+      "sha256": "5dfe42f17a71353546ce371160447e345b4dd2431db99e68641a2f885d094dcb"
+    },
+    {
+      "path": "references/utils/ActionUtils.kt",
+      "bytes": 780,
+      "sha256": "01e14c356da00a16f9039883a5873204c6f87bc3b70c50ad23764d68e78e8cc9"
+    },
+    {
+      "path": "references/utils/FontUtils.kt",
+      "bytes": 3573,
+      "sha256": "3ca0ee5ce84522a660666b2fd45ae8818d50ec31e91bad5b440d87a7fb4503d1"
+    },
+    {
+      "path": "references/utils/ImageAspectRatio.kt",
+      "bytes": 1063,
+      "sha256": "6d489cca79af8d8fcbb48821f85a14f85d71014fa51a0b7dbde5bec7d1cdf282"
+    },
+    {
+      "path": "references/utils/ImageUtils.kt",
+      "bytes": 5383,
+      "sha256": "764e3253e8b64bcf867df6a7e921d2ec560664763e9a9384ba04de98cf8ff86a"
+    },
+    {
+      "path": "references/utils/PreviewAnnotations.kt",
+      "bytes": 3064,
+      "sha256": "26f9f0129dc35b24cdcf111231381fe8394b6ac46e41916d58679a287ae2cd86"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "bundled_files",
+    "multiline_front_matter"
+  ]
+}

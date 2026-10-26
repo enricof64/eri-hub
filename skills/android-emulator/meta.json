@@ -1,0 +1,43 @@
+{
+  "id": "android-emulator",
+  "name": "Android emulator, headless",
+  "description": "Build and test an Android app on a Linux server with no screen — Gradle tests, lint and builds in an SDK container, a headless emulator, adb install, instrumentation tests, screenshots of screens and home-screen widgets, logcat and R8 crashes.",
+  "mode": "on_request",
+  "languages": [
+    "en",
+    "it"
+  ],
+  "multilingual": true,
+  "version": "1",
+  "licence": "MIT",
+  "source": {
+    "kind": "original"
+  },
+  "authors": [
+    "Second Brain hub"
+  ],
+  "tags": [
+    "android",
+    "emulator",
+    "testing",
+    "adb",
+    "gradle"
+  ],
+  "chars": 8809,
+  "tokens": 2203,
+  "sha256": "eaca2bb5ecba1e7dfec779fd6433ede0fd05cb34fc63e09240ba0f1d9bf6aa26",
+  "files": [
+    {
+      "path": "SKILL.it.md",
+      "bytes": 9707,
+      "sha256": "d28aaf2971425b9b547dfb43725be2879a8feca8fbdb6e51e73756aa690c8def"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 9163,
+      "sha256": "2d38c38bc434e693f35b919166bb3e4f055c731ea85161898628dc4349c5c24b"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

@@ -1,0 +1,42 @@
+{
+  "id": "web-interface-guidelines",
+  "name": "web-interface-guidelines",
+  "description": "Review UI code (HTML, CSS, React/JSX) against the Web Interface Guidelines: accessibility, focus, forms, motion, typography, performance, i18n. Use when asked to \"review my UI\", \"check accessibility\", \"audit design\", \"review UX\" or \"check my site against best practices\".",
+  "mode": "on_request",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "version": "1",
+  "licence": "MIT",
+  "source": {
+    "kind": "adapted",
+    "upstream": "https://github.com/vercel-labs/web-interface-guidelines/blob/434b7f91364665f2f733b310ec54809bf8f37937/command.md",
+    "upstream_licence": "MIT",
+    "changes": "Turned the upstream command (command.md) into a skill: hub front matter added, the \"$ARGUMENTS\" line replaced by an instruction to review the files the user names (or ask). Rules and output format unchanged. Ships the text instead of fetching it at run time as Vercel's web-design-guidelines skill does."
+  },
+  "authors": [
+    "Vercel Labs (vercel-labs/web-interface-guidelines)"
+  ],
+  "tags": [
+    "collection:vercel-web-interface-guidelines",
+    "frontend",
+    "web",
+    "accessibility",
+    "design",
+    "review"
+  ],
+  "chars": 7956,
+  "tokens": 1989,
+  "sha256": "944d50af850393694668e154c1434831ef34070135c7184873352ba097aa3728",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 8363,
+      "sha256": "a3fcaab4eb25b01eace4ae15bfaf2dba4a2a1b1b7563459e58a4daea5f902a01"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

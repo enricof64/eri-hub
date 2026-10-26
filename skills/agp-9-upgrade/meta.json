@@ -1,0 +1,73 @@
+{
+  "id": "agp-9-upgrade",
+  "name": "agp-9-upgrade",
+  "description": "Upgrades, or migrates, an Android project to use Android Gradle Plugin (AGP) version 9. Do not use this skill for migrating Kotlin Multiplatform (KMP) projects.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4ebabf2",
+  "licence": "Apache-2.0",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/android/skills/tree/4ebabf2b0fd6c04b7150023c8b612f80592a6226/build-system/agp/agp-9-upgrade",
+    "upstream_licence": "Apache-2.0",
+    "upstream_ref": "4ebabf2b0fd6c04b7150023c8b612f80592a6226"
+  },
+  "authors": [
+    "Google LLC (android/skills)"
+  ],
+  "tags": [
+    "collection:android-skills",
+    "android",
+    "gradle",
+    "agp"
+  ],
+  "chars": 3091,
+  "tokens": 773,
+  "sha256": "21adfd14c60a9b84a8a0dd02fd494074e71b6b23402133e680847ed1af0d4d03",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 3529,
+      "sha256": "edc7fc5f742619372f6f2c58915bf63a2d73b68f50d996145595ceecde1d654a"
+    },
+    {
+      "path": "references/android/build/migrate-to-built-in-kotlin.md",
+      "bytes": 13427,
+      "sha256": "5dc2f8f2b337eecb8e405ff06da2df6c3119c66c7428111da2803510f52817bf"
+    },
+    {
+      "path": "references/android/build/releases/agp-9-0-0-release-notes.md",
+      "bytes": 52526,
+      "sha256": "c9f86f9f9b62f5ee9edec4172554fa75f3d5e7945b43d24271fba614df76e5b2"
+    },
+    {
+      "path": "references/buildconfig.md",
+      "bytes": 1500,
+      "sha256": "28d97a9afb78d002577f771f15b69ba52fec788b434496f0166c4a47e2a66f64"
+    },
+    {
+      "path": "references/ksp-kapt.md",
+      "bytes": 1790,
+      "sha256": "f9f75335f88e5fcf45ea79bf918a934bc0c51c76abd74ffca5de6c266640a536"
+    },
+    {
+      "path": "references/paparazzi-gradle-9.md",
+      "bytes": 1164,
+      "sha256": "bbf9d0f0e87480f411edbdae49e3bdc3d63b964fc231b5826a1ab2ce075e0d29"
+    },
+    {
+      "path": "references/recipes.md",
+      "bytes": 2272,
+      "sha256": "09a40328201b5b6b6ac2e0721af4b12bdce58f8d0510c89950fb3da396edeb7f"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "bundled_files",
+    "multiline_front_matter"
+  ]
+}
