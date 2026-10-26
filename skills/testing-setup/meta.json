@@ -1,0 +1,62 @@
+{
+  "id": "testing-setup",
+  "name": "testing-setup",
+  "description": "Analyze and create a testing strategy for Android apps - install testing libraries, set up test infrastructure, create harnesses for unit tests, UI tests, screenshot tests, and end-to-end tests.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4ebabf2",
+  "licence": "Apache-2.0",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/android/skills/tree/4ebabf2b0fd6c04b7150023c8b612f80592a6226/testing/testing-setup",
+    "upstream_licence": "Apache-2.0",
+    "upstream_ref": "4ebabf2b0fd6c04b7150023c8b612f80592a6226"
+  },
+  "authors": [
+    "Google LLC (android/skills)"
+  ],
+  "tags": [
+    "collection:android-skills",
+    "android",
+    "testing"
+  ],
+  "chars": 9810,
+  "tokens": 2453,
+  "sha256": "4a966fe68b2cc1a0ac6965ff1fa6a4aaefaa095769e6f25bdd05b75fcbea61a8",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 10234,
+      "sha256": "56d85c76b6771c7b1fdabdf0090953f4e0b4d2b332a3690c59985fb2e7a1e2ed"
+    },
+    {
+      "path": "references/android/develop/ui/compose/testing/common-patterns.md",
+      "bytes": 15215,
+      "sha256": "57fc697835d875cae7179d1b164db371e1b8c37881719fb32be51c09fa5c8c35"
+    },
+    {
+      "path": "references/android/studio/preview/compose-screenshot-testing-with-testsuites.md",
+      "bytes": 7507,
+      "sha256": "4b4ada7a50201bcf9ab90b0d9f00cc2ceb16513d1de7f63c12d634318a2ec20d"
+    },
+    {
+      "path": "references/android/studio/preview/compose-screenshot-testing.md",
+      "bytes": 13203,
+      "sha256": "4ca92f3168f2bee631822f4505730314b85169dfb8c3615b486a330c6d72ebf7"
+    },
+    {
+      "path": "references/android/training/dependency-injection/hilt-testing.md",
+      "bytes": 14864,
+      "sha256": "5e774a6ab09c0f469b4712ea8c468402b38dd4a19dce9570bacc49ad9af9c814"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "bundled_files",
+    "multiline_front_matter"
+  ]
+}

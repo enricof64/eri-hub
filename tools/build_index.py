@@ -59,7 +59,8 @@ def parse_skill_md(text: str) -> Tuple[Dict[str, str], str]:
 
 def front_matter(text: str) -> Tuple[Dict[str, str], str]:
     """Like parse_skill_md, but also reads YAML block scalars (`key: >` /
-    `key: |` followed by indented lines) and quoted strings, as upstream
+    `key: |` followed by indented lines), plain scalars folded over indented
+    continuation lines, and quoted strings, as upstream
     skills use them. Used for verbatim third-party skills' name/description."""
     text = (text or "").replace("\r\n", "\n")
     m = _FM.match(text)
@@ -86,8 +87,14 @@ def front_matter(text: str) -> Tuple[Dict[str, str], str]:
                 v = " ".join(x for x in block if x)
             else:
                 v = "\n".join(block).strip()
-        elif v[:1] in "'\"" and v[-1:] == v[:1] and len(v) >= 2:
-            v = v[1:-1]
+        else:
+            # plain scalar folded over indented continuation lines (YAML)
+            while v and i < len(lines) and lines[i][:1] in " \t" and lines[i].strip() \
+                    and not lines[i].strip().startswith("#"):
+                v += " " + lines[i].strip()
+                i += 1
+            if v[:1] in "'\"" and v[-1:] == v[:1] and len(v) >= 2:
+                v = v[1:-1]
         meta[k] = v
     return meta, text[m.end():].strip()
 
@@ -140,7 +147,7 @@ def skill_flags(d: Path, files: List[Dict[str, Any]], fm: Dict[str, str], body: 
         flags.add("declares_tools")
     raw = (d / "SKILL.md").read_text(encoding="utf-8")
     fm_raw = raw.split("\n---", 1)[0]
-    if re.search(r"^[a-z0-9_-]+:\s*[>|]", fm_raw, re.M):
+    if re.search(r"^[a-z0-9_-]+:\s*[>|]", fm_raw, re.M) or re.search(r"^(name|description):\s*\S.*\n[ \t]+\S", fm_raw, re.M):
         flags.add("multiline_front_matter")
     for f in files:
         p = d / f["path"]

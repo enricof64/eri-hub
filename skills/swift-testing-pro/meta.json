@@ -1,0 +1,82 @@
+{
+  "id": "swift-testing-pro",
+  "name": "swift-testing-pro",
+  "description": "Writes, reviews, and improves Swift Testing code using modern APIs and best practices. Use when reading, writing, or reviewing projects that use Swift Testing.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "8a93db5",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/twostraws/Swift-Testing-Agent-Skill/tree/8a93db551ccc3954658094eb6123fd80fde581eb/swift-testing-pro",
+    "upstream_licence": "MIT",
+    "upstream_ref": "8a93db551ccc3954658094eb6123fd80fde581eb"
+  },
+  "authors": [
+    "Paul Hudson (twostraws/Swift-Testing-Agent-Skill)"
+  ],
+  "tags": [
+    "collection:twostraws",
+    "ios",
+    "swift",
+    "testing"
+  ],
+  "chars": 4029,
+  "tokens": 1008,
+  "sha256": "6d96bd68bf16ed175c65c0a10855d0cff22d9045811a3f5a99187cb804d8e03e",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 4302,
+      "sha256": "ad4f1bff44b5b7fce20b282481e651876efce024d13b16cb969bc433036ac059"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "bytes": 360,
+      "sha256": "f7a35b0befd4eb136cf87047543379a63efebb4f0f7eb4490489325d09383c4f"
+    },
+    {
+      "path": "assets/swift-testing-pro-icon.png",
+      "bytes": 3094,
+      "sha256": "13cbe2849191cc3fda400fc065d5fe6afa5b78f09e347d783bfa2b6d852a2b66"
+    },
+    {
+      "path": "assets/swift-testing-pro-icon.svg",
+      "bytes": 1515,
+      "sha256": "92d3d0b2855da2404beaacd3ea574b79a26535c9d99a0739edfd5e35d764a9e0"
+    },
+    {
+      "path": "references/async-tests.md",
+      "bytes": 8535,
+      "sha256": "bc6e0eabd10377b5796e9e554a4965a78b7d1aaba8f11021c2a63b6e8a9e669a"
+    },
+    {
+      "path": "references/core-rules.md",
+      "bytes": 4032,
+      "sha256": "2271efdca6c2b7b3365501172147884b6e786bcee7bef680fb4f4718929d6180"
+    },
+    {
+      "path": "references/migrating-from-xctest.md",
+      "bytes": 2072,
+      "sha256": "35b64812402ad1d15b496993e1721daaf4e80672bf9cce47078f772fd271f93f"
+    },
+    {
+      "path": "references/new-features.md",
+      "bytes": 10202,
+      "sha256": "988df5cb556893c789f9aecdc4c8773fdbbda787ab1dad766bf1182a7b9a4819"
+    },
+    {
+      "path": "references/writing-better-tests.md",
+      "bytes": 11008,
+      "sha256": "25da3455f6cec4f10d3dff0bf3e8e1372568c75691916541b4d517f451cb8bf1"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "bundled_files"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "allow": [
+    {
+      "rules": ["email"],
+      "paths": ["skills/jetpack-compose-performance/references/animation.md"]
+    }
+  ]
+}

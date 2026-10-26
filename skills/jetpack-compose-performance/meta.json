@@ -1,0 +1,89 @@
+{
+  "id": "jetpack-compose-performance",
+  "name": "jetpack-compose-performance",
+  "description": "Diagnose and optimize Android Jetpack Compose UI code. Use this skill when analyzing performance bottlenecks of existing code to minimize recomposition overhead and prevent dropped frames and UI lag.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4ebabf2",
+  "licence": "Apache-2.0",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/android/skills/tree/4ebabf2b0fd6c04b7150023c8b612f80592a6226/jetpack-compose/jetpack-compose-performance",
+    "upstream_licence": "Apache-2.0",
+    "upstream_ref": "4ebabf2b0fd6c04b7150023c8b612f80592a6226"
+  },
+  "authors": [
+    "Google LLC (android/skills)"
+  ],
+  "tags": [
+    "collection:android-skills",
+    "android",
+    "compose",
+    "performance"
+  ],
+  "chars": 20229,
+  "tokens": 5058,
+  "sha256": "00cac185ae5a43af0c0c0cc0cc227bd0edfd54e63616713ccb9278f58f73a5e3",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 20957,
+      "sha256": "a1680a1ae079faa47fc706bf034b88d4c4c4903dfa4187e98e0af8b056e1848b"
+    },
+    {
+      "path": "references/android/develop/ui/compose/custom-modifiers.md",
+      "bytes": 27301,
+      "sha256": "b4ede8f37dc56c54f3621a5ad21f91a649450a9854bc1bacc1a24eb65fe31b38"
+    },
+    {
+      "path": "references/android/develop/ui/compose/performance/backwards-write.md",
+      "bytes": 12248,
+      "sha256": "e9b5b1afa36dca37f9548a8d706cc8474b3f03e61bc77037dfa6ab7b1a2169b7"
+    },
+    {
+      "path": "references/android/develop/ui/compose/performance/stability/strongskipping.md",
+      "bytes": 6743,
+      "sha256": "3a69e68553d6d628e8787b3e499766798e73d86779a149c800fff7bb4340cce4"
+    },
+    {
+      "path": "references/animation.md",
+      "bytes": 8169,
+      "sha256": "fe21a3bc55b85b807e3655f427f00e3898a7a0da0590a9fe2825a20d43e440fe"
+    },
+    {
+      "path": "references/effects-and-threading.md",
+      "bytes": 17715,
+      "sha256": "4a612526c8e9d28d26fb51b1d942d1b34a1fa2316dfe43d2869206dda49bbfa3"
+    },
+    {
+      "path": "references/graphics-performance.md",
+      "bytes": 9643,
+      "sha256": "3dc5881c2fb8eb4bcbf59b410008d995321a5fd2583e98194ee42407bdb7d266"
+    },
+    {
+      "path": "references/layouts.md",
+      "bytes": 9041,
+      "sha256": "619da0bd169a2a2c1b7e99868ab358a3be8c06f25f2bef0dd15353670ce12c06"
+    },
+    {
+      "path": "references/lazy-layouts.md",
+      "bytes": 12841,
+      "sha256": "68a0a4f43d311e4d57238ce745d0de775b1948748ab462608d5cbfe8f07b9bfe"
+    },
+    {
+      "path": "references/state-and-stability.md",
+      "bytes": 28178,
+      "sha256": "46aff96f166d19d1b2f5510c35679a0efac4fe9f578b4a1e186f5017a696ba37"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "bundled_files",
+    "email",
+    "multiline_front_matter"
+  ]
+}

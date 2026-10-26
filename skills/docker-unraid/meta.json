@@ -1,0 +1,42 @@
+{
+  "id": "docker-unraid",
+  "name": "Docker on Unraid",
+  "description": "Safe Docker Compose work on an Unraid server — Compose Manager layout, backups before edits, in-place edits of bind-mounted files, restart vs recreate, healthchecks, logs and rollback.",
+  "mode": "on_request",
+  "languages": [
+    "en",
+    "it"
+  ],
+  "multilingual": true,
+  "version": "1",
+  "licence": "MIT",
+  "source": {
+    "kind": "original"
+  },
+  "authors": [
+    "Second Brain hub"
+  ],
+  "tags": [
+    "docker",
+    "unraid",
+    "homelab",
+    "ops"
+  ],
+  "chars": 9196,
+  "tokens": 2299,
+  "sha256": "989e78ee1e2b601848c5c399ded870adf113f1ec5997d1b58f140e621316bcc0",
+  "files": [
+    {
+      "path": "SKILL.it.md",
+      "bytes": 10250,
+      "sha256": "2c7fc97cca753d8b6b0b3431efe8ab942b1e61965efd827ee08ffb52912f2257"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 9489,
+      "sha256": "aa361cbf39ddfe4f7a54f96ea86afd9fce259d339daf965466e1db908776ecda"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

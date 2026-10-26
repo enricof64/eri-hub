@@ -1,0 +1,48 @@
+{
+  "id": "fastapi-templates",
+  "name": "fastapi-templates",
+  "description": "Create production-ready FastAPI projects with async patterns, dependency injection, and comprehensive error handling. Use when building new FastAPI applications or setting up backend API projects.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "0874a27",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/wshobson/agents/tree/0874a27b17a22e2b7c2e2bcd725768e0803cad06/plugins/api-scaffolding/skills/fastapi-templates",
+    "upstream_licence": "MIT",
+    "upstream_ref": "0874a27b17a22e2b7c2e2bcd725768e0803cad06"
+  },
+  "authors": [
+    "Seth Hobson (wshobson/agents)"
+  ],
+  "tags": [
+    "collection:wshobson-agents",
+    "python",
+    "fastapi",
+    "api"
+  ],
+  "chars": 4037,
+  "tokens": 1010,
+  "sha256": "e270f3bab480dd2a458857fadae94fa23d0d1b8d499860be3eaef67ddcf7e23a",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 4483,
+      "sha256": "dba8e1287ae03591198ea0ea638bb9862ec3c7b5cbdeb1163368f3ebc9487cb6"
+    },
+    {
+      "path": "references/details.md",
+      "bytes": 13033,
+      "sha256": "5c390fb29a98af4742c489495a76505c5da6bdcf2f336c652186855d1a0bab1a"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "bundled_files",
+    "email"
+  ]
+}

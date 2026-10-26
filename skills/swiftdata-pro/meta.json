@@ -1,0 +1,82 @@
+{
+  "id": "swiftdata-pro",
+  "name": "swiftdata-pro",
+  "description": "Writes, reviews, and improves SwiftData code using modern APIs and best practices. Use when reading, writing, or reviewing projects that use SwiftData.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "8051f17",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/twostraws/SwiftData-Agent-Skill/tree/8051f177a0076e7fd45bdf4ee687b070ba58fdc6/swiftdata-pro",
+    "upstream_licence": "MIT",
+    "upstream_ref": "8051f177a0076e7fd45bdf4ee687b070ba58fdc6"
+  },
+  "authors": [
+    "Paul Hudson (twostraws/SwiftData-Agent-Skill)"
+  ],
+  "tags": [
+    "collection:twostraws",
+    "ios",
+    "swift",
+    "swiftdata"
+  ],
+  "chars": 3461,
+  "tokens": 866,
+  "sha256": "b37b6e731ed87cfd051af418e2c9577755f2928023f761f273496c78938c425d",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 3722,
+      "sha256": "79164f3bc4942b8ca384057cbe951ca7715aecee4970bea38781d91ddb1c442e"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "bytes": 340,
+      "sha256": "4293560a9ce8fe893a81c8d64b2b472b47b4c679023ade972f4129636dd406d5"
+    },
+    {
+      "path": "assets/swiftdata-pro-icon.png",
+      "bytes": 3033,
+      "sha256": "6be448484728cd09655bd877e7b450fff8b12839e7fd281f1edc406748ebc51d"
+    },
+    {
+      "path": "assets/swiftdata-pro-icon.svg",
+      "bytes": 1539,
+      "sha256": "876f9b502c4565f51a9ef1e57c15fb0821e3272d28da32d2d42e13ecd9992425"
+    },
+    {
+      "path": "references/class-inheritance.md",
+      "bytes": 3804,
+      "sha256": "05b22c87e9864a47517ba095c9a870dc320f0e6f4cd85ff9f0b54c5ca356a41d"
+    },
+    {
+      "path": "references/cloudkit.md",
+      "bytes": 662,
+      "sha256": "52a549b1713d55be183b79af595d37729426af0abea36ed05f932b718d8ee11f"
+    },
+    {
+      "path": "references/core-rules.md",
+      "bytes": 3977,
+      "sha256": "8bf45a2af28bfb0648303bb520d3d317d2794b56fcfabe599c4785ccdf02f80a"
+    },
+    {
+      "path": "references/indexing.md",
+      "bytes": 800,
+      "sha256": "909167e538461bf517f8fc6b00bfe70d1c8ea19b12a4749088823c275de52a82"
+    },
+    {
+      "path": "references/predicates.md",
+      "bytes": 2454,
+      "sha256": "623c3195fccdec0ec95c0291223ced7491025b04e59c0b4f4fe5ffd23eb1019b"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "bundled_files"
+  ]
+}

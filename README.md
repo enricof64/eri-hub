@@ -19,6 +19,8 @@ all for the installer.
 | Skill | Mode | Languages | Licence | Notes |
 |---|---|---|---|---|
 | [`adhd-focus`](skills/adhd-focus) — ADHD / focus mode | always | it, en | MIT | ERI's adaptation of [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd); the Italian text is ERI's built-in skill |
+| [`docker-unraid`](skills/docker-unraid) — Docker on Unraid | on_request | en, it | MIT | original: Compose Manager layout, backups, in-place edits of bind-mounted files, restart vs recreate, rollback |
+| [`android-emulator`](skills/android-emulator) — Android emulator, headless | on_request | en, it | MIT | original: Gradle in an SDK container, headless emulator, adb, instrumentation tests, screenshots of screens and widgets, logcat, R8 crashes |
 
 | Agent | Needs | Languages | Licence |
 |---|---|---|---|
@@ -40,6 +42,24 @@ loaded when the person asks.
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | MIT | `2961b52` | ponytail, ponytail-audit, ponytail-debt, ponytail-gain, ponytail-help, ponytail-review |
 | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | Apache-2.0 | `d262ab3` | caveman, ultracave, megacave, caveman-commit, caveman-review, caveman-help, investigate-first, lean-build, migration, safe-refactor, surgical-patch, verify-and-stop |
 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | MIT | `11b08ea` | diagram-design |
+
+### Third-party skills for craft work (mode `on_request`)
+
+Widely used skills for design, Android, iOS, web and Python work, so ERI lists them and loads one
+when the task needs it. Verbatim folders follow the same rules as above; the two adapted ones are
+text-only.
+
+| Area | Skill | Source | Licence | Commit |
+|---|---|---|---|---|
+| UI design | frontend-design | [anthropics/skills](https://github.com/anthropics/skills) (verbatim) | Apache-2.0 | `dbd4588` |
+| UI review | web-interface-guidelines | [vercel-labs/web-interface-guidelines](https://github.com/vercel-labs/web-interface-guidelines) (adapted) | MIT | `434b7f9` |
+| Web frontend | frontend-ui-engineering | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) (verbatim) | MIT | `aeac41d` |
+| Android | jetpack-compose-performance, glance-canonical-layouts, agp-9-upgrade, testing-setup, edge-to-edge | [android/skills](https://github.com/android/skills) (verbatim) | Apache-2.0 | `4ebabf2` |
+| Android | r8-keep-rules | [android/skills](https://github.com/android/skills) r8-analyzer (adapted) | Apache-2.0 | `4ebabf2` |
+| iOS | swiftui-pro, swiftdata-pro, swift-testing-pro | [twostraws](https://github.com/twostraws) SwiftUI / SwiftData / Swift-Testing Agent Skills (verbatim) | MIT | `f2920b6`, `8051f17`, `8a93db5` |
+| Python APIs | fastapi-templates, python-testing-patterns | [wshobson/agents](https://github.com/wshobson/agents) (verbatim) | MIT | `0874a27` |
+| Git / PR | git-workflow-and-versioning | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) (verbatim) | MIT | `aeac41d` |
+| Security | security-and-hardening | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) (verbatim) | MIT | `aeac41d` |
 
 Caveman skills that need its CLI, cloud, hooks or sub-agents (cavecrew, caveman-compress,
 caveman-discover, caveman-evidence-review, caveman-explore, caveman-learn, caveman-manage,

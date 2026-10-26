@@ -41,6 +41,25 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ==============================================================================
+skills/agp-9-upgrade/SKILL.md
+==============================================================================
+
+"agp-9-upgrade" (skills/agp-9-upgrade/) is a verbatim, unmodified copy of the "agp-9-upgrade" skill
+folder of android/skills (https://github.com/android/skills), path build-system/agp/agp-9-upgrade, commit
+4ebabf2b0fd6c04b7150023c8b612f80592a6226. Copyright Google LLC.
+
+The original is distributed under this licence:
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+these files except in compliance with the License. A copy of the License is in
+this repository at LICENSES/Apache-2.0.txt and at
+http://www.apache.org/licenses/LICENSE-2.0. Unless required by applicable law or
+agreed to in writing, software distributed under the License is distributed on
+an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express
+or implied. See the License for the specific language governing permissions and
+limitations under the License.
+
+==============================================================================
 skills/brainstorming/SKILL.md
 ==============================================================================
 
@@ -465,6 +484,25 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ==============================================================================
+skills/edge-to-edge/SKILL.md
+==============================================================================
+
+"edge-to-edge" (skills/edge-to-edge/) is a verbatim, unmodified copy of the "edge-to-edge" skill
+folder of android/skills (https://github.com/android/skills), path system/edge-to-edge, commit
+4ebabf2b0fd6c04b7150023c8b612f80592a6226. Copyright Google LLC.
+
+The original is distributed under this licence:
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+these files except in compliance with the License. A copy of the License is in
+this repository at LICENSES/Apache-2.0.txt and at
+http://www.apache.org/licenses/LICENSE-2.0. Unless required by applicable law or
+agreed to in writing, software distributed under the License is distributed on
+an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express
+or implied. See the License for the specific language governing permissions and
+limitations under the License.
+
+==============================================================================
 skills/executing-plans/SKILL.md
 ==============================================================================
 
@@ -477,6 +515,38 @@ The original is distributed under this licence:
 MIT License
 
 Copyright (c) 2025 Jesse Vincent
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+skills/fastapi-templates/SKILL.md
+==============================================================================
+
+"fastapi-templates" (skills/fastapi-templates/) is a verbatim, unmodified copy of the "fastapi-templates" skill
+folder of wshobson/agents (https://github.com/wshobson/agents), path plugins/api-scaffolding/skills/fastapi-templates, commit
+0874a27b17a22e2b7c2e2bcd725768e0803cad06. Copyright (c) 2024 Seth Hobson.
+
+The original is distributed under this licence:
+
+MIT License
+
+Copyright (c) 2024 Seth Hobson
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -527,6 +597,108 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+==============================================================================
+skills/frontend-design/SKILL.md
+==============================================================================
+
+"frontend-design" (skills/frontend-design/) is a verbatim, unmodified copy of the "frontend-design" skill
+folder of anthropics/skills (https://github.com/anthropics/skills), path skills/frontend-design, commit
+dbd4588f9e1033efb41dad4bef2f7947c8993d44. Copyright Anthropic, PBC.
+
+The original is distributed under this licence:
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+these files except in compliance with the License. A copy of the License is in
+this repository at LICENSES/Apache-2.0.txt and at
+http://www.apache.org/licenses/LICENSE-2.0. Unless required by applicable law or
+agreed to in writing, software distributed under the License is distributed on
+an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express
+or implied. See the License for the specific language governing permissions and
+limitations under the License.
+
+==============================================================================
+skills/frontend-ui-engineering/SKILL.md
+==============================================================================
+
+"frontend-ui-engineering" (skills/frontend-ui-engineering/) is a verbatim, unmodified copy of the "frontend-ui-engineering" skill
+folder of addyosmani/agent-skills (https://github.com/addyosmani/agent-skills), path skills/frontend-ui-engineering, commit
+aeac41d4d005999432bb7312f7ff06383a91d59d. Copyright (c) 2025 Addy Osmani.
+
+The original is distributed under this licence:
+
+MIT License
+
+Copyright (c) 2025 Addy Osmani
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+skills/git-workflow-and-versioning/SKILL.md
+==============================================================================
+
+"git-workflow-and-versioning" (skills/git-workflow-and-versioning/) is a verbatim, unmodified copy of the "git-workflow-and-versioning" skill
+folder of addyosmani/agent-skills (https://github.com/addyosmani/agent-skills), path skills/git-workflow-and-versioning, commit
+aeac41d4d005999432bb7312f7ff06383a91d59d. Copyright (c) 2025 Addy Osmani.
+
+The original is distributed under this licence:
+
+MIT License
+
+Copyright (c) 2025 Addy Osmani
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+skills/glance-canonical-layouts/SKILL.md
+==============================================================================
+
+"glance-canonical-layouts" (skills/glance-canonical-layouts/) is a verbatim, unmodified copy of the "glance-canonical-layouts" skill
+folder of android/skills (https://github.com/android/skills), path system/glance-canonical-layouts, commit
+4ebabf2b0fd6c04b7150023c8b612f80592a6226. Copyright Google LLC.
+
+The original is distributed under this licence:
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+these files except in compliance with the License. A copy of the License is in
+this repository at LICENSES/Apache-2.0.txt and at
+http://www.apache.org/licenses/LICENSE-2.0. Unless required by applicable law or
+agreed to in writing, software distributed under the License is distributed on
+an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express
+or implied. See the License for the specific language governing permissions and
+limitations under the License.
 
 ==============================================================================
 skills/investigate-first/SKILL.md
@@ -601,6 +773,25 @@ This product includes third-party software:
 Full license texts: engine/pixel/NOTICE, engine/pixel/assets/SPLEEN_LICENSE.txt,
 engine/pixel/assets/UNIFONT_LICENSE.txt, browse/NOTICE, packages/cli/NOTICE, and
 extension/fonts/GEIST_LICENSE.txt.
+
+==============================================================================
+skills/jetpack-compose-performance/SKILL.md
+==============================================================================
+
+"jetpack-compose-performance" (skills/jetpack-compose-performance/) is a verbatim, unmodified copy of the "jetpack-compose-performance" skill
+folder of android/skills (https://github.com/android/skills), path jetpack-compose/jetpack-compose-performance, commit
+4ebabf2b0fd6c04b7150023c8b612f80592a6226. Copyright Google LLC.
+
+The original is distributed under this licence:
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+these files except in compliance with the License. A copy of the License is in
+this repository at LICENSES/Apache-2.0.txt and at
+http://www.apache.org/licenses/LICENSE-2.0. Unless required by applicable law or
+agreed to in writing, software distributed under the License is distributed on
+an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express
+or implied. See the License for the specific language governing permissions and
+limitations under the License.
 
 ==============================================================================
 skills/lean-build/SKILL.md
@@ -1017,6 +1208,63 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ==============================================================================
+skills/python-testing-patterns/SKILL.md
+==============================================================================
+
+"python-testing-patterns" (skills/python-testing-patterns/) is a verbatim, unmodified copy of the "python-testing-patterns" skill
+folder of wshobson/agents (https://github.com/wshobson/agents), path plugins/python-development/skills/python-testing-patterns, commit
+0874a27b17a22e2b7c2e2bcd725768e0803cad06. Copyright (c) 2024 Seth Hobson.
+
+The original is distributed under this licence:
+
+MIT License
+
+Copyright (c) 2024 Seth Hobson
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+skills/r8-keep-rules/SKILL.md
+==============================================================================
+
+The skill "r8-keep-rules" (skills/r8-keep-rules/SKILL.md) is adapted from the
+"r8-analyzer" skill of android/skills (https://github.com/android/skills), path
+performance/r8-analyzer, commit 4ebabf2b0fd6c04b7150023c8b612f80592a6226.
+Copyright Google LLC.
+
+Changes: the SKILL.md and its references (CONFIGURATION, KEEP-RULES-IMPACT-HIERARCHY,
+REDUNDANT-RULES, REFLECTION-GUIDE, REPORT_FORMAT) condensed into one text-only
+file; the analysis paths that run Python scripts and the links to bundled files
+removed; a section on diagnosing release-only crashes after shrinking added.
+
+The original is distributed under this licence:
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+these files except in compliance with the License. A copy of the License is in
+this repository at LICENSES/Apache-2.0.txt and at
+http://www.apache.org/licenses/LICENSE-2.0. Unless required by applicable law or
+agreed to in writing, software distributed under the License is distributed on
+an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express
+or implied. See the License for the specific language governing permissions and
+limitations under the License.
+
+==============================================================================
 skills/receiving-code-review/SKILL.md
 ==============================================================================
 
@@ -1155,6 +1403,38 @@ engine/pixel/assets/UNIFONT_LICENSE.txt, browse/NOTICE, packages/cli/NOTICE, and
 extension/fonts/GEIST_LICENSE.txt.
 
 ==============================================================================
+skills/security-and-hardening/SKILL.md
+==============================================================================
+
+"security-and-hardening" (skills/security-and-hardening/) is a verbatim, unmodified copy of the "security-and-hardening" skill
+folder of addyosmani/agent-skills (https://github.com/addyosmani/agent-skills), path skills/security-and-hardening, commit
+aeac41d4d005999432bb7312f7ff06383a91d59d. Copyright (c) 2025 Addy Osmani.
+
+The original is distributed under this licence:
+
+MIT License
+
+Copyright (c) 2025 Addy Osmani
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
 skills/subagent-driven-development/SKILL.md
 ==============================================================================
 
@@ -1261,6 +1541,102 @@ engine/pixel/assets/UNIFONT_LICENSE.txt, browse/NOTICE, packages/cli/NOTICE, and
 extension/fonts/GEIST_LICENSE.txt.
 
 ==============================================================================
+skills/swift-testing-pro/SKILL.md
+==============================================================================
+
+"swift-testing-pro" (skills/swift-testing-pro/) is a verbatim, unmodified copy of the "swift-testing-pro" skill
+folder of twostraws/Swift-Testing-Agent-Skill (https://github.com/twostraws/Swift-Testing-Agent-Skill), path swift-testing-pro, commit
+8a93db551ccc3954658094eb6123fd80fde581eb. Copyright (c) 2026 Paul Hudson.
+
+The original is distributed under this licence:
+
+MIT License
+
+Copyright (c) 2026 Paul Hudson.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+skills/swiftdata-pro/SKILL.md
+==============================================================================
+
+"swiftdata-pro" (skills/swiftdata-pro/) is a verbatim, unmodified copy of the "swiftdata-pro" skill
+folder of twostraws/SwiftData-Agent-Skill (https://github.com/twostraws/SwiftData-Agent-Skill), path swiftdata-pro, commit
+8051f177a0076e7fd45bdf4ee687b070ba58fdc6. Copyright (c) 2026 Paul Hudson.
+
+The original is distributed under this licence:
+
+MIT License
+
+Copyright (c) 2026 Paul Hudson.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+skills/swiftui-pro/SKILL.md
+==============================================================================
+
+"swiftui-pro" (skills/swiftui-pro/) is a verbatim, unmodified copy of the "swiftui-pro" skill
+folder of twostraws/SwiftUI-Agent-Skill (https://github.com/twostraws/SwiftUI-Agent-Skill), path swiftui-pro, commit
+f2920b63995263f57b3e198674e89a602efba6d2. Copyright (c) 2026 Paul Hudson.
+
+The original is distributed under this licence:
+
+MIT License
+
+Copyright (c) 2026 Paul Hudson.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
 skills/systematic-debugging/SKILL.md
 ==============================================================================
 
@@ -1323,6 +1699,25 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+==============================================================================
+skills/testing-setup/SKILL.md
+==============================================================================
+
+"testing-setup" (skills/testing-setup/) is a verbatim, unmodified copy of the "testing-setup" skill
+folder of android/skills (https://github.com/android/skills), path testing/testing-setup, commit
+4ebabf2b0fd6c04b7150023c8b612f80592a6226. Copyright Google LLC.
+
+The original is distributed under this licence:
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+these files except in compliance with the License. A copy of the License is in
+this repository at LICENSES/Apache-2.0.txt and at
+http://www.apache.org/licenses/LICENSE-2.0. Unless required by applicable law or
+agreed to in writing, software distributed under the License is distributed on
+an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express
+or implied. See the License for the specific language governing permissions and
+limitations under the License.
 
 ==============================================================================
 skills/ultracave/SKILL.md
@@ -1567,6 +1962,44 @@ This product includes third-party software:
 Full license texts: engine/pixel/NOTICE, engine/pixel/assets/SPLEEN_LICENSE.txt,
 engine/pixel/assets/UNIFONT_LICENSE.txt, browse/NOTICE, packages/cli/NOTICE, and
 extension/fonts/GEIST_LICENSE.txt.
+
+==============================================================================
+skills/web-interface-guidelines/SKILL.md
+==============================================================================
+
+The skill "web-interface-guidelines" (skills/web-interface-guidelines/SKILL.md) is adapted
+from command.md of vercel-labs/web-interface-guidelines
+(https://github.com/vercel-labs/web-interface-guidelines), commit
+434b7f91364665f2f733b310ec54809bf8f37937. Changes: hub front matter added; the
+command's "$ARGUMENTS" line replaced by an instruction to review the files the
+user names. The rules and the output format are unchanged. Vercel's own skill
+(vercel-labs/agent-skills, web-design-guidelines) downloads these rules at run
+time instead of shipping them; this adaptation ships the text, so nothing is
+fetched.
+
+The original is distributed under this licence:
+
+MIT License
+
+Copyright (c) 2025 Vercel Labs
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 
 ==============================================================================
 skills/writing-plans/SKILL.md
