@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://raw.githubusercontent.com/EnricoFerrero64/second-brain-hub/main/schema/skill-meta.schema.json",
+  "$id": "https://raw.githubusercontent.com/enricof64/eri-hub/main/schema/skill-meta.schema.json",
   "title": "Second Brain Hub — skill metadata (skills/<id>/meta.json)",
   "type": "object",
   "additionalProperties": false,

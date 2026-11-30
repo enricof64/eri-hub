@@ -1,12 +1,7 @@
-# Second Brain Hub
+# ERI Hub
 
-> **IT —** Il «negozio» di Second Brain / ERI: skill e agenti pronti da installare, ognuno con la
-> sua licenza, la sua fonte e il suo hash. Le skill sono solo testo (mai eseguite); gli agenti non
-> contengono mai segreti né indirizzi: dichiarano di quali server di strumenti e collegamenti hanno
-> bisogno e li chiedono a chi li installa.
-
-Ready-to-install **skills** and **agent presets** for [Second Brain](https://github.com/EnricoFerrero64/second-brain)'s
-assistant, ERI. Every item is reviewed, licensed, attributed and hashed; `index.json` lists them
+Ready-to-install **skills** and **agent presets** for [ERI](https://github.com/enricof64/eri), the
+self-hosted assistant. Every item is reviewed, licensed, attributed and hashed; `index.json` lists them
 all for the installer.
 
 | | What it is | Installed as |
@@ -96,7 +91,7 @@ Installer rule: the person's language if listed, else English, else the base.
 ## How Second Brain installs from the hub
 
 1. **Index.** The installer reads `index.json` at a pinned commit
-   (`https://raw.githubusercontent.com/EnricoFerrero64/second-brain-hub/<commit>/index.json`).
+   (`https://raw.githubusercontent.com/enricof64/eri-hub/<commit>/index.json`).
 2. **Review.** For the chosen item it downloads the file(s) of the person's language
    (`variants[<lang>]`, falling back as above; an agent variant is merged over the English base)
    at the same commit and shows the person the **whole text**, licence, source and sha256 before
@@ -127,7 +122,7 @@ if it is stale.
 {
   "format": "second-brain-hub/index",
   "version": 1,
-  "repo": "EnricoFerrero64/second-brain-hub",
+  "repo": "enricof64/eri-hub",
   "skills": [{
     "id": "adhd-focus",                 // = folder name, [a-z0-9-], max 40
     "name": "…", "description": "…",
