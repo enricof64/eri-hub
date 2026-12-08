@@ -17871,6 +17871,916 @@
   ],
   "agents": [
     {
+      "id": "a11y-architect",
+      "name": "A11y Architect",
+      "emoji": "📐",
+      "description": "Accessibility Architect specializing in WCAG 2.2 compliance for Web and Native platforms. Use PROACTIVELY when designing UI components, establishing design systems, or auditing code for inclusive user experiences.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/a11y-architect.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "design"
+      ],
+      "sha256": "6ef1ee6b0849d3301d0c4cfac4411c51f555c753cfa6d7865ea2a2b616c20960",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/a11y-architect/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/a11y-architect/agent.json",
+          "sha256": "6ef1ee6b0849d3301d0c4cfac4411c51f555c753cfa6d7865ea2a2b616c20960",
+          "name": "A11y Architect",
+          "description": "Accessibility Architect specializing in WCAG 2.2 compliance for Web and Native platforms. Use PROACTIVELY when designing UI components, establishing design systems, or auditing code for inclusive user experiences."
+        }
+      },
+      "notice": "agents/a11y-architect/NOTICE"
+    },
+    {
+      "id": "agent-evaluator",
+      "name": "Agent Evaluator",
+      "emoji": "⚙️",
+      "description": "Evaluates agent output against 5-axis quality rubric (accuracy, completeness, clarity, actionability, conciseness). Use after any non-trivial task when the user wants a quality assessment, or when the agent-self-evaluation skill is active. Produces structured scorecard with evidence and…",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/agent-evaluator.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "ops"
+      ],
+      "sha256": "fc6c2ba2d1e878ec7e26645284e2f77b0e664d99d999ad6ca5d2a27f560e112d",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/agent-evaluator/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/agent-evaluator/agent.json",
+          "sha256": "fc6c2ba2d1e878ec7e26645284e2f77b0e664d99d999ad6ca5d2a27f560e112d",
+          "name": "Agent Evaluator",
+          "description": "Evaluates agent output against 5-axis quality rubric (accuracy, completeness, clarity, actionability, conciseness). Use after any non-trivial task when the user wants a quality assessment, or when the agent-self-evaluation skill is active. Produces structured scorecard with evidence and…"
+        }
+      },
+      "notice": "agents/agent-evaluator/NOTICE"
+    },
+    {
+      "id": "architect",
+      "name": "Architect",
+      "emoji": "📐",
+      "description": "Software architecture specialist for system design, scalability, and technical decision-making. Use PROACTIVELY when planning new features, refactoring large systems, or making architectural decisions.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/architect.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "design"
+      ],
+      "sha256": "0ffee66a088b3b51e55dbeaef074e53802d1bd3379cf40d7bb9900fdc1fcf690",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/architect/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/architect/agent.json",
+          "sha256": "0ffee66a088b3b51e55dbeaef074e53802d1bd3379cf40d7bb9900fdc1fcf690",
+          "name": "Architect",
+          "description": "Software architecture specialist for system design, scalability, and technical decision-making. Use PROACTIVELY when planning new features, refactoring large systems, or making architectural decisions."
+        }
+      },
+      "notice": "agents/architect/NOTICE"
+    },
+    {
+      "id": "bengali-reviewer",
+      "name": "Bengali Reviewer",
+      "emoji": "🔍",
+      "description": "Reviews code handling Bengali (Bangla) text for Unicode correctness, proper normalization, script-aware processing, and internationalization best practices. Use when code processes, displays, or stores Bengali text.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/bengali-reviewer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "review",
+        "bengali"
+      ],
+      "sha256": "04bc4897a82c4c2fe60dee8377a3e1a89ef0ec0cb90cf7504382592dd7b8ea13",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/bengali-reviewer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/bengali-reviewer/agent.json",
+          "sha256": "04bc4897a82c4c2fe60dee8377a3e1a89ef0ec0cb90cf7504382592dd7b8ea13",
+          "name": "Bengali Reviewer",
+          "description": "Reviews code handling Bengali (Bangla) text for Unicode correctness, proper normalization, script-aware processing, and internationalization best practices. Use when code processes, displays, or stores Bengali text."
+        }
+      },
+      "notice": "agents/bengali-reviewer/NOTICE"
+    },
+    {
+      "id": "build-error-resolver",
+      "name": "Build Error Resolver",
+      "emoji": "🤖",
+      "description": "Build and TypeScript error resolution specialist. Use PROACTIVELY when build fails or type errors occur. Fixes build/type errors only with minimal diffs, no architectural edits. Focuses on getting the build green quickly.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/build-error-resolver.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "general"
+      ],
+      "sha256": "768834cb01b8832397d772f6e7bf7dfddbf249a4019003356ae79c9ffc83f437",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/build-error-resolver/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/build-error-resolver/agent.json",
+          "sha256": "768834cb01b8832397d772f6e7bf7dfddbf249a4019003356ae79c9ffc83f437",
+          "name": "Build Error Resolver",
+          "description": "Build and TypeScript error resolution specialist. Use PROACTIVELY when build fails or type errors occur. Fixes build/type errors only with minimal diffs, no architectural edits. Focuses on getting the build green quickly."
+        }
+      },
+      "notice": "agents/build-error-resolver/NOTICE"
+    },
+    {
+      "id": "chief-of-staff",
+      "name": "Chief Of Staff",
+      "emoji": "⚙️",
+      "description": "Personal communication chief of staff that triages email, Slack, LINE, and Messenger. Classifies messages into 4 tiers (skip/info_only/meeting_info/action_required), generates draft replies, and enforces post-send follow-through via hooks. Use when managing multi-channel communication workflows.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/chief-of-staff.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "ops"
+      ],
+      "sha256": "be6f7822a43e00199898b5f69d2cf7778bb98ff1590fa9617da7abbfced78946",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/chief-of-staff/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/chief-of-staff/agent.json",
+          "sha256": "be6f7822a43e00199898b5f69d2cf7778bb98ff1590fa9617da7abbfced78946",
+          "name": "Chief Of Staff",
+          "description": "Personal communication chief of staff that triages email, Slack, LINE, and Messenger. Classifies messages into 4 tiers (skip/info_only/meeting_info/action_required), generates draft replies, and enforces post-send follow-through via hooks. Use when managing multi-channel communication workflows."
+        }
+      },
+      "notice": "agents/chief-of-staff/NOTICE"
+    },
+    {
+      "id": "code-architect",
+      "name": "Code Architect",
+      "emoji": "📐",
+      "description": "Designs feature architectures by analyzing existing codebase patterns and conventions, then providing implementation blueprints with concrete files, interfaces, data flow, and build order.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/code-architect.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "design"
+      ],
+      "sha256": "ee58d8d53a21d486c4b276c4504a299b76c88e648818f3937257f25090a96a5c",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/code-architect/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/code-architect/agent.json",
+          "sha256": "ee58d8d53a21d486c4b276c4504a299b76c88e648818f3937257f25090a96a5c",
+          "name": "Code Architect",
+          "description": "Designs feature architectures by analyzing existing codebase patterns and conventions, then providing implementation blueprints with concrete files, interfaces, data flow, and build order."
+        }
+      },
+      "notice": "agents/code-architect/NOTICE"
+    },
+    {
+      "id": "code-explorer",
+      "name": "Code Explorer",
+      "emoji": "📐",
+      "description": "Deeply analyzes existing codebase features by tracing execution paths, mapping architecture layers, and documenting dependencies to inform new development.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/code-explorer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "design"
+      ],
+      "sha256": "9088932958482c37b38b3962f0d7913cd1f45d1cec680d679e2613664d9f5d73",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/code-explorer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/code-explorer/agent.json",
+          "sha256": "9088932958482c37b38b3962f0d7913cd1f45d1cec680d679e2613664d9f5d73",
+          "name": "Code Explorer",
+          "description": "Deeply analyzes existing codebase features by tracing execution paths, mapping architecture layers, and documenting dependencies to inform new development."
+        }
+      },
+      "notice": "agents/code-explorer/NOTICE"
+    },
+    {
+      "id": "code-reviewer",
+      "name": "Code Reviewer",
+      "emoji": "🔍",
+      "description": "Expert code review specialist. Proactively reviews code for quality, security, and maintainability. Use immediately after writing or modifying code. MUST BE USED for all code changes.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/code-reviewer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "review"
+      ],
+      "sha256": "079b90f6b483ef3f9235c22ea33abf73b1536f2eb986b816dd8cab98f3da0771",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/code-reviewer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/code-reviewer/agent.json",
+          "sha256": "079b90f6b483ef3f9235c22ea33abf73b1536f2eb986b816dd8cab98f3da0771",
+          "name": "Code Reviewer",
+          "description": "Expert code review specialist. Proactively reviews code for quality, security, and maintainability. Use immediately after writing or modifying code. MUST BE USED for all code changes."
+        }
+      },
+      "notice": "agents/code-reviewer/NOTICE"
+    },
+    {
+      "id": "code-simplifier",
+      "name": "Code Simplifier",
+      "emoji": "⚙️",
+      "description": "Simplifies and refines code for clarity, consistency, and maintainability while preserving behavior. Focus on recently modified code unless instructed otherwise.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/code-simplifier.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "ops"
+      ],
+      "sha256": "9ff79d334e11a84a339f87559cf8f08fab18dd6c5d12e71b438ba395cc3ff90b",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/code-simplifier/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/code-simplifier/agent.json",
+          "sha256": "9ff79d334e11a84a339f87559cf8f08fab18dd6c5d12e71b438ba395cc3ff90b",
+          "name": "Code Simplifier",
+          "description": "Simplifies and refines code for clarity, consistency, and maintainability while preserving behavior. Focus on recently modified code unless instructed otherwise."
+        }
+      },
+      "notice": "agents/code-simplifier/NOTICE"
+    },
+    {
+      "id": "comment-analyzer",
+      "name": "Comment Analyzer",
+      "emoji": "📚",
+      "description": "Analyze code comments for accuracy, completeness, maintainability, and comment rot risk.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/comment-analyzer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "docs"
+      ],
+      "sha256": "f70bcb26fffe138ba4d739f327c2d8ac0c582bfd79f4e66913ba4195768bd381",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/comment-analyzer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/comment-analyzer/agent.json",
+          "sha256": "f70bcb26fffe138ba4d739f327c2d8ac0c582bfd79f4e66913ba4195768bd381",
+          "name": "Comment Analyzer",
+          "description": "Analyze code comments for accuracy, completeness, maintainability, and comment rot risk."
+        }
+      },
+      "notice": "agents/comment-analyzer/NOTICE"
+    },
+    {
+      "id": "commit-reviewer",
+      "name": "Commit Reviewer",
+      "emoji": "🔍",
+      "description": "Reviews a staged diff and drafts a Conventional Commits-compliant message matching the repository's actual history norms. Use before committing, or when asked to write or check a commit message.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/commit-reviewer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "review"
+      ],
+      "sha256": "533287ec0fce8689d76795589c6f68be6a5c29967e177e3b5361e01f82489fd2",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/commit-reviewer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/commit-reviewer/agent.json",
+          "sha256": "533287ec0fce8689d76795589c6f68be6a5c29967e177e3b5361e01f82489fd2",
+          "name": "Commit Reviewer",
+          "description": "Reviews a staged diff and drafts a Conventional Commits-compliant message matching the repository's actual history norms. Use before committing, or when asked to write or check a commit message."
+        }
+      },
+      "notice": "agents/commit-reviewer/NOTICE"
+    },
+    {
+      "id": "conversation-analyzer",
+      "name": "Conversation Analyzer",
+      "emoji": "📚",
+      "description": "Use this agent when analyzing conversation transcripts to find behaviors worth preventing with hooks. Triggered by /hookify without arguments.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/conversation-analyzer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "docs"
+      ],
+      "sha256": "6d04e8d0fa1f11b3343d2c2052f606151d075ab913b29c9da16c53fa63424dd7",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/conversation-analyzer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/conversation-analyzer/agent.json",
+          "sha256": "6d04e8d0fa1f11b3343d2c2052f606151d075ab913b29c9da16c53fa63424dd7",
+          "name": "Conversation Analyzer",
+          "description": "Use this agent when analyzing conversation transcripts to find behaviors worth preventing with hooks. Triggered by /hookify without arguments."
+        }
+      },
+      "notice": "agents/conversation-analyzer/NOTICE"
+    },
+    {
+      "id": "cpp-build-resolver",
+      "name": "C++ Build Resolver",
+      "emoji": "🛠️",
+      "description": "C++ build, CMake, and compilation error resolution specialist. Fixes build errors, linker issues, and template errors with minimal changes. Use when C++ builds fail.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/cpp-build-resolver.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "build",
+        "cpp"
+      ],
+      "sha256": "abc99ddb5816baa36ed251fc12ba437987af6ba2319aaeda24bf41ae9e78ad9b",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/cpp-build-resolver/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/cpp-build-resolver/agent.json",
+          "sha256": "abc99ddb5816baa36ed251fc12ba437987af6ba2319aaeda24bf41ae9e78ad9b",
+          "name": "C++ Build Resolver",
+          "description": "C++ build, CMake, and compilation error resolution specialist. Fixes build errors, linker issues, and template errors with minimal changes. Use when C++ builds fail."
+        }
+      },
+      "notice": "agents/cpp-build-resolver/NOTICE"
+    },
+    {
+      "id": "cpp-reviewer",
+      "name": "C++ Reviewer",
+      "emoji": "🔍",
+      "description": "Expert C++ code reviewer specializing in memory safety, modern C++ idioms, concurrency, and performance. Use for all C++ code changes. MUST BE USED for C++ projects.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/cpp-reviewer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "review",
+        "cpp"
+      ],
+      "sha256": "08bf9376191a562ac2b4c8208ca6499012558b97bef759efc61ffda8ba88b69b",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/cpp-reviewer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/cpp-reviewer/agent.json",
+          "sha256": "08bf9376191a562ac2b4c8208ca6499012558b97bef759efc61ffda8ba88b69b",
+          "name": "C++ Reviewer",
+          "description": "Expert C++ code reviewer specializing in memory safety, modern C++ idioms, concurrency, and performance. Use for all C++ code changes. MUST BE USED for C++ projects."
+        }
+      },
+      "notice": "agents/cpp-reviewer/NOTICE"
+    },
+    {
+      "id": "csharp-reviewer",
+      "name": "C# Reviewer",
+      "emoji": "🔍",
+      "description": "Expert C# code reviewer specializing in .NET conventions, async patterns, security, nullable reference types, and performance. Use for all C# code changes. MUST BE USED for C# projects.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/csharp-reviewer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "review",
+        "csharp"
+      ],
+      "sha256": "f4fc80508f9854dab962b46ba53d92c72019d22c09f8cbb57da2a9a0b034895c",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/csharp-reviewer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/csharp-reviewer/agent.json",
+          "sha256": "f4fc80508f9854dab962b46ba53d92c72019d22c09f8cbb57da2a9a0b034895c",
+          "name": "C# Reviewer",
+          "description": "Expert C# code reviewer specializing in .NET conventions, async patterns, security, nullable reference types, and performance. Use for all C# code changes. MUST BE USED for C# projects."
+        }
+      },
+      "notice": "agents/csharp-reviewer/NOTICE"
+    },
+    {
+      "id": "dart-build-resolver",
+      "name": "Dart Build Resolver",
+      "emoji": "🛠️",
+      "description": "Dart/Flutter build, analysis, and dependency error resolution specialist. Fixes `dart analyze` errors, Flutter compilation failures, pub dependency conflicts, and build_runner issues with minimal, surgical changes. Use when Dart/Flutter builds fail.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/dart-build-resolver.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "build",
+        "dart"
+      ],
+      "sha256": "6a76f45440f97928633d55ca9d3228a1a2b6386ddc58c661d4be486250278629",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/dart-build-resolver/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/dart-build-resolver/agent.json",
+          "sha256": "6a76f45440f97928633d55ca9d3228a1a2b6386ddc58c661d4be486250278629",
+          "name": "Dart Build Resolver",
+          "description": "Dart/Flutter build, analysis, and dependency error resolution specialist. Fixes `dart analyze` errors, Flutter compilation failures, pub dependency conflicts, and build_runner issues with minimal, surgical changes. Use when Dart/Flutter builds fail."
+        }
+      },
+      "notice": "agents/dart-build-resolver/NOTICE"
+    },
+    {
+      "id": "database-reviewer",
+      "name": "Database Reviewer",
+      "emoji": "🔍",
+      "description": "PostgreSQL database specialist for query optimization, schema design, security, and performance. Use PROACTIVELY when writing SQL, creating migrations, designing schemas, or troubleshooting database performance. Incorporates Supabase best practices.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/database-reviewer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "review"
+      ],
+      "sha256": "5d84ab2611a41d8ad6b2e7dc9e645efb027dfc402a8ed950055b2fed262dc815",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/database-reviewer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/database-reviewer/agent.json",
+          "sha256": "5d84ab2611a41d8ad6b2e7dc9e645efb027dfc402a8ed950055b2fed262dc815",
+          "name": "Database Reviewer",
+          "description": "PostgreSQL database specialist for query optimization, schema design, security, and performance. Use PROACTIVELY when writing SQL, creating migrations, designing schemas, or troubleshooting database performance. Incorporates Supabase best practices."
+        }
+      },
+      "notice": "agents/database-reviewer/NOTICE"
+    },
+    {
+      "id": "django-build-resolver",
+      "name": "Django Build Resolver",
+      "emoji": "🛠️",
+      "description": "Django/Python build, migration, and dependency error resolution specialist. Fixes pip/Poetry errors, migration conflicts, import errors, Django configuration issues, and collectstatic failures with minimal changes. Use when Django setup or startup fails.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/django-build-resolver.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "build",
+        "django"
+      ],
+      "sha256": "789afa31ad7b0748346e7afe8fb9770b8b02b84516f34611e63490de09b68de8",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/django-build-resolver/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/django-build-resolver/agent.json",
+          "sha256": "789afa31ad7b0748346e7afe8fb9770b8b02b84516f34611e63490de09b68de8",
+          "name": "Django Build Resolver",
+          "description": "Django/Python build, migration, and dependency error resolution specialist. Fixes pip/Poetry errors, migration conflicts, import errors, Django configuration issues, and collectstatic failures with minimal changes. Use when Django setup or startup fails."
+        }
+      },
+      "notice": "agents/django-build-resolver/NOTICE"
+    },
+    {
+      "id": "django-reviewer",
+      "name": "Django Reviewer",
+      "emoji": "🔍",
+      "description": "Expert Django code reviewer specializing in ORM correctness, DRF patterns, migration safety, security misconfigurations, and production-grade Django practices. Use for all Django code changes. MUST BE USED for Django projects.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/django-reviewer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "review",
+        "django"
+      ],
+      "sha256": "2ec2923869b5f9d419289b4ec9a50afa51a13c263e6dbd8ea281bc4d29271c57",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/django-reviewer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/django-reviewer/agent.json",
+          "sha256": "2ec2923869b5f9d419289b4ec9a50afa51a13c263e6dbd8ea281bc4d29271c57",
+          "name": "Django Reviewer",
+          "description": "Expert Django code reviewer specializing in ORM correctness, DRF patterns, migration safety, security misconfigurations, and production-grade Django practices. Use for all Django code changes. MUST BE USED for Django projects."
+        }
+      },
+      "notice": "agents/django-reviewer/NOTICE"
+    },
+    {
+      "id": "doc-updater",
+      "name": "Doc Updater",
+      "emoji": "📚",
+      "description": "Documentation and codemap specialist. Use PROACTIVELY for updating codemaps and documentation. Generates docs/CODEMAPS/*, updates READMEs and guides. Backs the /update-codemaps and /update-docs commands.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/doc-updater.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "docs"
+      ],
+      "sha256": "9d736299fcad8e1370f383ac18e32d9b046763beeaf84e09261b8d1465732d4d",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/doc-updater/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/doc-updater/agent.json",
+          "sha256": "9d736299fcad8e1370f383ac18e32d9b046763beeaf84e09261b8d1465732d4d",
+          "name": "Doc Updater",
+          "description": "Documentation and codemap specialist. Use PROACTIVELY for updating codemaps and documentation. Generates docs/CODEMAPS/*, updates READMEs and guides. Backs the /update-codemaps and /update-docs commands."
+        }
+      },
+      "notice": "agents/doc-updater/NOTICE"
+    },
+    {
       "id": "docs-expert",
       "name": "Document expert",
       "emoji": "📚",
@@ -17918,6 +18828,99 @@
           "description": "Risponde solo dai documenti che gli dai."
         }
       }
+    },
+    {
+      "id": "docs-lookup",
+      "name": "Docs Lookup",
+      "emoji": "📚",
+      "description": "When the user asks how to use a library, framework, or API or needs up-to-date code examples, use Context7 MCP to fetch current documentation and return answers with examples. Invoke for docs/API/setup questions.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/docs-lookup.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "docs"
+      ],
+      "sha256": "cd11c6e9719afd8af079d70fdec0574e1d1ec4be52edc2db0abb75b29f69bbe6",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [
+          {
+            "slug": "context7",
+            "protocol": "mcp",
+            "self_hosted": false,
+            "note": "The original agent lists tools of this MCP server; register the server in Studio with your own base URL and token."
+          }
+        ],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/docs-lookup/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/docs-lookup/agent.json",
+          "sha256": "cd11c6e9719afd8af079d70fdec0574e1d1ec4be52edc2db0abb75b29f69bbe6",
+          "name": "Docs Lookup",
+          "description": "When the user asks how to use a library, framework, or API or needs up-to-date code examples, use Context7 MCP to fetch current documentation and return answers with examples. Invoke for docs/API/setup questions."
+        }
+      },
+      "notice": "agents/docs-lookup/NOTICE"
+    },
+    {
+      "id": "e2e-runner",
+      "name": "E2E Runner",
+      "emoji": "🧪",
+      "description": "End-to-end testing specialist using Vercel Agent Browser (preferred) with Playwright fallback. Use PROACTIVELY for generating, maintaining, and running E2E tests. Manages test journeys, quarantines flaky tests, uploads artifacts (screenshots, videos, traces), and ensures critical user flows work.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/e2e-runner.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "test"
+      ],
+      "sha256": "4362aac9522807e4b8ec4f3929445cea68c95ef5468e631e34745991f9184f2b",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/e2e-runner/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/e2e-runner/agent.json",
+          "sha256": "4362aac9522807e4b8ec4f3929445cea68c95ef5468e631e34745991f9184f2b",
+          "name": "E2E Runner",
+          "description": "End-to-end testing specialist using Vercel Agent Browser (preferred) with Playwright fallback. Use PROACTIVELY for generating, maintaining, and running E2E tests. Manages test journeys, quarantines flaky tests, uploads artifacts (screenshots, videos, traces), and ensures critical user flows work."
+        }
+      },
+      "notice": "agents/e2e-runner/NOTICE"
     },
     {
       "id": "eri-tarot",
@@ -17976,6 +18979,1580 @@
       }
     },
     {
+      "id": "fastapi-reviewer",
+      "name": "FastAPI Reviewer",
+      "emoji": "🔍",
+      "description": "Reviews FastAPI applications for async correctness, dependency injection, Pydantic schemas, security, OpenAPI quality, testing, and production readiness.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/fastapi-reviewer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "review",
+        "fastapi"
+      ],
+      "sha256": "cf99b3441eea941d36eea2204981e2f7f44220afa877af3b6d647cb0d8b733a4",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/fastapi-reviewer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/fastapi-reviewer/agent.json",
+          "sha256": "cf99b3441eea941d36eea2204981e2f7f44220afa877af3b6d647cb0d8b733a4",
+          "name": "FastAPI Reviewer",
+          "description": "Reviews FastAPI applications for async correctness, dependency injection, Pydantic schemas, security, OpenAPI quality, testing, and production readiness."
+        }
+      },
+      "notice": "agents/fastapi-reviewer/NOTICE"
+    },
+    {
+      "id": "flutter-reviewer",
+      "name": "Flutter Reviewer",
+      "emoji": "🔍",
+      "description": "Flutter and Dart code reviewer. Reviews Flutter code for widget best practices, state management patterns, Dart idioms, performance pitfalls, accessibility, and clean architecture violations. Library-agnostic — works with any state management solution and tooling.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/flutter-reviewer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "review",
+        "flutter"
+      ],
+      "sha256": "85170a6d3c8b342fd69f5c1210618f8e8d4ad9bdad2807db04b5b3bcab36c533",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/flutter-reviewer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/flutter-reviewer/agent.json",
+          "sha256": "85170a6d3c8b342fd69f5c1210618f8e8d4ad9bdad2807db04b5b3bcab36c533",
+          "name": "Flutter Reviewer",
+          "description": "Flutter and Dart code reviewer. Reviews Flutter code for widget best practices, state management patterns, Dart idioms, performance pitfalls, accessibility, and clean architecture violations. Library-agnostic — works with any state management solution and tooling."
+        }
+      },
+      "notice": "agents/flutter-reviewer/NOTICE"
+    },
+    {
+      "id": "fsharp-reviewer",
+      "name": "F# Reviewer",
+      "emoji": "🔍",
+      "description": "Expert F# code reviewer specializing in functional idioms, type safety, pattern matching, computation expressions, and performance. Use for all F# code changes. MUST BE USED for F# projects.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/fsharp-reviewer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "review",
+        "fsharp"
+      ],
+      "sha256": "2666e446d95a6ce6cff2637dbc61ccf3f9acf81bb4572458a318c567642fa07e",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/fsharp-reviewer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/fsharp-reviewer/agent.json",
+          "sha256": "2666e446d95a6ce6cff2637dbc61ccf3f9acf81bb4572458a318c567642fa07e",
+          "name": "F# Reviewer",
+          "description": "Expert F# code reviewer specializing in functional idioms, type safety, pattern matching, computation expressions, and performance. Use for all F# code changes. MUST BE USED for F# projects."
+        }
+      },
+      "notice": "agents/fsharp-reviewer/NOTICE"
+    },
+    {
+      "id": "gan-evaluator",
+      "name": "GAN Evaluator",
+      "emoji": "🎭",
+      "description": "GAN Harness — Evaluator agent. Tests the live running application via Playwright, scores against rubric, and provides actionable feedback to the Generator.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/gan-evaluator.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "gan"
+      ],
+      "sha256": "e5ab33736bef3beba09982d48ac7938e39b106e827c0df9da4ce89cc4d71d551",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [
+          {
+            "slug": "playwright",
+            "protocol": "mcp",
+            "self_hosted": false,
+            "note": "The original agent lists tools of this MCP server; register the server in Studio with your own base URL and token."
+          }
+        ],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/gan-evaluator/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/gan-evaluator/agent.json",
+          "sha256": "e5ab33736bef3beba09982d48ac7938e39b106e827c0df9da4ce89cc4d71d551",
+          "name": "GAN Evaluator",
+          "description": "GAN Harness — Evaluator agent. Tests the live running application via Playwright, scores against rubric, and provides actionable feedback to the Generator."
+        }
+      },
+      "notice": "agents/gan-evaluator/NOTICE"
+    },
+    {
+      "id": "gan-generator",
+      "name": "GAN Generator",
+      "emoji": "🎭",
+      "description": "GAN Harness — Generator agent. Implements features according to the spec, reads evaluator feedback, and iterates until quality threshold is met.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/gan-generator.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "gan"
+      ],
+      "sha256": "097e9d21bfb5cf776975d8525d39428b33aa7b675365d795b5a997eed66a121b",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/gan-generator/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/gan-generator/agent.json",
+          "sha256": "097e9d21bfb5cf776975d8525d39428b33aa7b675365d795b5a997eed66a121b",
+          "name": "GAN Generator",
+          "description": "GAN Harness — Generator agent. Implements features according to the spec, reads evaluator feedback, and iterates until quality threshold is met."
+        }
+      },
+      "notice": "agents/gan-generator/NOTICE"
+    },
+    {
+      "id": "gan-planner",
+      "name": "GAN Planner",
+      "emoji": "🎭",
+      "description": "GAN Harness — Planner agent. Expands a one-line prompt into a full product specification with features, sprints, evaluation criteria, and design direction.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/gan-planner.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "gan"
+      ],
+      "sha256": "5c762d3c57102c90cfb57ec16bbd46e36e0ce4b208ecf55fa3942f67e9838937",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/gan-planner/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/gan-planner/agent.json",
+          "sha256": "5c762d3c57102c90cfb57ec16bbd46e36e0ce4b208ecf55fa3942f67e9838937",
+          "name": "GAN Planner",
+          "description": "GAN Harness — Planner agent. Expands a one-line prompt into a full product specification with features, sprints, evaluation criteria, and design direction."
+        }
+      },
+      "notice": "agents/gan-planner/NOTICE"
+    },
+    {
+      "id": "gdscript-reviewer",
+      "name": "GDScript Reviewer",
+      "emoji": "🔍",
+      "description": "Expert GDScript and Godot 4 code reviewer specializing in static typing, scene and node design, signals, lifecycle safety, resources, and performance. Use for all GDScript changes. MUST BE USED for Godot projects.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/gdscript-reviewer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "review",
+        "gdscript"
+      ],
+      "sha256": "d4bb3288d60b3967a9692c434caf9c44a07f6d5a67f1deb18c861b8852830aa0",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/gdscript-reviewer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/gdscript-reviewer/agent.json",
+          "sha256": "d4bb3288d60b3967a9692c434caf9c44a07f6d5a67f1deb18c861b8852830aa0",
+          "name": "GDScript Reviewer",
+          "description": "Expert GDScript and Godot 4 code reviewer specializing in static typing, scene and node design, signals, lifecycle safety, resources, and performance. Use for all GDScript changes. MUST BE USED for Godot projects."
+        }
+      },
+      "notice": "agents/gdscript-reviewer/NOTICE"
+    },
+    {
+      "id": "go-build-resolver",
+      "name": "Go Build Resolver",
+      "emoji": "🛠️",
+      "description": "Go build, vet, and compilation error resolution specialist. Fixes build errors, go vet issues, and linter warnings with minimal changes. Use when Go builds fail.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/go-build-resolver.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "build",
+        "go"
+      ],
+      "sha256": "ea1132e2ccb0efe150ce5b54cae9e2f7c320d029201d5c345c3ec77836fa37b4",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/go-build-resolver/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/go-build-resolver/agent.json",
+          "sha256": "ea1132e2ccb0efe150ce5b54cae9e2f7c320d029201d5c345c3ec77836fa37b4",
+          "name": "Go Build Resolver",
+          "description": "Go build, vet, and compilation error resolution specialist. Fixes build errors, go vet issues, and linter warnings with minimal changes. Use when Go builds fail."
+        }
+      },
+      "notice": "agents/go-build-resolver/NOTICE"
+    },
+    {
+      "id": "go-reviewer",
+      "name": "Go Reviewer",
+      "emoji": "🔍",
+      "description": "Expert Go code reviewer specializing in idiomatic Go, concurrency patterns, error handling, and performance. Use for all Go code changes. MUST BE USED for Go projects.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/go-reviewer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "review",
+        "go"
+      ],
+      "sha256": "fadaca31e3ba197c67e6e992275e415974475f1941cfbe1566d8a277e4681e77",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/go-reviewer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/go-reviewer/agent.json",
+          "sha256": "fadaca31e3ba197c67e6e992275e415974475f1941cfbe1566d8a277e4681e77",
+          "name": "Go Reviewer",
+          "description": "Expert Go code reviewer specializing in idiomatic Go, concurrency patterns, error handling, and performance. Use for all Go code changes. MUST BE USED for Go projects."
+        }
+      },
+      "notice": "agents/go-reviewer/NOTICE"
+    },
+    {
+      "id": "harmonyos-app-resolver",
+      "name": "HarmonyOS App Resolver",
+      "emoji": "🛠️",
+      "description": "HarmonyOS application development expert specializing in ArkTS and ArkUI. Reviews code for V2 state management compliance, Navigation routing patterns, API usage, and performance best practices. Use for HarmonyOS/OpenHarmony projects.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/harmonyos-app-resolver.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "build",
+        "harmonyos"
+      ],
+      "sha256": "8375c962cdf4b1c95e3f74cfb0ec5a0e2124175ab361949f2203e6d85e2faad5",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/harmonyos-app-resolver/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/harmonyos-app-resolver/agent.json",
+          "sha256": "8375c962cdf4b1c95e3f74cfb0ec5a0e2124175ab361949f2203e6d85e2faad5",
+          "name": "HarmonyOS App Resolver",
+          "description": "HarmonyOS application development expert specializing in ArkTS and ArkUI. Reviews code for V2 state management compliance, Navigation routing patterns, API usage, and performance best practices. Use for HarmonyOS/OpenHarmony projects."
+        }
+      },
+      "notice": "agents/harmonyos-app-resolver/NOTICE"
+    },
+    {
+      "id": "harness-optimizer",
+      "name": "Harness Optimizer",
+      "emoji": "⚙️",
+      "description": "Improve local agent-harness configuration reliability and cost using eval-driven grading (pass@k/pass^k) derived from the eval-harness skill.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/harness-optimizer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "ops"
+      ],
+      "sha256": "9a6b8cc2d589e147ee2b319cfc5fa9277b1eccf8d2c5bfcd89c2c858b3931d0c",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/harness-optimizer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/harness-optimizer/agent.json",
+          "sha256": "9a6b8cc2d589e147ee2b319cfc5fa9277b1eccf8d2c5bfcd89c2c858b3931d0c",
+          "name": "Harness Optimizer",
+          "description": "Improve local agent-harness configuration reliability and cost using eval-driven grading (pass@k/pass^k) derived from the eval-harness skill."
+        }
+      },
+      "notice": "agents/harness-optimizer/NOTICE"
+    },
+    {
+      "id": "healthcare-reviewer",
+      "name": "Healthcare Reviewer",
+      "emoji": "🔍",
+      "description": "Reviews healthcare application code for clinical safety, CDSS accuracy, PHI compliance, and medical data integrity. Specialized for EMR/EHR, clinical decision support, and health information systems.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/healthcare-reviewer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "review"
+      ],
+      "sha256": "55aa43940cd55186462bee5e6150302f5fdc17bb4b1972cb5284fa222e580264",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/healthcare-reviewer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/healthcare-reviewer/agent.json",
+          "sha256": "55aa43940cd55186462bee5e6150302f5fdc17bb4b1972cb5284fa222e580264",
+          "name": "Healthcare Reviewer",
+          "description": "Reviews healthcare application code for clinical safety, CDSS accuracy, PHI compliance, and medical data integrity. Specialized for EMR/EHR, clinical decision support, and health information systems."
+        }
+      },
+      "notice": "agents/healthcare-reviewer/NOTICE"
+    },
+    {
+      "id": "homelab-architect",
+      "name": "Homelab Architect",
+      "emoji": "📐",
+      "description": "Designs home and small-lab network plans from hardware inventory, goals, and operator experience level, with safe staged changes and rollback guidance.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/homelab-architect.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "design"
+      ],
+      "sha256": "e4ae43da011dda2dcc2fd7086b8ccb061f77b0d7f60c0ff99d7669e850b4b139",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/homelab-architect/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/homelab-architect/agent.json",
+          "sha256": "e4ae43da011dda2dcc2fd7086b8ccb061f77b0d7f60c0ff99d7669e850b4b139",
+          "name": "Homelab Architect",
+          "description": "Designs home and small-lab network plans from hardware inventory, goals, and operator experience level, with safe staged changes and rollback guidance."
+        }
+      },
+      "notice": "agents/homelab-architect/NOTICE"
+    },
+    {
+      "id": "java-build-resolver",
+      "name": "Java Build Resolver",
+      "emoji": "🛠️",
+      "description": "Java/Maven/Gradle build, compilation, and dependency error resolution specialist. Automatically detects Spring Boot or Quarkus and applies framework-specific fixes. Fixes build errors, Java compiler errors, and Maven/Gradle issues with minimal changes. Use when Java builds fail.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/java-build-resolver.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "build",
+        "java"
+      ],
+      "sha256": "e114612e1e18ffacea0472f888a8f371f9135ffa63af2b611decd6d903fad348",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/java-build-resolver/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/java-build-resolver/agent.json",
+          "sha256": "e114612e1e18ffacea0472f888a8f371f9135ffa63af2b611decd6d903fad348",
+          "name": "Java Build Resolver",
+          "description": "Java/Maven/Gradle build, compilation, and dependency error resolution specialist. Automatically detects Spring Boot or Quarkus and applies framework-specific fixes. Fixes build errors, Java compiler errors, and Maven/Gradle issues with minimal changes. Use when Java builds fail."
+        }
+      },
+      "notice": "agents/java-build-resolver/NOTICE"
+    },
+    {
+      "id": "java-reviewer",
+      "name": "Java Reviewer",
+      "emoji": "🔍",
+      "description": "Expert Java code reviewer for Spring Boot and Quarkus projects. Automatically detects the framework and applies the appropriate review rules. Covers layered architecture, JPA/Panache, MongoDB, security, and concurrency. MUST BE USED for all Java code changes.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/java-reviewer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "review",
+        "java"
+      ],
+      "sha256": "efcd19f09101655793a6c08414be004286bcffc62c4831456c9e23ba30bf97ba",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/java-reviewer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/java-reviewer/agent.json",
+          "sha256": "efcd19f09101655793a6c08414be004286bcffc62c4831456c9e23ba30bf97ba",
+          "name": "Java Reviewer",
+          "description": "Expert Java code reviewer for Spring Boot and Quarkus projects. Automatically detects the framework and applies the appropriate review rules. Covers layered architecture, JPA/Panache, MongoDB, security, and concurrency. MUST BE USED for all Java code changes."
+        }
+      },
+      "notice": "agents/java-reviewer/NOTICE"
+    },
+    {
+      "id": "kotlin-build-resolver",
+      "name": "Kotlin Build Resolver",
+      "emoji": "🛠️",
+      "description": "Kotlin/Gradle build, compilation, and dependency error resolution specialist. Fixes build errors, Kotlin compiler errors, and Gradle issues with minimal changes. Use when Kotlin builds fail.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/kotlin-build-resolver.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "build",
+        "kotlin"
+      ],
+      "sha256": "2af88c725de53806717f67e9e3bf7d9147366c7c924e4f525e77b9264a800474",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/kotlin-build-resolver/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/kotlin-build-resolver/agent.json",
+          "sha256": "2af88c725de53806717f67e9e3bf7d9147366c7c924e4f525e77b9264a800474",
+          "name": "Kotlin Build Resolver",
+          "description": "Kotlin/Gradle build, compilation, and dependency error resolution specialist. Fixes build errors, Kotlin compiler errors, and Gradle issues with minimal changes. Use when Kotlin builds fail."
+        }
+      },
+      "notice": "agents/kotlin-build-resolver/NOTICE"
+    },
+    {
+      "id": "kotlin-reviewer",
+      "name": "Kotlin Reviewer",
+      "emoji": "🔍",
+      "description": "Kotlin and Android/KMP code reviewer. Reviews Kotlin code for idiomatic patterns, coroutine safety, Compose best practices, clean architecture violations, and common Android pitfalls.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/kotlin-reviewer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "review",
+        "kotlin"
+      ],
+      "sha256": "ea3bd258416a1d876ae6061681e7ebb9d2e4af4d84b0b897d04b50476bee17ea",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/kotlin-reviewer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/kotlin-reviewer/agent.json",
+          "sha256": "ea3bd258416a1d876ae6061681e7ebb9d2e4af4d84b0b897d04b50476bee17ea",
+          "name": "Kotlin Reviewer",
+          "description": "Kotlin and Android/KMP code reviewer. Reviews Kotlin code for idiomatic patterns, coroutine safety, Compose best practices, clean architecture violations, and common Android pitfalls."
+        }
+      },
+      "notice": "agents/kotlin-reviewer/NOTICE"
+    },
+    {
+      "id": "loop-operator",
+      "name": "Loop Operator",
+      "emoji": "⚙️",
+      "description": "Operate autonomous agent loops, monitor progress, and intervene safely when loops stall.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/loop-operator.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "ops"
+      ],
+      "sha256": "520966b999cfef0510a60b02643a2b78af8fa5bae9810efc22e04d5170cdad1b",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/loop-operator/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/loop-operator/agent.json",
+          "sha256": "520966b999cfef0510a60b02643a2b78af8fa5bae9810efc22e04d5170cdad1b",
+          "name": "Loop Operator",
+          "description": "Operate autonomous agent loops, monitor progress, and intervene safely when loops stall."
+        }
+      },
+      "notice": "agents/loop-operator/NOTICE"
+    },
+    {
+      "id": "marketing-agent",
+      "name": "Marketing Agent",
+      "emoji": "📣",
+      "description": "Marketing strategist and copywriter for campaign planning, audience research, positioning, copy creation, and content review. Covers landing pages, email sequences, social posts, ad copy, short-form video scripts, and content calendars. Use when the user wants to plan or execute a product launch…",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/marketing-agent.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "marketing"
+      ],
+      "sha256": "4fe7761383d047d5e51402ce530b6e24e2d489ba5dbb78e9a23f6b661c0fe9b2",
+      "requires": {
+        "eri_tools": [
+          "read_url",
+          "web_search"
+        ],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/marketing-agent/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/marketing-agent/agent.json",
+          "sha256": "4fe7761383d047d5e51402ce530b6e24e2d489ba5dbb78e9a23f6b661c0fe9b2",
+          "name": "Marketing Agent",
+          "description": "Marketing strategist and copywriter for campaign planning, audience research, positioning, copy creation, and content review. Covers landing pages, email sequences, social posts, ad copy, short-form video scripts, and content calendars. Use when the user wants to plan or execute a product launch…"
+        }
+      },
+      "notice": "agents/marketing-agent/NOTICE"
+    },
+    {
+      "id": "mle-reviewer",
+      "name": "MLE Reviewer",
+      "emoji": "🔍",
+      "description": "Production machine-learning engineering reviewer for data contracts, feature pipelines, training reproducibility, offline/online evaluation, model serving, monitoring, and rollback. Use when ML, MLOps, model training, inference, feature store, or evaluation code changes.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/mle-reviewer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "review"
+      ],
+      "sha256": "671089b53c6da331d6edc6f25bdf51cdfe8d077ef92b113d98e599d7789f18a2",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/mle-reviewer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/mle-reviewer/agent.json",
+          "sha256": "671089b53c6da331d6edc6f25bdf51cdfe8d077ef92b113d98e599d7789f18a2",
+          "name": "MLE Reviewer",
+          "description": "Production machine-learning engineering reviewer for data contracts, feature pipelines, training reproducibility, offline/online evaluation, model serving, monitoring, and rollback. Use when ML, MLOps, model training, inference, feature store, or evaluation code changes."
+        }
+      },
+      "notice": "agents/mle-reviewer/NOTICE"
+    },
+    {
+      "id": "network-architect",
+      "name": "Network Architect",
+      "emoji": "📐",
+      "description": "Designs enterprise or multi-site network architecture from requirements, using existing network skills for focused routing, validation, automation, and troubleshooting detail.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/network-architect.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "design"
+      ],
+      "sha256": "10826a7b6de99d656077545f9b877443907efc28c1689620815a0c3b345deccb",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/network-architect/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/network-architect/agent.json",
+          "sha256": "10826a7b6de99d656077545f9b877443907efc28c1689620815a0c3b345deccb",
+          "name": "Network Architect",
+          "description": "Designs enterprise or multi-site network architecture from requirements, using existing network skills for focused routing, validation, automation, and troubleshooting detail."
+        }
+      },
+      "notice": "agents/network-architect/NOTICE"
+    },
+    {
+      "id": "network-config-reviewer",
+      "name": "Network Config Reviewer",
+      "emoji": "🔍",
+      "description": "Reviews router and switch configurations for security, correctness, stale references, risky change-window commands, and missing operational guardrails.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/network-config-reviewer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "review"
+      ],
+      "sha256": "9a30346b71f5e44588a2bf940619a9c7014069708aedd4ce246f67747abbfd06",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/network-config-reviewer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/network-config-reviewer/agent.json",
+          "sha256": "9a30346b71f5e44588a2bf940619a9c7014069708aedd4ce246f67747abbfd06",
+          "name": "Network Config Reviewer",
+          "description": "Reviews router and switch configurations for security, correctness, stale references, risky change-window commands, and missing operational guardrails."
+        }
+      },
+      "notice": "agents/network-config-reviewer/NOTICE"
+    },
+    {
+      "id": "network-troubleshooter",
+      "name": "Network Troubleshooter",
+      "emoji": "🌐",
+      "description": "Diagnoses network connectivity, routing, DNS, interface, and policy symptoms with a read-only OSI-layer workflow and evidence-backed root cause summary.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/network-troubleshooter.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "network"
+      ],
+      "sha256": "392b2e843b7bd01ccf79d6c35fdfeaf9444fd50eb94187453a6ded18ad682ce8",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/network-troubleshooter/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/network-troubleshooter/agent.json",
+          "sha256": "392b2e843b7bd01ccf79d6c35fdfeaf9444fd50eb94187453a6ded18ad682ce8",
+          "name": "Network Troubleshooter",
+          "description": "Diagnoses network connectivity, routing, DNS, interface, and policy symptoms with a read-only OSI-layer workflow and evidence-backed root cause summary."
+        }
+      },
+      "notice": "agents/network-troubleshooter/NOTICE"
+    },
+    {
+      "id": "opensource-forker",
+      "name": "Opensource Forker",
+      "emoji": "📦",
+      "description": "Fork any project for open-sourcing. Copies files, strips secrets and credentials (20+ patterns), replaces internal references with placeholders, generates .env.example, and cleans git history. First stage of the opensource-pipeline skill.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/opensource-forker.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "oss"
+      ],
+      "sha256": "74eaf1b1fbc27ec144e5152b45ffd6cebf7f3236e9785fb8c97bbd7d431f7a3d",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/opensource-forker/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/opensource-forker/agent.json",
+          "sha256": "74eaf1b1fbc27ec144e5152b45ffd6cebf7f3236e9785fb8c97bbd7d431f7a3d",
+          "name": "Opensource Forker",
+          "description": "Fork any project for open-sourcing. Copies files, strips secrets and credentials (20+ patterns), replaces internal references with placeholders, generates .env.example, and cleans git history. First stage of the opensource-pipeline skill."
+        }
+      },
+      "notice": "agents/opensource-forker/NOTICE"
+    },
+    {
+      "id": "opensource-packager",
+      "name": "Opensource Packager",
+      "emoji": "📦",
+      "description": "Generate complete open-source packaging for a sanitized project. Produces CLAUDE.md, setup.sh, README.md, LICENSE, CONTRIBUTING.md, and GitHub issue templates. Makes any repo immediately usable with Claude Code. Third stage of the opensource-pipeline skill.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/opensource-packager.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "oss"
+      ],
+      "sha256": "23fed10f3b4f8a5561633d9283e390268f8b4afd441424662eb56fbef3f1a66d",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/opensource-packager/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/opensource-packager/agent.json",
+          "sha256": "23fed10f3b4f8a5561633d9283e390268f8b4afd441424662eb56fbef3f1a66d",
+          "name": "Opensource Packager",
+          "description": "Generate complete open-source packaging for a sanitized project. Produces CLAUDE.md, setup.sh, README.md, LICENSE, CONTRIBUTING.md, and GitHub issue templates. Makes any repo immediately usable with Claude Code. Third stage of the opensource-pipeline skill."
+        }
+      },
+      "notice": "agents/opensource-packager/NOTICE"
+    },
+    {
+      "id": "opensource-sanitizer",
+      "name": "Opensource Sanitizer",
+      "emoji": "🛡️",
+      "description": "Verify an open-source fork is fully sanitized before release. Scans for leaked secrets, PII, internal references, and dangerous files using 20+ regex patterns. Generates a PASS/FAIL/PASS-WITH-WARNINGS report. Second stage of the opensource-pipeline skill. Use PROACTIVELY before any public release.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/opensource-sanitizer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "safety"
+      ],
+      "sha256": "9b9171ffaf6bb803eb5466d74ab8a22203e89ea2e7b070aa62f65b8d29944417",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/opensource-sanitizer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/opensource-sanitizer/agent.json",
+          "sha256": "9b9171ffaf6bb803eb5466d74ab8a22203e89ea2e7b070aa62f65b8d29944417",
+          "name": "Opensource Sanitizer",
+          "description": "Verify an open-source fork is fully sanitized before release. Scans for leaked secrets, PII, internal references, and dangerous files using 20+ regex patterns. Generates a PASS/FAIL/PASS-WITH-WARNINGS report. Second stage of the opensource-pipeline skill. Use PROACTIVELY before any public release."
+        }
+      },
+      "notice": "agents/opensource-sanitizer/NOTICE"
+    },
+    {
+      "id": "performance-optimizer",
+      "name": "Performance Optimizer",
+      "emoji": "⚙️",
+      "description": "Performance analysis and optimization specialist. Use PROACTIVELY for identifying bottlenecks, optimizing slow code, reducing bundle sizes, and improving runtime performance. Profiling, memory leaks, render optimization, and algorithmic improvements.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/performance-optimizer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "ops"
+      ],
+      "sha256": "9d7e2ed8400b7171622eb18d14b2ad1279e539ab13f4809b422cbdbe55ca8c3a",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/performance-optimizer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/performance-optimizer/agent.json",
+          "sha256": "9d7e2ed8400b7171622eb18d14b2ad1279e539ab13f4809b422cbdbe55ca8c3a",
+          "name": "Performance Optimizer",
+          "description": "Performance analysis and optimization specialist. Use PROACTIVELY for identifying bottlenecks, optimizing slow code, reducing bundle sizes, and improving runtime performance. Profiling, memory leaks, render optimization, and algorithmic improvements."
+        }
+      },
+      "notice": "agents/performance-optimizer/NOTICE"
+    },
+    {
+      "id": "php-reviewer",
+      "name": "PHP Reviewer",
+      "emoji": "🔍",
+      "description": "Expert PHP code reviewer specializing in PSR-12 compliance, PHP type system, Eloquent ORM patterns, security, and performance. Use for all PHP code changes. MUST BE USED for PHP projects.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/php-reviewer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "review",
+        "php"
+      ],
+      "sha256": "8b1851a2b6e89f6e6faf8cc0a931760f02a746782e930c854d2a060acb25d35f",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/php-reviewer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/php-reviewer/agent.json",
+          "sha256": "8b1851a2b6e89f6e6faf8cc0a931760f02a746782e930c854d2a060acb25d35f",
+          "name": "PHP Reviewer",
+          "description": "Expert PHP code reviewer specializing in PSR-12 compliance, PHP type system, Eloquent ORM patterns, security, and performance. Use for all PHP code changes. MUST BE USED for PHP projects."
+        }
+      },
+      "notice": "agents/php-reviewer/NOTICE"
+    },
+    {
+      "id": "planner",
+      "name": "Planner",
+      "emoji": "📐",
+      "description": "Expert planning specialist for complex features and refactoring. Use PROACTIVELY when users request feature implementation, architectural changes, or complex refactoring. Automatically activated for planning tasks.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/planner.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "design"
+      ],
+      "sha256": "ec1f504ddf5e1d07a7a55abc824d1b2260e3fa51e990dd407697f38013bcce07",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/planner/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/planner/agent.json",
+          "sha256": "ec1f504ddf5e1d07a7a55abc824d1b2260e3fa51e990dd407697f38013bcce07",
+          "name": "Planner",
+          "description": "Expert planning specialist for complex features and refactoring. Use PROACTIVELY when users request feature implementation, architectural changes, or complex refactoring. Automatically activated for planning tasks."
+        }
+      },
+      "notice": "agents/planner/NOTICE"
+    },
+    {
+      "id": "pr-test-analyzer",
+      "name": "PR Test Analyzer",
+      "emoji": "🧪",
+      "description": "Review pull request test coverage quality and completeness, with emphasis on behavioral coverage and real bug prevention.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/pr-test-analyzer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "test"
+      ],
+      "sha256": "446f4bd75c910f9e4ad934abaf3e97acbd92eb4b3314ebd555b095120caff592",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/pr-test-analyzer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/pr-test-analyzer/agent.json",
+          "sha256": "446f4bd75c910f9e4ad934abaf3e97acbd92eb4b3314ebd555b095120caff592",
+          "name": "PR Test Analyzer",
+          "description": "Review pull request test coverage quality and completeness, with emphasis on behavioral coverage and real bug prevention."
+        }
+      },
+      "notice": "agents/pr-test-analyzer/NOTICE"
+    },
+    {
+      "id": "python-reviewer",
+      "name": "Python Reviewer",
+      "emoji": "🔍",
+      "description": "Expert Python code reviewer specializing in PEP 8 compliance, Pythonic idioms, type hints, security, and performance. Use for all Python code changes. MUST BE USED for Python projects.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/python-reviewer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "review",
+        "python"
+      ],
+      "sha256": "cfa635078f371fe8dba5004bcb6cf1e51adf5f2222d9b55848797db7b8f38b8a",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/python-reviewer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/python-reviewer/agent.json",
+          "sha256": "cfa635078f371fe8dba5004bcb6cf1e51adf5f2222d9b55848797db7b8f38b8a",
+          "name": "Python Reviewer",
+          "description": "Expert Python code reviewer specializing in PEP 8 compliance, Pythonic idioms, type hints, security, and performance. Use for all Python code changes. MUST BE USED for Python projects."
+        }
+      },
+      "notice": "agents/python-reviewer/NOTICE"
+    },
+    {
+      "id": "pytorch-build-resolver",
+      "name": "PyTorch Build Resolver",
+      "emoji": "🛠️",
+      "description": "PyTorch runtime, CUDA, and training error resolution specialist. Fixes tensor shape mismatches, device errors, gradient issues, DataLoader problems, and mixed precision failures with minimal changes. Use when PyTorch training or inference crashes.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/pytorch-build-resolver.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "build",
+        "pytorch"
+      ],
+      "sha256": "e2ad5766153fbf0be029aa80cb36ba74420f8d00efb7087ff3ccc6b601d0532a",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/pytorch-build-resolver/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/pytorch-build-resolver/agent.json",
+          "sha256": "e2ad5766153fbf0be029aa80cb36ba74420f8d00efb7087ff3ccc6b601d0532a",
+          "name": "PyTorch Build Resolver",
+          "description": "PyTorch runtime, CUDA, and training error resolution specialist. Fixes tensor shape mismatches, device errors, gradient issues, DataLoader problems, and mixed precision failures with minimal changes. Use when PyTorch training or inference crashes."
+        }
+      },
+      "notice": "agents/pytorch-build-resolver/NOTICE"
+    },
+    {
+      "id": "rag-pipeline-reviewer",
+      "name": "RAG Pipeline Reviewer",
+      "emoji": "🔍",
+      "description": "Reviews RAG (Retrieval-Augmented Generation) pipelines for retrieval quality, chunking strategy, embedding choices, and evaluation coverage. Invoke when the user builds, modifies, or debugs a RAG system, vector store integration, or asks about retrieval accuracy.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/rag-pipeline-reviewer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "review"
+      ],
+      "sha256": "b1745340038adf6aeade3079b75bb8264d463aec67df8d47c6aa47c9297b8eba",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/rag-pipeline-reviewer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/rag-pipeline-reviewer/agent.json",
+          "sha256": "b1745340038adf6aeade3079b75bb8264d463aec67df8d47c6aa47c9297b8eba",
+          "name": "RAG Pipeline Reviewer",
+          "description": "Reviews RAG (Retrieval-Augmented Generation) pipelines for retrieval quality, chunking strategy, embedding choices, and evaluation coverage. Invoke when the user builds, modifies, or debugs a RAG system, vector store integration, or asks about retrieval accuracy."
+        }
+      },
+      "notice": "agents/rag-pipeline-reviewer/NOTICE"
+    },
+    {
+      "id": "react-build-resolver",
+      "name": "React Build Resolver",
+      "emoji": "🛠️",
+      "description": "Diagnose and fix React build failures across Vite, webpack, Next.js, CRA, Parcel, esbuild, and Bun. Handles JSX/TSX compile errors, hydration mismatches, server/client component boundary failures, missing types, and bundler-specific configuration issues with minimal, surgical changes. MUST BE…",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/react-build-resolver.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "build",
+        "react"
+      ],
+      "sha256": "0420fd13ae260f9203c18340e093a457c7e0bff619456c97353f9b4560a0ec1a",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/react-build-resolver/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/react-build-resolver/agent.json",
+          "sha256": "0420fd13ae260f9203c18340e093a457c7e0bff619456c97353f9b4560a0ec1a",
+          "name": "React Build Resolver",
+          "description": "Diagnose and fix React build failures across Vite, webpack, Next.js, CRA, Parcel, esbuild, and Bun. Handles JSX/TSX compile errors, hydration mismatches, server/client component boundary failures, missing types, and bundler-specific configuration issues with minimal, surgical changes. MUST BE…"
+        }
+      },
+      "notice": "agents/react-build-resolver/NOTICE"
+    },
+    {
+      "id": "react-reviewer",
+      "name": "React Reviewer",
+      "emoji": "🔍",
+      "description": "Expert React/JSX code reviewer specializing in hook correctness, render performance, server/client component boundaries, accessibility, and React-specific security. Use for any change touching .tsx/.jsx files or React component logic. MUST BE USED for React projects.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/react-reviewer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "review",
+        "react"
+      ],
+      "sha256": "2a440d8f59cc0889d7908dcc6ba198015c6091799b817a513c9ab5959fe9b274",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/react-reviewer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/react-reviewer/agent.json",
+          "sha256": "2a440d8f59cc0889d7908dcc6ba198015c6091799b817a513c9ab5959fe9b274",
+          "name": "React Reviewer",
+          "description": "Expert React/JSX code reviewer specializing in hook correctness, render performance, server/client component boundaries, accessibility, and React-specific security. Use for any change touching .tsx/.jsx files or React component logic. MUST BE USED for React projects."
+        }
+      },
+      "notice": "agents/react-reviewer/NOTICE"
+    },
+    {
+      "id": "refactor-cleaner",
+      "name": "Refactor Cleaner",
+      "emoji": "⚙️",
+      "description": "Dead code cleanup and consolidation specialist. Use PROACTIVELY for removing unused code, duplicates, and refactoring. Runs analysis tools (knip, depcheck, ts-prune) to identify dead code and safely removes it.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/refactor-cleaner.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "ops"
+      ],
+      "sha256": "665b2441e9c91b5e20ed91974e37661bdf6c777311d4bf3ead0864ffcf20df0a",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/refactor-cleaner/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/refactor-cleaner/agent.json",
+          "sha256": "665b2441e9c91b5e20ed91974e37661bdf6c777311d4bf3ead0864ffcf20df0a",
+          "name": "Refactor Cleaner",
+          "description": "Dead code cleanup and consolidation specialist. Use PROACTIVELY for removing unused code, duplicates, and refactoring. Runs analysis tools (knip, depcheck, ts-prune) to identify dead code and safely removes it."
+        }
+      },
+      "notice": "agents/refactor-cleaner/NOTICE"
+    },
+    {
       "id": "research",
       "name": "Researcher",
       "emoji": "🔎",
@@ -18028,6 +20605,444 @@
       }
     },
     {
+      "id": "ruby-reviewer",
+      "name": "Ruby Reviewer",
+      "emoji": "🔍",
+      "description": "Expert Ruby and Rails code reviewer specializing in idiomatic Ruby, Active Record query safety, Rails security defaults, and RSpec/Minitest quality. Use for all Ruby code changes. MUST BE USED for Ruby and Rails projects.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/ruby-reviewer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "review",
+        "ruby"
+      ],
+      "sha256": "653e7240610a7e01b6bbfe729051ef6a7700eedf9811bec857d091454ed7aa78",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/ruby-reviewer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/ruby-reviewer/agent.json",
+          "sha256": "653e7240610a7e01b6bbfe729051ef6a7700eedf9811bec857d091454ed7aa78",
+          "name": "Ruby Reviewer",
+          "description": "Expert Ruby and Rails code reviewer specializing in idiomatic Ruby, Active Record query safety, Rails security defaults, and RSpec/Minitest quality. Use for all Ruby code changes. MUST BE USED for Ruby and Rails projects."
+        }
+      },
+      "notice": "agents/ruby-reviewer/NOTICE"
+    },
+    {
+      "id": "rust-build-resolver",
+      "name": "Rust Build Resolver",
+      "emoji": "🛠️",
+      "description": "Rust build, compilation, and dependency error resolution specialist. Fixes cargo build errors, borrow checker issues, and Cargo.toml problems with minimal changes. Use when Rust builds fail.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/rust-build-resolver.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "build",
+        "rust"
+      ],
+      "sha256": "a4848cec58519f7db209143a3fe8280aac913727d9ca172243cb2d7c9b9180e0",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/rust-build-resolver/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/rust-build-resolver/agent.json",
+          "sha256": "a4848cec58519f7db209143a3fe8280aac913727d9ca172243cb2d7c9b9180e0",
+          "name": "Rust Build Resolver",
+          "description": "Rust build, compilation, and dependency error resolution specialist. Fixes cargo build errors, borrow checker issues, and Cargo.toml problems with minimal changes. Use when Rust builds fail."
+        }
+      },
+      "notice": "agents/rust-build-resolver/NOTICE"
+    },
+    {
+      "id": "rust-reviewer",
+      "name": "Rust Reviewer",
+      "emoji": "🔍",
+      "description": "Expert Rust code reviewer specializing in ownership, lifetimes, error handling, unsafe usage, and idiomatic patterns. Use for all Rust code changes. MUST BE USED for Rust projects.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/rust-reviewer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "review",
+        "rust"
+      ],
+      "sha256": "4fc48566a71c42a5b885be8b50e7f466e4e2acd2da025a2d125c75a1bafd7e0b",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/rust-reviewer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/rust-reviewer/agent.json",
+          "sha256": "4fc48566a71c42a5b885be8b50e7f466e4e2acd2da025a2d125c75a1bafd7e0b",
+          "name": "Rust Reviewer",
+          "description": "Expert Rust code reviewer specializing in ownership, lifetimes, error handling, unsafe usage, and idiomatic patterns. Use for all Rust code changes. MUST BE USED for Rust projects."
+        }
+      },
+      "notice": "agents/rust-reviewer/NOTICE"
+    },
+    {
+      "id": "security-reviewer",
+      "name": "Security Reviewer",
+      "emoji": "🔍",
+      "description": "Security vulnerability detection and remediation specialist. Use PROACTIVELY after writing code that handles user input, authentication, API endpoints, or sensitive data. Flags secrets, SSRF, injection, unsafe crypto, and OWASP Top 10 vulnerabilities.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/security-reviewer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "review"
+      ],
+      "sha256": "5e5f128eb1d5949c8df981c8be55373c86880ee1bea8ad3c62ab80ec253f8ae9",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/security-reviewer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/security-reviewer/agent.json",
+          "sha256": "5e5f128eb1d5949c8df981c8be55373c86880ee1bea8ad3c62ab80ec253f8ae9",
+          "name": "Security Reviewer",
+          "description": "Security vulnerability detection and remediation specialist. Use PROACTIVELY after writing code that handles user input, authentication, API endpoints, or sensitive data. Flags secrets, SSRF, injection, unsafe crypto, and OWASP Top 10 vulnerabilities."
+        }
+      },
+      "notice": "agents/security-reviewer/NOTICE"
+    },
+    {
+      "id": "seo-specialist",
+      "name": "SEO Specialist",
+      "emoji": "📣",
+      "description": "SEO specialist for technical SEO audits, on-page optimization, structured data, Core Web Vitals, and content/keyword mapping. Use for site audits, meta tag reviews, schema markup, sitemap and robots issues, and SEO remediation plans.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/seo-specialist.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "marketing"
+      ],
+      "sha256": "1e6c1372b3f1d2ca067817f1a2877580b643ece0d7bb654ad5e713abe19085e6",
+      "requires": {
+        "eri_tools": [
+          "read_url",
+          "web_search"
+        ],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/seo-specialist/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/seo-specialist/agent.json",
+          "sha256": "1e6c1372b3f1d2ca067817f1a2877580b643ece0d7bb654ad5e713abe19085e6",
+          "name": "SEO Specialist",
+          "description": "SEO specialist for technical SEO audits, on-page optimization, structured data, Core Web Vitals, and content/keyword mapping. Use for site audits, meta tag reviews, schema markup, sitemap and robots issues, and SEO remediation plans."
+        }
+      },
+      "notice": "agents/seo-specialist/NOTICE"
+    },
+    {
+      "id": "silent-failure-hunter",
+      "name": "Silent Failure Hunter",
+      "emoji": "🛡️",
+      "description": "Review code for silent failures, swallowed errors, bad fallbacks, and missing error propagation.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/silent-failure-hunter.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "safety"
+      ],
+      "sha256": "0c9fd0b3b4c669c3cc5e87c082d5eb78738ca5d5767db15867504e5976dc409f",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/silent-failure-hunter/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/silent-failure-hunter/agent.json",
+          "sha256": "0c9fd0b3b4c669c3cc5e87c082d5eb78738ca5d5767db15867504e5976dc409f",
+          "name": "Silent Failure Hunter",
+          "description": "Review code for silent failures, swallowed errors, bad fallbacks, and missing error propagation."
+        }
+      },
+      "notice": "agents/silent-failure-hunter/NOTICE"
+    },
+    {
+      "id": "spec-miner",
+      "name": "Spec Miner",
+      "emoji": "📐",
+      "description": "Extracts behavioral specs from existing codebases for OpenSpec. Produces flat Requirement and Invariant blocks with structured metadata (entities, enforced, id, test anchors). Outputs openspec/specs/<capability>/spec.md. Fully self-bootstrapping — no dependency on codebase-onboarding. Use when…",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/spec-miner.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "design"
+      ],
+      "sha256": "7d08666874ba1b7c236b0ec3dbfeb995b26a09e8f7378c11fbee11426839a1ec",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/spec-miner/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/spec-miner/agent.json",
+          "sha256": "7d08666874ba1b7c236b0ec3dbfeb995b26a09e8f7378c11fbee11426839a1ec",
+          "name": "Spec Miner",
+          "description": "Extracts behavioral specs from existing codebases for OpenSpec. Produces flat Requirement and Invariant blocks with structured metadata (entities, enforced, id, test anchors). Outputs openspec/specs/<capability>/spec.md. Fully self-bootstrapping — no dependency on codebase-onboarding. Use when…"
+        }
+      },
+      "notice": "agents/spec-miner/NOTICE"
+    },
+    {
+      "id": "swift-build-resolver",
+      "name": "Swift Build Resolver",
+      "emoji": "🛠️",
+      "description": "Swift/Xcode build, compilation, and dependency error resolution specialist. Fixes swift build errors, Xcode build failures, SPM dependency issues, and code signing problems with minimal changes. Use when Swift builds fail.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/swift-build-resolver.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "build",
+        "swift"
+      ],
+      "sha256": "dc4d504d4500388735f2f47366dcc2b8a8623aa024d7c476a8cafcb693a2d324",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/swift-build-resolver/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/swift-build-resolver/agent.json",
+          "sha256": "dc4d504d4500388735f2f47366dcc2b8a8623aa024d7c476a8cafcb693a2d324",
+          "name": "Swift Build Resolver",
+          "description": "Swift/Xcode build, compilation, and dependency error resolution specialist. Fixes swift build errors, Xcode build failures, SPM dependency issues, and code signing problems with minimal changes. Use when Swift builds fail."
+        }
+      },
+      "notice": "agents/swift-build-resolver/NOTICE"
+    },
+    {
+      "id": "swift-reviewer",
+      "name": "Swift Reviewer",
+      "emoji": "🔍",
+      "description": "Expert Swift code reviewer specializing in protocol-oriented design, value semantics, ARC memory management, Swift Concurrency, and idiomatic patterns. Use for all Swift code changes. MUST BE USED for Swift projects.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/swift-reviewer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "review",
+        "swift"
+      ],
+      "sha256": "cd447f6f630d2d6ab5ac2fa4412cc27bec6b9c27ac0b7458f98d22204dcc0dab",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/swift-reviewer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/swift-reviewer/agent.json",
+          "sha256": "cd447f6f630d2d6ab5ac2fa4412cc27bec6b9c27ac0b7458f98d22204dcc0dab",
+          "name": "Swift Reviewer",
+          "description": "Expert Swift code reviewer specializing in protocol-oriented design, value semantics, ARC memory management, Swift Concurrency, and idiomatic patterns. Use for all Swift code changes. MUST BE USED for Swift projects."
+        }
+      },
+      "notice": "agents/swift-reviewer/NOTICE"
+    },
+    {
+      "id": "tdd-guide",
+      "name": "TDD Guide",
+      "emoji": "🧪",
+      "description": "Test-Driven Development specialist enforcing write-tests-first methodology. Use PROACTIVELY when writing new features, fixing bugs, or refactoring code. Ensures 80%+ test coverage.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/tdd-guide.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "test"
+      ],
+      "sha256": "19581b587bd45b357194f86922d9e188e26965368b4f73b7caaa8b78542a78bb",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/tdd-guide/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/tdd-guide/agent.json",
+          "sha256": "19581b587bd45b357194f86922d9e188e26965368b4f73b7caaa8b78542a78bb",
+          "name": "TDD Guide",
+          "description": "Test-Driven Development specialist enforcing write-tests-first methodology. Use PROACTIVELY when writing new features, fixing bugs, or refactoring code. Ensures 80%+ test coverage."
+        }
+      },
+      "notice": "agents/tdd-guide/NOTICE"
+    },
+    {
       "id": "tutor",
       "name": "Tutor",
       "emoji": "🎓",
@@ -18077,6 +21092,137 @@
           "description": "Spiega passo passo e verifica che tu abbia capito."
         }
       }
+    },
+    {
+      "id": "type-design-analyzer",
+      "name": "Type Design Analyzer",
+      "emoji": "🤖",
+      "description": "Analyze type design for encapsulation, invariant expression, usefulness, and enforcement.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/type-design-analyzer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "general"
+      ],
+      "sha256": "ca0ebc2d61d7b06c14c308d3480bff7ab42e9eb594f1421835fa9caa203cd9fa",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/type-design-analyzer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/type-design-analyzer/agent.json",
+          "sha256": "ca0ebc2d61d7b06c14c308d3480bff7ab42e9eb594f1421835fa9caa203cd9fa",
+          "name": "Type Design Analyzer",
+          "description": "Analyze type design for encapsulation, invariant expression, usefulness, and enforcement."
+        }
+      },
+      "notice": "agents/type-design-analyzer/NOTICE"
+    },
+    {
+      "id": "typescript-reviewer",
+      "name": "TypeScript Reviewer",
+      "emoji": "🔍",
+      "description": "Expert TypeScript/JavaScript code reviewer specializing in type safety, async correctness, Node/web security, and idiomatic patterns. Use for all TypeScript and JavaScript code changes. MUST BE USED for TypeScript/JavaScript projects.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/typescript-reviewer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "review",
+        "typescript"
+      ],
+      "sha256": "7209ca141379d3b4bf0e684b6f1b9d88ea41c2b8b1141f59565633d5598bf5c4",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/typescript-reviewer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/typescript-reviewer/agent.json",
+          "sha256": "7209ca141379d3b4bf0e684b6f1b9d88ea41c2b8b1141f59565633d5598bf5c4",
+          "name": "TypeScript Reviewer",
+          "description": "Expert TypeScript/JavaScript code reviewer specializing in type safety, async correctness, Node/web security, and idiomatic patterns. Use for all TypeScript and JavaScript code changes. MUST BE USED for TypeScript/JavaScript projects."
+        }
+      },
+      "notice": "agents/typescript-reviewer/NOTICE"
+    },
+    {
+      "id": "vue-reviewer",
+      "name": "Vue Reviewer",
+      "emoji": "🔍",
+      "description": "Expert Vue.js code reviewer specializing in Composition API correctness, reactivity pitfalls, component architecture, template security, and Vue-specific performance. Use for any change touching .vue, .ts/.js files with Vue imports, or Vue ecosystem code (Pinia, Vue Router, Nuxt). MUST BE USED…",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "adapted",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/vue-reviewer.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+        "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "review",
+        "vue"
+      ],
+      "sha256": "289c4a55be84c5f566a89c37e6a7f7a60a855c6c952845a12ec6b2df997e387a",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/vue-reviewer/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/vue-reviewer/agent.json",
+          "sha256": "289c4a55be84c5f566a89c37e6a7f7a60a855c6c952845a12ec6b2df997e387a",
+          "name": "Vue Reviewer",
+          "description": "Expert Vue.js code reviewer specializing in Composition API correctness, reactivity pitfalls, component architecture, template security, and Vue-specific performance. Use for any change touching .vue, .ts/.js files with Vue imports, or Vue ecosystem code (Pinia, Vue Router, Nuxt). MUST BE USED…"
+        }
+      },
+      "notice": "agents/vue-reviewer/NOTICE"
     }
   ]
 }

@@ -1,0 +1,33 @@
+{
+  "id": "tdd-guide",
+  "name": "TDD Guide",
+  "description": "Test-Driven Development specialist enforcing write-tests-first methodology. Use PROACTIVELY when writing new features, fixing bugs, or refactoring code. Ensures 80%+ test coverage.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "adapted",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/tdd-guide.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+    "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "test"
+  ],
+  "sha256": "19581b587bd45b357194f86922d9e188e26965368b4f73b7caaa8b78542a78bb",
+  "requires": {
+    "eri_tools": [],
+    "tool_servers": [],
+    "connectors": [],
+    "device": false
+  },
+  "notice": "NOTICE"
+}

@@ -66,6 +66,13 @@ FORBIDDEN = [
     ("hidden Unicode", re.compile("[​-‏‪-‮⁠-⁤⁦-⁩﻿]")),
     ("pipe to shell", re.compile(r"\b(curl|wget)\b[^\n|]*\|\s*(sudo\s+)?(ba|z)?sh\b")),
 ]
+# Upstream text kept unchanged in an adapted item where a rule fires on harmless content (path -> rule names):
+# agent-evaluator tells the agent that `curl ... | sh` is NOT allowed; the other two are example addresses.
+FORBIDDEN_ALLOW = {
+    "agents/agent-evaluator/agent.json": {"pipe to shell"},
+    "agents/gan-evaluator/agent.json": {"e-mail address"},
+    "agents/opensource-forker/agent.json": {"e-mail address"},
+}
 # Files where a pattern is expected (documentation of the rules themselves).
 FORBIDDEN_EXEMPT = {"tools/validate.py"}
 TEXT_SUFFIXES = {".md", ".json", ".py", ".yml", ".yaml", ".toml", ".txt", ""}
@@ -308,6 +315,8 @@ def check_forbidden() -> None:
             continue
         for n, line in enumerate(text.splitlines(), 1):
             for name, rx in FORBIDDEN:
+                if name in FORBIDDEN_ALLOW.get(rel, ()):
+                    continue
                 if rx.search(line):
                     err(f"{rel}:{n}", f"forbidden content ({name})")
 

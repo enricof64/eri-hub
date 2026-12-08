@@ -1,0 +1,33 @@
+{
+  "id": "doc-updater",
+  "name": "Doc Updater",
+  "description": "Documentation and codemap specialist. Use PROACTIVELY for updating codemaps and documentation. Generates docs/CODEMAPS/*, updates READMEs and guides. Backs the /update-codemaps and /update-docs commands.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "adapted",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/doc-updater.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+    "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "docs"
+  ],
+  "sha256": "9d736299fcad8e1370f383ac18e32d9b046763beeaf84e09261b8d1465732d4d",
+  "requires": {
+    "eri_tools": [],
+    "tool_servers": [],
+    "connectors": [],
+    "device": false
+  },
+  "notice": "NOTICE"
+}

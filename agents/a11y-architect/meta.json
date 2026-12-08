@@ -1,0 +1,33 @@
+{
+  "id": "a11y-architect",
+  "name": "A11y Architect",
+  "description": "Accessibility Architect specializing in WCAG 2.2 compliance for Web and Native platforms. Use PROACTIVELY when designing UI components, establishing design systems, or auditing code for inclusive user experiences.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "adapted",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/a11y-architect.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+    "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "design"
+  ],
+  "sha256": "6ef1ee6b0849d3301d0c4cfac4411c51f555c753cfa6d7865ea2a2b616c20960",
+  "requires": {
+    "eri_tools": [],
+    "tool_servers": [],
+    "connectors": [],
+    "device": false
+  },
+  "notice": "NOTICE"
+}

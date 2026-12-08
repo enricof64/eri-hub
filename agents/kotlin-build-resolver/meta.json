@@ -1,0 +1,34 @@
+{
+  "id": "kotlin-build-resolver",
+  "name": "Kotlin Build Resolver",
+  "description": "Kotlin/Gradle build, compilation, and dependency error resolution specialist. Fixes build errors, Kotlin compiler errors, and Gradle issues with minimal changes. Use when Kotlin builds fail.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "adapted",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/kotlin-build-resolver.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+    "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "build",
+    "kotlin"
+  ],
+  "sha256": "2af88c725de53806717f67e9e3bf7d9147366c7c924e4f525e77b9264a800474",
+  "requires": {
+    "eri_tools": [],
+    "tool_servers": [],
+    "connectors": [],
+    "device": false
+  },
+  "notice": "NOTICE"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "opensource-forker",
+  "name": "Opensource Forker",
+  "description": "Fork any project for open-sourcing. Copies files, strips secrets and credentials (20+ patterns), replaces internal references with placeholders, generates .env.example, and cleans git history. First stage of the opensource-pipeline skill.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "adapted",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/agents/opensource-forker.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+    "changes": "Converted from a Claude Code subagent file to a Second Brain agent preset: instructions are the original body unchanged; name, emoji, colour and starters are hub additions; Claude Code file and shell tools are not carried over; WebSearch/WebFetch map to web_search/read_url."
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "oss"
+  ],
+  "sha256": "74eaf1b1fbc27ec144e5152b45ffd6cebf7f3236e9785fb8c97bbd7d431f7a3d",
+  "requires": {
+    "eri_tools": [],
+    "tool_servers": [],
+    "connectors": [],
+    "device": false
+  },
+  "notice": "NOTICE"
+}

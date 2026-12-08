@@ -11,7 +11,8 @@
         "skills/python-testing/SKILL.md",
         "skills/continuous-learning-v2/scripts/detect-project.sh",
         "skills/git-workflow/SKILL.md",
-        "skills/scientific-db-pubmed-database/SKILL.md"
+        "skills/scientific-db-pubmed-database/SKILL.md",
+        "agents/opensource-forker/agent.json"
       ]
     },
     {
