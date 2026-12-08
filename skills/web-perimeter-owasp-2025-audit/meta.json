@@ -1,0 +1,39 @@
+{
+  "id": "web-perimeter-owasp-2025-audit",
+  "name": "web-perimeter-owasp-2025-audit",
+  "description": "Passive, non-destructive web perimeter security auditing mapped to OWASP Top 10:2025 surface leads, CDN Unkeyed Header Web Cache Poisoning (X-Forwarded-Host), supply chain manifest exposure, git object dumping prevention (/.git/HEAD), cryptographic headers, and AI crawler boundary governance (llms.txt, robots.txt). Use when auditing production domains, configuring Cloudflare/Vercel/Nginx edge security, or preparing pre-launch perimeter checks.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/web-perimeter-owasp-2025-audit",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "security",
+    "code"
+  ],
+  "chars": 18488,
+  "tokens": 4622,
+  "sha256": "b8cf49ea0eb31d93ca866dd42f4d53cce2c888f0f89c2021d4aaacec47b889ba",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 19026,
+      "sha256": "ab3ff77ec3d557d24a38819ff83af926510146a7400dc17b66353f03dff6c1b7"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

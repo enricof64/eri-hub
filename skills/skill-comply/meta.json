@@ -1,0 +1,158 @@
+{
+  "id": "skill-comply",
+  "name": "skill-comply",
+  "description": "Visualize whether skills, rules, and agent definitions are actually followed — auto-generates scenarios at 3 prompt strictness levels, runs agents, classifies behavioral sequences, and reports compliance rates with full tool call timelines. Use when checking whether agents actually follow the skills, rules, and definitions they were given, rather than assuming they do.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/skill-comply",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "agents",
+    "code"
+  ],
+  "chars": 3401,
+  "tokens": 851,
+  "sha256": "dfdfe0bdda1142cc9ab240ed18102fa9d45ab24f69091305f2911b6ebc14783c",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 3865,
+      "sha256": "362a3f09d3c47149d1297d00d5d56e23f17866d076224cf902cc344f3c1e673b"
+    },
+    {
+      "path": "fixtures/compliant_trace.jsonl",
+      "bytes": 1070,
+      "sha256": "1b58f5b9797bddaf14b1835652fccff04f822668b74a50e480edd0634bda81a8"
+    },
+    {
+      "path": "fixtures/noncompliant_trace.jsonl",
+      "bytes": 629,
+      "sha256": "9c3d2564bd32b126cccfd119df55c55f885aeb6ac91fd854d68597eb21d7a432"
+    },
+    {
+      "path": "fixtures/tdd_spec.yaml",
+      "bytes": 1266,
+      "sha256": "0bd9ce7e26fef1274240f97a6d86ee3398638e93f29077aa695c98d4095b863a"
+    },
+    {
+      "path": "prompts/classifier.md",
+      "bytes": 1064,
+      "sha256": "8374ccb93bbb7908b7bb0d41223f8c5c38347c7421014bec3d7d534a71d5842e"
+    },
+    {
+      "path": "prompts/scenario_generator.md",
+      "bytes": 2672,
+      "sha256": "c4a6e0405eeae89e30f8f3bcfe9f48d4da60807d2b1f3de4b7c2fee4aa906896"
+    },
+    {
+      "path": "prompts/spec_generator.md",
+      "bytes": 1645,
+      "sha256": "dd702f91352cde35e394419a307a6498cad369e934c1babb0a4b22e669156c74"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 360,
+      "sha256": "df59c2204d2873c542deb60cecba3add4c9485e1701f4c586e4f7ef92b77655c"
+    },
+    {
+      "path": "scripts/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "scripts/classifier.py",
+      "bytes": 2970,
+      "sha256": "cc7f1a06e3e3546c89781df41cf51b0271802630806df3592eeba31e4a836d80"
+    },
+    {
+      "path": "scripts/grader.py",
+      "bytes": 7767,
+      "sha256": "86c739e15c0e40813f9ea2f1ee7d0fa6b3f8b4d58be0d94a6f25bf4799c6c011"
+    },
+    {
+      "path": "scripts/parser.py",
+      "bytes": 2809,
+      "sha256": "cd3c0124435ce7356b71a1724f5152e4bc4c30661a9a2ad5b647f00401b70cdf"
+    },
+    {
+      "path": "scripts/report.py",
+      "bytes": 6470,
+      "sha256": "fc188fb8c64c5d429e0333e7277a6a3ba87ba7f8eaa33ee4de29673bd37e725f"
+    },
+    {
+      "path": "scripts/run.py",
+      "bytes": 6340,
+      "sha256": "393ba8110b72485bcd094d6f0f1238137e794eefd3ba996d966b8b6bce7330b7"
+    },
+    {
+      "path": "scripts/runner.py",
+      "bytes": 29160,
+      "sha256": "99a80cd372372b8536914e7143670ebb8c204386aee824eca833e633df1ffffa"
+    },
+    {
+      "path": "scripts/scenario_generator.py",
+      "bytes": 2977,
+      "sha256": "f0f9ad5bbac4622a333317ecda762d32d18a347b1c1e5448d7d54efff0903e9d"
+    },
+    {
+      "path": "scripts/spec_generator.py",
+      "bytes": 2277,
+      "sha256": "80ceb9d2ac413421570464d9101d2f10ebb2b4a2ff3fbbe2482ce5cd17d2eed4"
+    },
+    {
+      "path": "scripts/utils.py",
+      "bytes": 411,
+      "sha256": "7a5b1509ac0785f330314e0b59f57dd495ca83e8111738e30169ed49e85d0d22"
+    },
+    {
+      "path": "tests/test_classifier.py",
+      "bytes": 3512,
+      "sha256": "a3f9a1d45ec8b813c2bf401332cfadd1078603ea0b95f597c53a72e456f1ec25"
+    },
+    {
+      "path": "tests/test_fixture_boundaries.py",
+      "bytes": 5145,
+      "sha256": "83351bd399218e8bda96ac1d2935cd73bb178089a94aad95ede376918de7d7bc"
+    },
+    {
+      "path": "tests/test_grader.py",
+      "bytes": 19981,
+      "sha256": "aa07c6ac5f7be50ecbd75bbabe94a5ca24f3deea322a3fdf219d12a47036c159"
+    },
+    {
+      "path": "tests/test_parser.py",
+      "bytes": 3140,
+      "sha256": "c56055fd0927d38debb564f48e2b5432a7daaf3ecf8ff7d020bd98af3acd924e"
+    },
+    {
+      "path": "tests/test_runner.py",
+      "bytes": 42658,
+      "sha256": "7cae8ac6f541f41c21cfa0655d85fee4e32fe419504c886ac8c39c5d78d6c12f"
+    },
+    {
+      "path": "tests/test_utf8.py",
+      "bytes": 10355,
+      "sha256": "0914c17ce0a89bb94428ec08fe621e75f3d903e1f658acafea9664c5823c2c76"
+    }
+  ],
+  "has_scripts": true,
+  "flags": [
+    "bundled_files",
+    "declares_tools",
+    "email"
+  ]
+}

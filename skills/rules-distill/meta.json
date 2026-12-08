@@ -1,0 +1,51 @@
+{
+  "id": "rules-distill",
+  "name": "rules-distill",
+  "description": "Scan skills to extract cross-cutting principles and distill them into rules — append, revise, or create new rule files. Use when the same principle keeps recurring across skills and belongs in a rule file instead.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/rules-distill",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "agents",
+    "code"
+  ],
+  "chars": 9102,
+  "tokens": 2276,
+  "sha256": "0132103d32bdd8df876dfd1ee8e4199c3fa201a28ff650cb2bb2c6c4e360e514",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 9586,
+      "sha256": "c451a63f96077f92ef6b40c4310f5a470a5d05103a181af518b115c4e828292c"
+    },
+    {
+      "path": "scripts/scan-rules.sh",
+      "bytes": 1604,
+      "sha256": "0cfac69aff6c6ea37eeb914639625b4f6d3d3dacbcaef99c6e0ab4a7d376ed9d"
+    },
+    {
+      "path": "scripts/scan-skills.sh",
+      "bytes": 3893,
+      "sha256": "de6a938e14ce44d45e37fff24442ff3276b3cf1446cd2025e565426fb33d5cb5"
+    }
+  ],
+  "has_scripts": true,
+  "flags": [
+    "bundled_files"
+  ]
+}

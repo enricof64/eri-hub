@@ -1,0 +1,57 @@
+{
+  "id": "context-and-decisions",
+  "name": "context-and-decisions",
+  "description": "Govern stable domain context with a narrowly scoped CONTEXT.md when needed, and route hard-to-reverse decisions to ECC's existing architecture-decision-records skill. Use when domain terms require repeated explanation, one term has multiple meanings, unclear language causes module-boundary mistakes, or domain semantics must remain separate from architecture decisions.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/context-and-decisions",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "agents",
+    "code"
+  ],
+  "chars": 7875,
+  "tokens": 1969,
+  "sha256": "c5d8dd208721263793fae85ef05b91b8f3eca2bfc9b6f296ca9d7daadc3616b9",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 1068,
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 8318,
+      "sha256": "b48edce72b47828fed94d7836237566e1b46f464050a799728b0cb7e41f11267"
+    },
+    {
+      "path": "references/source.md",
+      "bytes": 770,
+      "sha256": "8ccc04835bd5992a9fff2f8a8aa3a06d2d3a1403c510c13883da56c35fd7f06e"
+    },
+    {
+      "path": "templates/context.example.md",
+      "bytes": 1402,
+      "sha256": "97218e527f3b86be7423276409dd04c342c47a845df02da78ef4bbae8e02198b"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "bundled_files",
+    "multiline_front_matter"
+  ]
+}

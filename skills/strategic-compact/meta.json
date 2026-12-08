@@ -1,0 +1,39 @@
+{
+  "id": "strategic-compact",
+  "name": "strategic-compact",
+  "description": "Suggests manual context compaction at logical intervals to preserve context through task phases rather than arbitrary auto-compaction. Use when a session is approaching a context limit and a task phase is a natural place to compact.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/strategic-compact",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "agents",
+    "code"
+  ],
+  "chars": 9421,
+  "tokens": 2356,
+  "sha256": "f01a52e7f81a2bfcf23353fac67e81ae697fb85f1314f06efcb02764e7858698",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 9805,
+      "sha256": "1c3be090bffc100e31d185196cff0eb7075a877523cf41c19d781baca65b219f"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

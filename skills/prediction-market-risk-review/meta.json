@@ -1,0 +1,39 @@
+{
+  "id": "prediction-market-risk-review",
+  "name": "prediction-market-risk-review",
+  "description": "Review prediction-market, basket, oracle, and trading-agent workflows for compliance, safety, data-quality, privacy, and execution risk. Use before any workflow handles venue auth, user portfolio data, API keys, or trade planning.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/prediction-market-risk-review",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "security",
+    "code"
+  ],
+  "chars": 1567,
+  "tokens": 392,
+  "sha256": "1641a2d733e8a6dcd41417ceefa0b376ac5ad1e5dcca65c3d92f588b9a529837",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 1882,
+      "sha256": "19195e218716ed298fd8de9743e78462d17d95233b14e052c3bd1d1d7df31f91"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

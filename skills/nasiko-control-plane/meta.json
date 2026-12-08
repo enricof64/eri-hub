@@ -1,0 +1,46 @@
+{
+  "id": "nasiko-control-plane",
+  "name": "nasiko-control-plane",
+  "description": "Manage the experimental Nasiko CLI lifecycle through ECC — read-only status checks, consent-gated install of the pinned qualified version with dry-run preview, and ownership-checked uninstall, under explicit telemetry and secrets boundaries. Use when the user asks to install, inspect, or remove the Nasiko CLI or check whether it is present.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/nasiko-control-plane",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "agents",
+    "code"
+  ],
+  "chars": 2244,
+  "tokens": 561,
+  "sha256": "f0c5d39f837ae2d59e2eaa7865e49abdea4eb544b9579cf097fbef87c874e56e",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 2639,
+      "sha256": "086650c5a5d797530086a1f7a5f6d853034a30c75c53e2e4aa80e8df7192b52b"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "bytes": 277,
+      "sha256": "765d863356ba7de108816a62247a3748c6878fee0ff018e8ab1ea07c6fa92b27"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "bundled_files"
+  ]
+}

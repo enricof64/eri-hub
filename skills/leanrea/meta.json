@@ -1,0 +1,39 @@
+{
+  "id": "leanrea",
+  "name": "leanrea",
+  "description": "Reverse engineers shipped software with bounded local CLI inspection. Covers PE headers, Electron archives, custom binary formats, SQLite databases, and JavaScript bundles while separating observed evidence from inference.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/leanrea",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "agents",
+    "code"
+  ],
+  "chars": 7578,
+  "tokens": 1895,
+  "sha256": "517f0fbea501c48624132e6e418d2f8780d58d3894ce33270a971adeb64820e5",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 7850,
+      "sha256": "2e44922a34d6f3567a1c8621c48058ba553b3fcad322e80ee7caeed63b54d850"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

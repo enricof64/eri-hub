@@ -1,0 +1,86 @@
+{
+  "id": "ck",
+  "name": "ck",
+  "description": "Persistent per-project memory for Claude Code (Context Keeper) driven by deterministic Node.js /ck commands: init, save, resume, info, list, forget, and v1-to-v2 migrate, plus a SessionStart hook that injects a compact project brief. Use when context must survive across sessions, saving session state with next steps and decisions, resuming where a previous session left off, or picking up a project without re-explaining it.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/ck",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "agents",
+    "code"
+  ],
+  "chars": 5218,
+  "tokens": 1305,
+  "sha256": "db86c9c7c944404882dd7ba8cf3b851f5c80af51f5ca309fa637e94e17182c58",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 5862,
+      "sha256": "af10359be29ca95b0d22502b0f8484b149fb272f1770791682c30f8d6ae2bbc0"
+    },
+    {
+      "path": "commands/forget.mjs",
+      "bytes": 1600,
+      "sha256": "3c26794114322cbe12ecd7c924447e8dda9a899db7af7e2d8267dd17a21cd0b9"
+    },
+    {
+      "path": "commands/info.mjs",
+      "bytes": 650,
+      "sha256": "f294480e80aafe155d789ab3e005891efd7aa22635f0392886c36457dd46ba75"
+    },
+    {
+      "path": "commands/init.mjs",
+      "bytes": 6172,
+      "sha256": "347bbe29846be3cd651a9ceff08ec0b3a7929c9c70cbd9ff0e23f6808202caef"
+    },
+    {
+      "path": "commands/list.mjs",
+      "bytes": 1141,
+      "sha256": "93b096bacec7d1c1fa403e191f399de89a22fbebf4ddf3c599f65dc878553845"
+    },
+    {
+      "path": "commands/migrate.mjs",
+      "bytes": 8016,
+      "sha256": "eadc87b15cd89273e303d6d2d77f33797e5a42a21219b0efaf0d2381b9b2adc7"
+    },
+    {
+      "path": "commands/resume.mjs",
+      "bytes": 967,
+      "sha256": "9bcf5073f23a5efcc579561f4fdb2269ac69e07d98abfb2f23e72b37abf7f65b"
+    },
+    {
+      "path": "commands/save.mjs",
+      "bytes": 8853,
+      "sha256": "b9eca781ee37f1c7866bb6901cf9dac6dca52d986e1b8bf19d87b0a867648729"
+    },
+    {
+      "path": "commands/shared.mjs",
+      "bytes": 15849,
+      "sha256": "a4d596e8a26ee72c96d66944a344a3baca35666faa036a6eae1410bdfe0b854b"
+    },
+    {
+      "path": "hooks/session-start.mjs",
+      "bytes": 9466,
+      "sha256": "3ff7266d836f45a958e77162c62e967cd3e67e374f1408a278fef29a54b0e8cb"
+    }
+  ],
+  "has_scripts": true,
+  "flags": [
+    "bundled_files"
+  ]
+}

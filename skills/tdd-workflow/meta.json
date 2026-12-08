@@ -1,0 +1,41 @@
+{
+  "id": "tdd-workflow",
+  "name": "tdd-workflow",
+  "description": "Test-driven development workflow: write a failing test first, watch it fail, implement the smallest change to green, then refactor with 80%+ coverage across unit, integration, and E2E tests. Use when writing a new feature, fixing a bug, refactoring, or when told to write failing tests first.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/tdd-workflow",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "testing",
+    "code"
+  ],
+  "chars": 22640,
+  "tokens": 5660,
+  "sha256": "532dc776ae502d20e6cac702d2cf54f08ce21b3946735cab09a1eb171c59aaf5",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 23172,
+      "sha256": "32cadd702f7430e87a626c1e9f4044b11b288ed41588c625f0c3e2a73fea15ce"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "shell_pipe"
+  ]
+}

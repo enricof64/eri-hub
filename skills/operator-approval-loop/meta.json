@@ -1,0 +1,51 @@
+{
+  "id": "operator-approval-loop",
+  "name": "operator-approval-loop",
+  "description": "Operator approval contract with internal filing notices for agent-drafted outbound messages, hashed drafts, epoch-keyed decisions, durable delivery claims and receipts, and a pre-draft baseline gate. Use when an agent drafts messages to external counterparties and a human operator must approve, reject, or steer each send before it leaves.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/operator-approval-loop",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "agents",
+    "code"
+  ],
+  "chars": 12729,
+  "tokens": 3183,
+  "sha256": "28695169c362e38935c2cdcf69065357c854eedcabfc45c94aad9ae6b1ad2da0",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 13126,
+      "sha256": "6f79952c1498c2748ea13d74ca665c7508ae72068e014e848dee0754e3d650e5"
+    },
+    {
+      "path": "references/approval-ledger.sql",
+      "bytes": 14330,
+      "sha256": "511f41e804d7c1f80849a33860ab8d242048c8cebfbf28833ce2d95d26d516cc"
+    },
+    {
+      "path": "references/approval_claims.py",
+      "bytes": 7629,
+      "sha256": "cf30d615cf8fc4e69dbc279952de11cc0df2a6881380cf759ba607f85e9f1505"
+    }
+  ],
+  "has_scripts": true,
+  "flags": [
+    "bundled_files"
+  ]
+}

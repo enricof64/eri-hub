@@ -1,0 +1,39 @@
+{
+  "id": "intent-driven-development",
+  "name": "intent-driven-development",
+  "description": "Turn ambiguous or high-impact product and engineering changes into scoped, verifiable acceptance criteria before or alongside implementation. Use when a user asks to clarify a feature, define acceptance criteria, de-risk a security/data/migration/integration change, prepare implementation requirements for another agent, or make a complex request testable. Do not trigger for trivial edits, straightforward fixes, active debugging, code review, or implementation requests whose acceptance conditions are already clear unless the user explicitly invokes this skill.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/intent-driven-development",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "agents",
+    "code"
+  ],
+  "chars": 20121,
+  "tokens": 5031,
+  "sha256": "6ee1903fc8d5549d95bb6fd10ab0f441998e46e9d9b8ae9ed24bb8289e55a3eb",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 20774,
+      "sha256": "245c9dd85fea8c2af4edb7d5302afb7a8244d3c456af6b53599dbc4ee9a0c1fc"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

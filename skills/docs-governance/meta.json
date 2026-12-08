@@ -1,0 +1,61 @@
+{
+  "id": "docs-governance",
+  "name": "docs-governance",
+  "description": "Route broad documentation-governance requests to existing ECC skills and run an opt-in, read-only audit of mapped documentation roles, links, ADR indexes, and evidence references. Use when a user asks for documentation governance, project-knowledge organization, documentation integrity, or a deterministic docs audit without naming a narrower skill.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/docs-governance",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "agents",
+    "code"
+  ],
+  "chars": 5580,
+  "tokens": 1395,
+  "sha256": "fe8bebeb49ee0cb3b8a7b6a64363053c3ee4b6b4b82566377256ffaafa92f93a",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 6016,
+      "sha256": "46f1a9fb999db9dfb8eb952b495b1a83723afaadb0ee8e43b98f813bc5ba5ab0"
+    },
+    {
+      "path": "references/artifact-role-contract.md",
+      "bytes": 4567,
+      "sha256": "ea861b28882416f6028382f663a98bf4e9faa3588080eaf50a94f95c3198ae43"
+    },
+    {
+      "path": "scripts/audit-docs.py",
+      "bytes": 27677,
+      "sha256": "d2b61d11d2576f377e79defaf41dce4cde43b816d78f1e36bed8ae5c57026375"
+    },
+    {
+      "path": "scripts/markdown_links.py",
+      "bytes": 10032,
+      "sha256": "34c5be8e703b076dc58d98bda7f05e4fb8d04ac71af7faf87af465fdef53da34"
+    },
+    {
+      "path": "scripts/module_audit.py",
+      "bytes": 3719,
+      "sha256": "9404f0740bb1d320626d03cc06bec0a8e9ada96f659c239ba87204e5dcb3ee47"
+    }
+  ],
+  "has_scripts": true,
+  "flags": [
+    "bundled_files"
+  ]
+}

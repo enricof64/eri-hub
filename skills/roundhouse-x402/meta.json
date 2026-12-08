@@ -1,0 +1,39 @@
+{
+  "id": "roundhouse-x402",
+  "name": "roundhouse-x402",
+  "description": "Discover x402-paid services and ERC-8004 agent identity via Roundhouse (open catalog, paid SQL, MCP server, rh-x402 CLI), and optionally settle through Roundhouse's Base mainnet facilitator. Use when searching the x402 bazaar/index, vetting a payee or wallet, querying settlement or agent data, configuring Roundhouse MCP, or pointing a paywall at a hosted facilitator on Base.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/roundhouse-x402",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "security",
+    "code"
+  ],
+  "chars": 12410,
+  "tokens": 3103,
+  "sha256": "05702052514a7f394a5e828e33e1e3c475fc9f4aca76752fe07b70d82ce45b23",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 12891,
+      "sha256": "24a7abf933e34e619a047dfe4194762815db37bfbf3e9b07d885be659af850ed"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

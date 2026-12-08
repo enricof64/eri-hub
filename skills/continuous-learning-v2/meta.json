@@ -1,0 +1,97 @@
+{
+  "id": "continuous-learning-v2",
+  "name": "continuous-learning-v2",
+  "description": "Instinct-based learning system that observes sessions via hooks, creates atomic instincts with confidence scoring, and evolves them into skills/commands/agents. v2.1 adds project-scoped instincts to prevent cross-project contamination. Use when capturing lessons from a session, managing instincts, or promoting them into skills, commands, or agents.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/continuous-learning-v2",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "agents",
+    "code"
+  ],
+  "chars": 14009,
+  "tokens": 3503,
+  "sha256": "ec24e61501789f5ece29de12df55bfa8a87d7be8c804195143f528b21406904f",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 14461,
+      "sha256": "b4d5f321543ba70952a9044863e2163bd6d905bbe4226cced3b3698a473faa39"
+    },
+    {
+      "path": "agents/observer-loop.sh",
+      "bytes": 19899,
+      "sha256": "a6d119252c8ff2eda7aa7b345c2254fd6bdaf14056f6b5bf54835a2738ff310d"
+    },
+    {
+      "path": "agents/observer.md",
+      "bytes": 6892,
+      "sha256": "320d50ff2965efeabd6f07c2be134e11da160293e958c1bc27c309d613839ad2"
+    },
+    {
+      "path": "agents/session-guardian.sh",
+      "bytes": 6392,
+      "sha256": "ee6e4c0990f8d538cae1c85aa194e01e9ca2336e5d993ef68eb608b96cb0d82c"
+    },
+    {
+      "path": "agents/start-observer.sh",
+      "bytes": 8643,
+      "sha256": "6f5beed1e96f685c09ffa7f614f9673ba68f1466a60830252b8b9138efe05e84"
+    },
+    {
+      "path": "config.json",
+      "bytes": 135,
+      "sha256": "6f17e7a99aafe252ecd0b9212fb5f606be50b8ce1685f5a6435e46e87ffeb970"
+    },
+    {
+      "path": "hooks/observe.sh",
+      "bytes": 43403,
+      "sha256": "d82e628959155ec4d14860336f6112a693109dc640d9a7df3923da532bd82284"
+    },
+    {
+      "path": "scripts/detect-project.sh",
+      "bytes": 20656,
+      "sha256": "5a5e4129243866c7f2c6f68b50361fc39462caeff5573b98c2dfda6d130c3999"
+    },
+    {
+      "path": "scripts/instinct-cli.py",
+      "bytes": 92912,
+      "sha256": "0b69c59fad38ccace3babee930b29cdf6d71bb3ac080eb001473737412f40193"
+    },
+    {
+      "path": "scripts/lib/homunculus-dir.sh",
+      "bytes": 1010,
+      "sha256": "99dfa99ae0f7c6e2e15ed5b5bf3c46e91a5f089f4060ba93d5da5e85e04fd308"
+    },
+    {
+      "path": "scripts/migrate-homunculus.sh",
+      "bytes": 2256,
+      "sha256": "34f121c143a676d330f06209618aae8cb08f8155298cb5fa70c893314bf9b303"
+    },
+    {
+      "path": "scripts/test_parse_instinct.py",
+      "bytes": 56243,
+      "sha256": "ef532da862e1482b62cabfafd9079036bd291a58327ac164d2cf67063711a51d"
+    }
+  ],
+  "has_scripts": true,
+  "flags": [
+    "bundled_files",
+    "email"
+  ]
+}

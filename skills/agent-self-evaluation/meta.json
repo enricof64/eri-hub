@@ -1,0 +1,71 @@
+{
+  "id": "agent-self-evaluation",
+  "name": "agent-self-evaluation",
+  "description": "Use after completing any non-trivial task. The agent self-rates its output on 5 axes — accuracy, completeness, clarity, actionability, conciseness — with concrete evidence per criterion. Produces a structured 1-5 scorecard with specific improvement suggestions.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/agent-self-evaluation",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "agents",
+    "code"
+  ],
+  "chars": 7900,
+  "tokens": 1975,
+  "sha256": "64e74a85bae30a24270b07022407eb737fe29f2c5a5aedb93b75e81128c2dab1",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 8303,
+      "sha256": "ae77c0c905720f86a83edbe95659e893904b2f68f1a0972d429ba344eb89618f"
+    },
+    {
+      "path": "examples/high-score-example.md",
+      "bytes": 3545,
+      "sha256": "59467219aaaa41365953f904d7ffebb46b55c13d497e3646b0561a9ef5f56b0e"
+    },
+    {
+      "path": "examples/low-score-example.md",
+      "bytes": 3702,
+      "sha256": "ee286d3adcbab489c5f277ae094a25e38e9401dc01b6c39987c3f5bf3b61706e"
+    },
+    {
+      "path": "references/evaluation-criteria.md",
+      "bytes": 5820,
+      "sha256": "d1ccdbc90dfe2485a42e7aef2f06b71506dca3010da1ea8765382b8f038f7c61"
+    },
+    {
+      "path": "references/hook-integration.md",
+      "bytes": 2500,
+      "sha256": "65888876994a12410c17723ca768f6715cb33a8ad963264a7caef67e3ef2fa8a"
+    },
+    {
+      "path": "scripts/evaluate.py",
+      "bytes": 15334,
+      "sha256": "04b2a9460a7baba2a8d86993c8aecb068380ee72c5de8ca07d996c4055dcaf5c"
+    },
+    {
+      "path": "templates/evaluation-report.md",
+      "bytes": 3485,
+      "sha256": "5fc8a0820de9bc74e0a1470e55aaa50b3957aa1b0f947c4b458213b8e39fedbe"
+    }
+  ],
+  "has_scripts": true,
+  "flags": [
+    "bundled_files"
+  ]
+}

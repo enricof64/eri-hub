@@ -1,0 +1,136 @@
+{
+  "id": "ecc-contribution-review",
+  "name": "ecc-contribution-review",
+  "description": "Prepare an ECC skill contribution for review by organizing repository, install-surface, cross-harness, validation, security, and commit observations into a local proposal. Use when preparing a skill contribution for review.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/ecc-contribution-review",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "agents",
+    "code"
+  ],
+  "chars": 3296,
+  "tokens": 824,
+  "sha256": "ac09e11977739e4387bc8fbad765f01b4a68e1d90866a3abc5b8720e2ef543e6",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 3597,
+      "sha256": "b605804d0a63308851099d9ba88df53685397b39c52278b021131651315d84a3"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "bytes": 337,
+      "sha256": "43a1fec439fa8ef2b1bb57f938a61df11ef78ef3c2e901038b8836868cb8e3b1"
+    },
+    {
+      "path": "docs/DESIGN.md",
+      "bytes": 1498,
+      "sha256": "3000bb0fc8274262de90d083aa6c64e65b39f2af4cff0e05c737a372cdd5bc2d"
+    },
+    {
+      "path": "docs/SECURITY-EVIDENCE.md",
+      "bytes": 3751,
+      "sha256": "edb7c40359db8629899d6558275e7fab84b722afe6d49c8fcf200e8f5b0767e1"
+    },
+    {
+      "path": "docs/WORKFLOW.md",
+      "bytes": 1911,
+      "sha256": "f411ff7c9555a4981ce026d52cd3b7460287c93d216bba3e6cfbe81986ce152a"
+    },
+    {
+      "path": "references/contribution-review-contract.md",
+      "bytes": 1970,
+      "sha256": "e9a962b1d39a77149119751d040824240a4cff685954938dd914ed539ac21c5a"
+    },
+    {
+      "path": "scripts/compile_contribution_review.py",
+      "bytes": 13224,
+      "sha256": "51be6d82e222eb7dcf35f6c2db55dd06dd04a480d6c5734d2e671bac1bbb820c"
+    },
+    {
+      "path": "scripts/contribution_review_validation.py",
+      "bytes": 29220,
+      "sha256": "34420b91f55c5e2f1619e7f82d0d0ef920ffe119cbf2013e5ea7f7d62d382f35"
+    },
+    {
+      "path": "templates/contribution-review-observation.json",
+      "bytes": 5079,
+      "sha256": "84772c2cff17581a275eabc2db98e403774284ddeea62725c913eaf105b7a7f0"
+    },
+    {
+      "path": "tests/fixtures/synthetic-contribution-review-observation.json",
+      "bytes": 11838,
+      "sha256": "7ad9141f00661b859d6077cb86c6e643e8d3714c20ef525f2790df9052948d80"
+    },
+    {
+      "path": "tests/fixtures/unsafe-contribution-review-observation.json",
+      "bytes": 657,
+      "sha256": "e54fe4e6d4339fb0f5a81cbaa31893637e66f462aadd4d53baaa5ec17fe9304f"
+    },
+    {
+      "path": "tests/record_security_evidence.py",
+      "bytes": 2382,
+      "sha256": "527d5a4bb922fee759768e6f46f40404344075f314dfe045ed6e293aff0ff6c7"
+    },
+    {
+      "path": "tests/security-evidence/bandit.json",
+      "bytes": 1560,
+      "sha256": "e18f4d116743e6612bb43ccf03dbcd394a3a21a0ffc93ab00f13daba0e14a3da"
+    },
+    {
+      "path": "tests/security-evidence/source-sha256.json",
+      "bytes": 1386,
+      "sha256": "4ed85e3f5c11b5170763dbd1e59384cbc45b1f30e8f7f02d2b1bdd62b01be2fe"
+    },
+    {
+      "path": "tests/test_compile_contribution_review.py",
+      "bytes": 7449,
+      "sha256": "609e562330237f1cbd92ee500a4c2773b749c196085e6c8bef39dbc4d4c05cba"
+    },
+    {
+      "path": "tests/test_packet_review_fixes.py",
+      "bytes": 1573,
+      "sha256": "391f763657e48accfba29814100d284aee986200d9d10d6aa578d051fdb1d160"
+    },
+    {
+      "path": "tests/test_review_regressions.py",
+      "bytes": 6401,
+      "sha256": "956f8e7fb026a73a59226053bac167581bbf1644666824f81510396eb025f202"
+    },
+    {
+      "path": "tests/test_security_evidence.py",
+      "bytes": 5661,
+      "sha256": "e3d1d2f82612efa45343ab696aca84951b965ecbe6057051ea17633a7729ac76"
+    },
+    {
+      "path": "tests/test_security_regression.py",
+      "bytes": 8993,
+      "sha256": "6ff109c9d052bd6d8bf9a2e2dcd37f238e0d53c833c57caf051f54c6eff4b4d8"
+    },
+    {
+      "path": "tests/test_validation_findings.py",
+      "bytes": 6006,
+      "sha256": "ac3719be89b018e4d0f233d1d29ce333a246e7d1207934ba8b93b922e3ede4f3"
+    }
+  ],
+  "has_scripts": true,
+  "flags": [
+    "bundled_files"
+  ]
+}

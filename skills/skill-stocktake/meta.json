@@ -1,0 +1,56 @@
+{
+  "id": "skill-stocktake",
+  "name": "skill-stocktake",
+  "description": "Use when auditing Claude skills and commands for quality. Supports Quick Scan (changed skills only) and Full Stocktake modes with sequential subagent batch evaluation.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/skill-stocktake",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "agents",
+    "code"
+  ],
+  "chars": 12120,
+  "tokens": 3030,
+  "sha256": "bca4d65a13503d79ab9d3e100be197eb52c8bf2b27400a83f956d1a76c272c84",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 12389,
+      "sha256": "3de326f8f87216b024bf524433b91607068d805286394d5ed8e293b4799b7314"
+    },
+    {
+      "path": "scripts/quick-diff.sh",
+      "bytes": 4943,
+      "sha256": "3a4afc27fc7f859ec7d477c1968102c897a9a2bb047d96129bcb8604e50935f7"
+    },
+    {
+      "path": "scripts/save-results.sh",
+      "bytes": 2764,
+      "sha256": "e21d6804898f31fa92d31120d609a00d4f729ded8c740537889b2a5db44354c4"
+    },
+    {
+      "path": "scripts/scan.sh",
+      "bytes": 7023,
+      "sha256": "2c9e2b20702722de22079a4ac311f3ff477adc2b56c0d33d225ebfa416a02e52"
+    }
+  ],
+  "has_scripts": true,
+  "flags": [
+    "bundled_files"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "yoruba-localization-testing",
+  "name": "yoruba-localization-testing",
+  "description": "Test Yoruba (yo) and English bilingual interfaces for tone marks, underdots, Unicode normalization, translation fallback, and accessibility.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/yoruba-localization-testing",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "testing",
+    "code"
+  ],
+  "chars": 4584,
+  "tokens": 1146,
+  "sha256": "1a419c1a74c1771e1a155f0fb7e20545e476599ac15121b97e47ede641064d9e",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 4845,
+      "sha256": "d8258362442794d46996194b3177ca80ef407ba74114a0b48604cfea9870b6e7"
+    },
+    {
+      "path": "examples/localization.mjs",
+      "bytes": 618,
+      "sha256": "0e3c6ffaaea0658ba2ce3c1dbdc41e5a0d87176cdd02605635df61464be4a764"
+    },
+    {
+      "path": "examples/localization.test.mjs",
+      "bytes": 1163,
+      "sha256": "de5b961eae1b9f872d81a4168dd2c08a8f937c3429a4026022166cf59dfb7994"
+    }
+  ],
+  "has_scripts": true,
+  "flags": [
+    "bundled_files"
+  ]
+}

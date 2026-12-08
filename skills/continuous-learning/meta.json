@@ -1,0 +1,51 @@
+{
+  "id": "continuous-learning",
+  "name": "continuous-learning",
+  "description": "[DEPRECATED - use continuous-learning-v2] Legacy v1 stop-hook skill extractor. v2 is a strict superset with instinct-based, project-scoped, hook-reliable learning. Do not invoke v1: when continuous learning, session learning, or pattern extraction is requested, route to continuous-learning-v2 instead.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/continuous-learning",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "agents",
+    "code"
+  ],
+  "chars": 5744,
+  "tokens": 1436,
+  "sha256": "8a1a1eaa9d050ae90e3eccc47169033674b3edc6d74e50d79c94a92247bf4ac5",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 6128,
+      "sha256": "38dc4d34773cbfae6d51f1aab82b4bb6655483d5c2bef57bcb00950dff80371b"
+    },
+    {
+      "path": "config.json",
+      "bytes": 421,
+      "sha256": "5984b5959b7c388450ce3d066d55dd71eb7c339de1604e217613cd6a025110b5"
+    },
+    {
+      "path": "evaluate-session.sh",
+      "bytes": 2391,
+      "sha256": "3e07e0b2916fbcdd7670648548d418ee87bdce0c6548c48e298965e5db387fcd"
+    }
+  ],
+  "has_scripts": true,
+  "flags": [
+    "bundled_files"
+  ]
+}
