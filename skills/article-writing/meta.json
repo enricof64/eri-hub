@@ -1,0 +1,38 @@
+{
+  "id": "article-writing",
+  "name": "article-writing",
+  "description": "Write articles, guides, blog posts, tutorials, newsletter issues, and other long-form content in a distinctive voice derived from supplied examples or brand guidance. Use when the user wants polished written content longer than a paragraph, especially when voice consistency, structure, and credibility matter.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/article-writing",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "marketing"
+  ],
+  "chars": 2546,
+  "tokens": 637,
+  "sha256": "2fcf96285e991c0203486414039dc3b842dd9b946331adc39e32b6870b9fd751",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 2926,
+      "sha256": "4aa61709450a2148ef4036896d870da748e93ad68528bb7679b74f3597ffb021"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

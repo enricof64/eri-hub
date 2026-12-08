@@ -1,0 +1,50 @@
+{
+  "id": "counterparty-channel-discipline",
+  "name": "counterparty-channel-discipline",
+  "description": "Per-channel strict prompts, mention gating, silent observation, and a communication autonomy policy for agents that sit in shared channels with external counterparties. Use when an agent joins group chats, shared channels, or DMs where outsiders can read every message and you need it to speak only when addressed, never leak internal context, and route risky content to draft-only approval.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/counterparty-channel-discipline",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "logistics"
+  ],
+  "chars": 8570,
+  "tokens": 2143,
+  "sha256": "7c2656b55aa46ed0cde7ac3d3638944b404c94c3ea67a7b7db57dd146671644f",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 9023,
+      "sha256": "51f719cf28a6d3c43e511a2c75e903a41d566205f8e93a2eeb276e0c1eb92463"
+    },
+    {
+      "path": "references/channel-policy.example.yaml",
+      "bytes": 1738,
+      "sha256": "59540fdc12acd9f020d0e021e2c370cf7564ac1277b1b0ef79c2408f536bbd2d"
+    },
+    {
+      "path": "references/strict-prompt.template.md",
+      "bytes": 1692,
+      "sha256": "e719cbb83dfcac4f572dc0544662e15a2d36eb9c995db72f0aac41ce308a8f92"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "bundled_files"
+  ]
+}

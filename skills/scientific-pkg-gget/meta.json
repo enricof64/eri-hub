@@ -1,0 +1,38 @@
+{
+  "id": "scientific-pkg-gget",
+  "name": "scientific-pkg-gget",
+  "description": "gget CLI and Python workflow for quick genomic database queries, sequence lookup, BLAST-style searches, enrichment checks, and reproducible bioinformatics evidence logs. Use when a task needs quick bioinformatics lookup across genomic reference databases with the gget CLI or Python package.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/scientific-pkg-gget",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "research"
+  ],
+  "chars": 4718,
+  "tokens": 1180,
+  "sha256": "4588c910b68d6213506857ff5bcbf141a5a64cd33a04f81e5f077b65b0e46832",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 5089,
+      "sha256": "9e7f11f0681ad90c91d665689053481a1be70de474855ff51c3d1cc84013d87b"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

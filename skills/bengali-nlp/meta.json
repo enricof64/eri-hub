@@ -1,0 +1,38 @@
+{
+  "id": "bengali-nlp",
+  "name": "bengali-nlp",
+  "description": "Bengali (Bangla) text processing patterns including Unicode normalization, script detection, tokenization, conjunct handling, and Bangla-specific NLP best practices for AI applications.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/bengali-nlp",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "research"
+  ],
+  "chars": 14901,
+  "tokens": 3726,
+  "sha256": "e540c4a01fce492e64e9c3e5b5aaca2d4e24a69c3eaa74dae2e1f95ce80c5875",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 16109,
+      "sha256": "7080235437516fbc227f759aac138219e85c95e8ce271187c3c978e51b094bde"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "production-scheduling",
+  "name": "production-scheduling",
+  "description": "Codified expertise for production scheduling, job sequencing, line balancing, changeover optimization, and bottleneck resolution in discrete and batch manufacturing. Informed by production schedulers with 15+ years experience. Includes TOC/drum-buffer-rope, SMED, OEE analysis, disruption response frameworks, and ERP/MES interaction patterns. Use when scheduling production, resolving bottlenecks, optimizing changeovers, responding to disruptions, or balancing manufacturing lines.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "Apache-2.0",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/production-scheduling",
+    "upstream_licence": "Apache-2.0",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "logistics"
+  ],
+  "chars": 27775,
+  "tokens": 6944,
+  "sha256": "03ff0c6a604db37b998641d5574ecbb5f96afe9d47d3e519d95c524ab6edfb57",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 28542,
+      "sha256": "25704073f7bed19d61353ccba3ac1a988202375638637ff91b391b32c9053822"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "scientific-thinking-literature-review",
+  "name": "scientific-thinking-literature-review",
+  "description": "Systematic literature-review workflow for academic, biomedical, technical, and scientific topics, including search planning, source screening, synthesis, citation checks, and evidence logging. Use when the task is to find, screen, synthesize, and cite a body of academic or technical literature.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/scientific-thinking-literature-review",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "research"
+  ],
+  "chars": 4834,
+  "tokens": 1209,
+  "sha256": "141ca7296ba86a12178a212b04d74d91ff714660591c20ea85667438d87849a3",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 5227,
+      "sha256": "66d6aae4c290dd41bc541f4ff8dc26dcc391da7e1f271133cda36914cc25cc32"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

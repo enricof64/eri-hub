@@ -1,0 +1,71 @@
+{
+  "id": "frontend-slides",
+  "name": "frontend-slides",
+  "description": "Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PPT/PPTX to web, or create slides for a talk/pitch. Helps non-designers discover their aesthetic through visual exploration rather than abstract choices.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/frontend-slides",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "design",
+    "code"
+  ],
+  "chars": 6718,
+  "tokens": 1680,
+  "sha256": "f64f32e669e313d2f3e6e30da8a4457797c1272179ccff1dbc0022780834ed05",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 7099,
+      "sha256": "7e66ef7b130bd58c591dc561088f59dff1c698c1daae26d370959d22913fe92d"
+    },
+    {
+      "path": "STYLE_PRESETS.md",
+      "bytes": 10306,
+      "sha256": "df7997328c33b889a9852f859edebfe734d61900b9c3265384bd72aaeb28eb0d"
+    },
+    {
+      "path": "animation-patterns.md",
+      "bytes": 4233,
+      "sha256": "152ac81e87eba92dea96ef5ac488e3e0a341836aca034e908b0c1b6d60bff204"
+    },
+    {
+      "path": "html-template.md",
+      "bytes": 12533,
+      "sha256": "0ba1acf5016472f0f902ee2a67cf2d6e20e8dbd3f733df9cd8f5ee67d5ca0adf"
+    },
+    {
+      "path": "scripts/export-pdf.sh",
+      "bytes": 12940,
+      "sha256": "24a6296c9b4128e28f59bbb33aed8104e4ac0f90176874c4980505eece628381"
+    },
+    {
+      "path": "scripts/extract-pptx.py",
+      "bytes": 2917,
+      "sha256": "4f5e7603c99b8b53e20c5b2a65abdf5edf9422b4c490dca9f2b872a752c17d2a"
+    },
+    {
+      "path": "viewport-base.css",
+      "bytes": 4037,
+      "sha256": "dab42c1a556a0fa51d3c39f7edfb93d8303e5c29625ade479a18ba97f2640734"
+    }
+  ],
+  "has_scripts": true,
+  "flags": [
+    "bundled_files"
+  ]
+}

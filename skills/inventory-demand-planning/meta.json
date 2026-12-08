@@ -1,0 +1,38 @@
+{
+  "id": "inventory-demand-planning",
+  "name": "inventory-demand-planning",
+  "description": "Codified demand planning expertise for multi-location retailers: demand forecasting method selection, ABC/XYZ segmentation, safety stock and reorder-point optimization, promotional lift and post-promo dip estimation, and seasonal transition and markdown timing. Use when forecasting demand, setting safety stock, planning replenishment, managing promotions, or optimizing inventory levels.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "Apache-2.0",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/inventory-demand-planning",
+    "upstream_licence": "Apache-2.0",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "logistics"
+  ],
+  "chars": 23626,
+  "tokens": 5907,
+  "sha256": "6f8640337445c4d3a6aff239fbe2689db0d82a91d3a1976e5f7b4613f2bec7f1",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 24381,
+      "sha256": "ad5bf71e6d95d80611beb8c4f424f8bbd6a49fb7e4766562d45133e9fdf4a6f2"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

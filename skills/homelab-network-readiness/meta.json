@@ -1,0 +1,38 @@
+{
+  "id": "homelab-network-readiness",
+  "name": "homelab-network-readiness",
+  "description": "Readiness checklist for homelab VLAN segmentation, local DNS filtering (Pi-hole, AdGuard Home), and WireGuard-style remote access. Use when planning or reviewing home network changes — splitting a flat network into trusted, IoT, guest, or management VLANs, moving DHCP to a local resolver, or adding VPN access — before changing router, firewall, DHCP, or VPN configuration.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/homelab-network-readiness",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "network"
+  ],
+  "chars": 7318,
+  "tokens": 1830,
+  "sha256": "76dc366a13befcac23033286a6ef23f9283828efcf26871e2809aadc2b200652",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 7782,
+      "sha256": "22ca735343716f296daa024c57128ceb6d5c38d54b3edb3045f6a9ef376a61f8"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

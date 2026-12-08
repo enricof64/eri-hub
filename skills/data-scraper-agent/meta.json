@@ -1,0 +1,38 @@
+{
+  "id": "data-scraper-agent",
+  "name": "data-scraper-agent",
+  "description": "Build a fully automated AI-powered data collection agent for any public source — job boards, prices, news, GitHub, sports, anything. Runs on a schedule, enriches data with a free LLM (Gemini Flash), stores results in Notion/Sheets/Supabase, and learns from user feedback. Runs 100% free on GitHub Actions. Use when the user wants to monitor, collect, or track any public data automatically.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/data-scraper-agent",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "research"
+  ],
+  "chars": 25703,
+  "tokens": 6426,
+  "sha256": "f2387bb612bb6a266b31989b9048c53a4e838686abc404e7a6ed5b2f515bef56",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 26449,
+      "sha256": "53d450949f1db37e279dd02bb315fdf2cf61b7483575d6b6814dd0d99c04a7fd"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

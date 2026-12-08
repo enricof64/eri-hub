@@ -1,0 +1,46 @@
+{
+  "id": "esign-field-placement",
+  "name": "esign-field-placement",
+  "description": "Deterministic method for placing signature, date, and text fields in a web e-signature composer through a browser automation session, using a fixed signature page, numeric Location panel coordinates instead of drag, and a save-as-draft default. Use when automating envelope preparation for generated agreements and you need repeatable field positions, correct per-recipient ownership, and a hard gate before anything is sent or signed.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/esign-field-placement",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "logistics"
+  ],
+  "chars": 9846,
+  "tokens": 2462,
+  "sha256": "aab8a0e575a75c318c60fa7952b822f1bed76d48abe5b10a1f7bd91925060fa6",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 10333,
+      "sha256": "712e73679a640a521291db96ca7e8147f4d3252832c56ac91b8151cffb9aece5"
+    },
+    {
+      "path": "references/placement-checklist.md",
+      "bytes": 4651,
+      "sha256": "62fd7002b29d37120c2046342e72f343a1d2ed4d4eafa57472134318853b03ea"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "bundled_files",
+    "email"
+  ]
+}

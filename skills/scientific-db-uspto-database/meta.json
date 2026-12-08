@@ -1,0 +1,38 @@
+{
+  "id": "scientific-db-uspto-database",
+  "name": "scientific-db-uspto-database",
+  "description": "USPTO patent and trademark data workflow for official record lookup, PatentSearch queries, TSDR checks, assignment data, and reproducible IP research logs. Use when a task needs official United States patent or trademark records from USPTO systems.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/scientific-db-uspto-database",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "research"
+  ],
+  "chars": 5994,
+  "tokens": 1499,
+  "sha256": "affe62d1de3103997d458241e137e227b1252b8ea706c785e4cfefc458cfb909",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 6331,
+      "sha256": "aeb87193dbafc68b5218612e4845ae3d6c3a040203ff8a625ed98661255fef58"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

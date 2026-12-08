@@ -1052,6 +1052,51 @@
       "notice": "skills/architecture-decision-records/NOTICE"
     },
     {
+      "id": "article-writing",
+      "name": "article-writing",
+      "description": "Write articles, guides, blog posts, tutorials, newsletter issues, and other long-form content in a distinctive voice derived from supplied examples or brand guidance. Use when the user wants polished written content longer than a paragraph, especially when voice consistency, structure, and credibility matter.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/article-writing",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "marketing"
+      ],
+      "chars": 2546,
+      "tokens": 637,
+      "sha256": "2fcf96285e991c0203486414039dc3b842dd9b946331adc39e32b6870b9fd751",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 2926
+      },
+      "meta": "skills/article-writing/meta.json",
+      "path": "skills/article-writing/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/article-writing/SKILL.md",
+          "sha256": "2fcf96285e991c0203486414039dc3b842dd9b946331adc39e32b6870b9fd751",
+          "name": "article-writing",
+          "description": "Write articles, guides, blog posts, tutorials, newsletter issues, and other long-form content in a distinctive voice derived from supplied examples or brand guidance. Use when the user wants polished written content longer than a paragraph, especially when voice consistency, structure, and credibility matter."
+        }
+      },
+      "notice": "skills/article-writing/NOTICE"
+    },
+    {
       "id": "automation-audit-ops",
       "name": "automation-audit-ops",
       "description": "Evidence-first automation inventory and overlap audit workflow for ECC. Use when the user wants to know which jobs, hooks, connectors, MCP servers, or wrappers are live, broken, redundant, or missing before fixing anything.",
@@ -1377,6 +1422,98 @@
       "notice": "skills/benchmark-optimization-loop/NOTICE"
     },
     {
+      "id": "bengali-nlp",
+      "name": "bengali-nlp",
+      "description": "Bengali (Bangla) text processing patterns including Unicode normalization, script detection, tokenization, conjunct handling, and Bangla-specific NLP best practices for AI applications.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/bengali-nlp",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "research"
+      ],
+      "chars": 14901,
+      "tokens": 3726,
+      "sha256": "e540c4a01fce492e64e9c3e5b5aaca2d4e24a69c3eaa74dae2e1f95ce80c5875",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 16109
+      },
+      "meta": "skills/bengali-nlp/meta.json",
+      "path": "skills/bengali-nlp/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/bengali-nlp/SKILL.md",
+          "sha256": "e540c4a01fce492e64e9c3e5b5aaca2d4e24a69c3eaa74dae2e1f95ce80c5875",
+          "name": "bengali-nlp",
+          "description": "Bengali (Bangla) text processing patterns including Unicode normalization, script detection, tokenization, conjunct handling, and Bangla-specific NLP best practices for AI applications."
+        }
+      },
+      "notice": "skills/bengali-nlp/NOTICE"
+    },
+    {
+      "id": "blender-motion-state-inspection",
+      "name": "blender-motion-state-inspection",
+      "description": "Inspects Blender characters, rigs, poses, animation retargeting, ground contact, facing direction, or model-vs-motion alignment where screenshots alone are not enough.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/blender-motion-state-inspection",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "design"
+      ],
+      "chars": 7828,
+      "tokens": 1957,
+      "sha256": "4b4af61ea743fad3f5976fdcbac014c3af7548dc6ccdabd9ff48284e647a4ea9",
+      "has_scripts": false,
+      "flags": [
+        "declares_tools"
+      ],
+      "bundle": {
+        "files": 1,
+        "bytes": 8124
+      },
+      "meta": "skills/blender-motion-state-inspection/meta.json",
+      "path": "skills/blender-motion-state-inspection/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/blender-motion-state-inspection/SKILL.md",
+          "sha256": "4b4af61ea743fad3f5976fdcbac014c3af7548dc6ccdabd9ff48284e647a4ea9",
+          "name": "blender-motion-state-inspection",
+          "description": "Inspects Blender characters, rigs, poses, animation retargeting, ground contact, facing direction, or model-vs-motion alignment where screenshots alone are not enough."
+        }
+      },
+      "notice": "skills/blender-motion-state-inspection/NOTICE"
+    },
+    {
       "id": "blueprint",
       "name": "blueprint",
       "description": "Turn a one-line objective into a step-by-step construction plan for multi-session, multi-agent engineering projects: one-PR-sized steps with self-contained context briefs, dependency graph with parallel-step detection, adversarial review gate, and plan mutation protocol. Use when planning a large feature, refactor, or roadmap that spans multiple PRs or sessions; not for single-PR tasks or when the user says \\\"just do it\\\".",
@@ -1468,6 +1605,100 @@
         }
       },
       "notice": "skills/brainstorming/NOTICE"
+    },
+    {
+      "id": "brand-discovery",
+      "name": "brand-discovery",
+      "description": "Run a structured, resumable multi-session brand identity interview across 8 modules (purpose, positioning, audience, personality, voice, narrative, founder tension) using laddering, 5 Whys, and projective techniques, persisting answers to disk and producing a master brandbook (90_SYNTHESIS.md). Use when creating or repositioning a brand, briefing designers or writers, or making implicit founder knowledge explicit.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/brand-discovery",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "marketing"
+      ],
+      "chars": 7057,
+      "tokens": 1765,
+      "sha256": "8593f02e32dab191426b14dc83000ea6edbd745bb1e0c04885493dae97459424",
+      "has_scripts": false,
+      "flags": [
+        "bundled_files"
+      ],
+      "bundle": {
+        "files": 9,
+        "bytes": 21538
+      },
+      "meta": "skills/brand-discovery/meta.json",
+      "path": "skills/brand-discovery/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/brand-discovery/SKILL.md",
+          "sha256": "8593f02e32dab191426b14dc83000ea6edbd745bb1e0c04885493dae97459424",
+          "name": "brand-discovery",
+          "description": "Run a structured, resumable multi-session brand identity interview across 8 modules (purpose, positioning, audience, personality, voice, narrative, founder tension) using laddering, 5 Whys, and projective techniques, persisting answers to disk and producing a master brandbook (90_SYNTHESIS.md). Use when creating or repositioning a brand, briefing designers or writers, or making implicit founder knowledge explicit."
+        }
+      },
+      "notice": "skills/brand-discovery/NOTICE"
+    },
+    {
+      "id": "brand-voice",
+      "name": "brand-voice",
+      "description": "Build a source-derived writing style profile from real posts, essays, launch notes, docs, or site copy, then reuse that profile across content, outreach, and social workflows. Use when the user wants voice consistency without generic AI writing tropes.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/brand-voice",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "marketing"
+      ],
+      "chars": 3330,
+      "tokens": 833,
+      "sha256": "3722567ce17b5640418e5a7871d05034a6d388f59db5b715c0b73f01d104b233",
+      "has_scripts": false,
+      "flags": [
+        "bundled_files"
+      ],
+      "bundle": {
+        "files": 2,
+        "bytes": 4711
+      },
+      "meta": "skills/brand-voice/meta.json",
+      "path": "skills/brand-voice/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/brand-voice/SKILL.md",
+          "sha256": "3722567ce17b5640418e5a7871d05034a6d388f59db5b715c0b73f01d104b233",
+          "name": "brand-voice",
+          "description": "Build a source-derived writing style profile from real posts, essays, launch notes, docs, or site copy, then reuse that profile across content, outreach, and social workflows. Use when the user wants voice consistency without generic AI writing tropes."
+        }
+      },
+      "notice": "skills/brand-voice/NOTICE"
     },
     {
       "id": "brownfield-retrospective",
@@ -1654,6 +1885,51 @@
         }
       },
       "notice": "skills/canary-watch/NOTICE"
+    },
+    {
+      "id": "carrier-relationship-management",
+      "name": "carrier-relationship-management",
+      "description": "Manage truckload, LTL, and intermodal carrier portfolios: sourcing and FMCSA vetting, freight rate and fuel-surcharge negotiation, RFPs and routing guides, carrier scorecards, allocation, and renewals. Use when onboarding carriers, running freight RFPs, negotiating rates, evaluating carrier performance, reallocating freight, or building freight strategy.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "Apache-2.0",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/carrier-relationship-management",
+        "upstream_licence": "Apache-2.0",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "logistics"
+      ],
+      "chars": 22987,
+      "tokens": 5747,
+      "sha256": "2377f1504c4edde6c68e3afbbb85c45342d8b295c215b25ab971d9f6da4bcadc",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 23645
+      },
+      "meta": "skills/carrier-relationship-management/meta.json",
+      "path": "skills/carrier-relationship-management/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/carrier-relationship-management/SKILL.md",
+          "sha256": "2377f1504c4edde6c68e3afbbb85c45342d8b295c215b25ab971d9f6da4bcadc",
+          "name": "carrier-relationship-management",
+          "description": "Manage truckload, LTL, and intermodal carrier portfolios: sourcing and FMCSA vetting, freight rate and fuel-surcharge negotiation, RFPs and routing guides, carrier scorecards, allocation, and renewals. Use when onboarding carriers, running freight RFPs, negotiating rates, evaluating carrier performance, reallocating freight, or building freight strategy."
+        }
+      },
+      "notice": "skills/carrier-relationship-management/NOTICE"
     },
     {
       "id": "caveman",
@@ -1896,6 +2172,51 @@
         }
       },
       "notice": "skills/change-impact/NOTICE"
+    },
+    {
+      "id": "cisco-ios-patterns",
+      "name": "cisco-ios-patterns",
+      "description": "Cisco IOS and IOS-XE review patterns for show commands, config hierarchy, wildcard masks, ACL placement, interface hygiene, and safe change-window verification. Use when reading, writing, or reviewing Cisco IOS / IOS-XE configuration or planning a change window.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/cisco-ios-patterns",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "network"
+      ],
+      "chars": 4964,
+      "tokens": 1241,
+      "sha256": "42454e64f9d24452f76f5fea7ab7cccffbbe3e28204eabc0b80b849cc38a4031",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 5305
+      },
+      "meta": "skills/cisco-ios-patterns/meta.json",
+      "path": "skills/cisco-ios-patterns/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cisco-ios-patterns/SKILL.md",
+          "sha256": "42454e64f9d24452f76f5fea7ab7cccffbbe3e28204eabc0b80b849cc38a4031",
+          "name": "cisco-ios-patterns",
+          "description": "Cisco IOS and IOS-XE review patterns for show commands, config hierarchy, wildcard masks, ACL placement, interface hygiene, and safe change-window verification. Use when reading, writing, or reviewing Cisco IOS / IOS-XE configuration or planning a change window."
+        }
+      },
+      "notice": "skills/cisco-ios-patterns/NOTICE"
     },
     {
       "id": "ck",
@@ -2225,6 +2546,96 @@
       "notice": "skills/coding-standards/NOTICE"
     },
     {
+      "id": "competitive-platform-analysis",
+      "name": "competitive-platform-analysis",
+      "description": "Use when scoping a competitive landscape — identifying, categorising, and score-filtering a competitor set before any benchmarking begins. Decides who counts as a competitor, which tier they belong to, and which sources to mine. First step in the three-skill competitive pipeline; precedes benchmark-methodology.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/competitive-platform-analysis",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "marketing"
+      ],
+      "chars": 11466,
+      "tokens": 2867,
+      "sha256": "4660c3f82a0ba020db9c58fa109672f521d9cdb34682a60e1800a7212a0680f7",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 11978
+      },
+      "meta": "skills/competitive-platform-analysis/meta.json",
+      "path": "skills/competitive-platform-analysis/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/competitive-platform-analysis/SKILL.md",
+          "sha256": "4660c3f82a0ba020db9c58fa109672f521d9cdb34682a60e1800a7212a0680f7",
+          "name": "competitive-platform-analysis",
+          "description": "Use when scoping a competitive landscape — identifying, categorising, and score-filtering a competitor set before any benchmarking begins. Decides who counts as a competitor, which tier they belong to, and which sources to mine. First step in the three-skill competitive pipeline; precedes benchmark-methodology."
+        }
+      },
+      "notice": "skills/competitive-platform-analysis/NOTICE"
+    },
+    {
+      "id": "competitive-report-structure",
+      "name": "competitive-report-structure",
+      "description": "Assemble scored competitor profile cards (from benchmark-methodology) into a decision-grade competitive report with landscape map, competitor tiers, benchmarking matrix, white-space analysis, strategic recommendations, and team alignment trigger questions. Use when presenting competitive findings to leadership or a board, writing a competitive landscape report, or as the final step of the competitive analysis pipeline.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/competitive-report-structure",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "marketing"
+      ],
+      "chars": 8002,
+      "tokens": 2001,
+      "sha256": "345992463e2b504bdb453c4e06849c9127661e1dc17d59dba5646df9f6d2a665",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 8551
+      },
+      "meta": "skills/competitive-report-structure/meta.json",
+      "path": "skills/competitive-report-structure/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/competitive-report-structure/SKILL.md",
+          "sha256": "345992463e2b504bdb453c4e06849c9127661e1dc17d59dba5646df9f6d2a665",
+          "name": "competitive-report-structure",
+          "description": "Assemble scored competitor profile cards (from benchmark-methodology) into a decision-grade competitive report with landscape map, competitor tiers, benchmarking matrix, white-space analysis, strategic recommendations, and team alignment trigger questions. Use when presenting competitive findings to leadership or a board, writing a competitive landscape report, or as the final step of the competitive analysis pipeline."
+        }
+      },
+      "notice": "skills/competitive-report-structure/NOTICE"
+    },
+    {
       "id": "compose-multiplatform-patterns",
       "name": "compose-multiplatform-patterns",
       "description": "Compose Multiplatform and Jetpack Compose patterns for KMP projects — state management, navigation, theming, performance, and platform-specific UI. Use when building Compose or Jetpack Compose UI, state, navigation, or theming in a KMP project.",
@@ -2409,6 +2820,96 @@
         }
       },
       "notice": "skills/configure-ecc/NOTICE"
+    },
+    {
+      "id": "connections-optimizer",
+      "name": "connections-optimizer",
+      "description": "Reorganize the user's X and LinkedIn network with review-first pruning, add/follow recommendations, and channel-specific warm outreach drafted in the user's real voice. Use when the user wants to clean up following lists, grow toward current priorities, or rebalance a social graph around higher-signal relationships.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/connections-optimizer",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "marketing"
+      ],
+      "chars": 5084,
+      "tokens": 1271,
+      "sha256": "e6ddd5f816ce90583dd1e2f4233d4c6bf4ef92825c196b8d8f9d42ce53b8ff4f",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 5477
+      },
+      "meta": "skills/connections-optimizer/meta.json",
+      "path": "skills/connections-optimizer/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/connections-optimizer/SKILL.md",
+          "sha256": "e6ddd5f816ce90583dd1e2f4233d4c6bf4ef92825c196b8d8f9d42ce53b8ff4f",
+          "name": "connections-optimizer",
+          "description": "Reorganize the user's X and LinkedIn network with review-first pruning, add/follow recommendations, and channel-specific warm outreach drafted in the user's real voice. Use when the user wants to clean up following lists, grow toward current priorities, or rebalance a social graph around higher-signal relationships."
+        }
+      },
+      "notice": "skills/connections-optimizer/NOTICE"
+    },
+    {
+      "id": "content-engine",
+      "name": "content-engine",
+      "description": "Create platform-native content systems for X, LinkedIn, TikTok, YouTube, newsletters, and repurposed multi-platform campaigns. Use when the user wants social posts, threads, scripts, content calendars, or one source asset adapted cleanly across platforms.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/content-engine",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "marketing"
+      ],
+      "chars": 4046,
+      "tokens": 1012,
+      "sha256": "5ded7351cf355ded2f196645c3a849fc43137e79f5dd6457327db62bbe3bb153",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 4370
+      },
+      "meta": "skills/content-engine/meta.json",
+      "path": "skills/content-engine/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/content-engine/SKILL.md",
+          "sha256": "5ded7351cf355ded2f196645c3a849fc43137e79f5dd6457327db62bbe3bb153",
+          "name": "content-engine",
+          "description": "Create platform-native content systems for X, LinkedIn, TikTok, YouTube, newsletters, and repurposed multi-platform campaigns. Use when the user wants social posts, threads, scripts, content calendars, or one source asset adapted cleanly across platforms."
+        }
+      },
+      "notice": "skills/content-engine/NOTICE"
     },
     {
       "id": "content-hash-cache-pattern",
@@ -2973,6 +3474,53 @@
       "notice": "skills/council-multi-model/NOTICE"
     },
     {
+      "id": "counterparty-channel-discipline",
+      "name": "counterparty-channel-discipline",
+      "description": "Per-channel strict prompts, mention gating, silent observation, and a communication autonomy policy for agents that sit in shared channels with external counterparties. Use when an agent joins group chats, shared channels, or DMs where outsiders can read every message and you need it to speak only when addressed, never leak internal context, and route risky content to draft-only approval.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/counterparty-channel-discipline",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "logistics"
+      ],
+      "chars": 8570,
+      "tokens": 2143,
+      "sha256": "7c2656b55aa46ed0cde7ac3d3638944b404c94c3ea67a7b7db57dd146671644f",
+      "has_scripts": false,
+      "flags": [
+        "bundled_files"
+      ],
+      "bundle": {
+        "files": 3,
+        "bytes": 12453
+      },
+      "meta": "skills/counterparty-channel-discipline/meta.json",
+      "path": "skills/counterparty-channel-discipline/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/counterparty-channel-discipline/SKILL.md",
+          "sha256": "7c2656b55aa46ed0cde7ac3d3638944b404c94c3ea67a7b7db57dd146671644f",
+          "name": "counterparty-channel-discipline",
+          "description": "Per-channel strict prompts, mention gating, silent observation, and a communication autonomy policy for agents that sit in shared channels with external counterparties. Use when an agent joins group chats, shared channels, or DMs where outsiders can read every message and you need it to speak only when addressed, never leak internal context, and route risky content to draft-only approval."
+        }
+      },
+      "notice": "skills/counterparty-channel-discipline/NOTICE"
+    },
+    {
       "id": "cpp-coding-standards",
       "name": "cpp-coding-standards",
       "description": "C++ coding standards based on the C++ Core Guidelines (isocpp.github.io). Use when writing, reviewing, or refactoring C++ code to enforce modern, safe, and idiomatic practices.",
@@ -3067,6 +3615,51 @@
       "notice": "skills/cpp-testing/NOTICE"
     },
     {
+      "id": "crosspost",
+      "name": "crosspost",
+      "description": "Multi-platform content distribution across X, LinkedIn, Threads, and Bluesky. Adapts content per platform using content-engine patterns. Never posts identical content cross-platform. Use when the user wants to distribute content across social platforms.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/crosspost",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "marketing"
+      ],
+      "chars": 4026,
+      "tokens": 1007,
+      "sha256": "cf802f6d8815b7e0537f577ddd546d85e32c6e6d9535b4b654a0e50b07cc32c5",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 4345
+      },
+      "meta": "skills/crosspost/meta.json",
+      "path": "skills/crosspost/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/crosspost/SKILL.md",
+          "sha256": "cf802f6d8815b7e0537f577ddd546d85e32c6e6d9535b4b654a0e50b07cc32c5",
+          "name": "crosspost",
+          "description": "Multi-platform content distribution across X, LinkedIn, Threads, and Bluesky. Adapts content per platform using content-engine patterns. Never posts identical content cross-platform. Use when the user wants to distribute content across social platforms."
+        }
+      },
+      "notice": "skills/crosspost/NOTICE"
+    },
+    {
       "id": "csharp-testing",
       "name": "csharp-testing",
       "description": "C# and .NET testing patterns with xUnit, FluentAssertions, mocking, integration tests, and test organization best practices. Use when writing or reviewing xUnit tests, mocks, or integration tests in a C# / .NET project.",
@@ -3114,6 +3707,96 @@
         }
       },
       "notice": "skills/csharp-testing/NOTICE"
+    },
+    {
+      "id": "customer-billing-ops",
+      "name": "customer-billing-ops",
+      "description": "Operate customer billing workflows such as subscriptions, refunds, churn triage, billing-portal recovery, and plan analysis using connected billing tools like Stripe. Use when the user needs to help a customer, inspect subscription state, or manage revenue-impacting billing operations.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/customer-billing-ops",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "marketing"
+      ],
+      "chars": 3928,
+      "tokens": 982,
+      "sha256": "e00a3b238a63721cfec45cd76f93cff89194f0fb3562b98c3967792878f7dfba",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 4289
+      },
+      "meta": "skills/customer-billing-ops/meta.json",
+      "path": "skills/customer-billing-ops/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/customer-billing-ops/SKILL.md",
+          "sha256": "e00a3b238a63721cfec45cd76f93cff89194f0fb3562b98c3967792878f7dfba",
+          "name": "customer-billing-ops",
+          "description": "Operate customer billing workflows such as subscriptions, refunds, churn triage, billing-portal recovery, and plan analysis using connected billing tools like Stripe. Use when the user needs to help a customer, inspect subscription state, or manage revenue-impacting billing operations."
+        }
+      },
+      "notice": "skills/customer-billing-ops/NOTICE"
+    },
+    {
+      "id": "customs-trade-compliance",
+      "name": "customs-trade-compliance",
+      "description": "Codified customs and trade compliance expertise — HS/HTS tariff classification with GRI rules, commercial invoices and entry documentation, Incoterms 2020, FTA qualification and duty optimization (USMCA, RCEP, FTZs, drawback), denied-party screening, and penalty mitigation across US, EU, UK, and APAC jurisdictions. Use when classifying goods, preparing import/export documentation, screening restricted parties, responding to customs audits or CF-28/penalty notices, or optimizing duties.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "Apache-2.0",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/customs-trade-compliance",
+        "upstream_licence": "Apache-2.0",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "logistics"
+      ],
+      "chars": 28249,
+      "tokens": 7063,
+      "sha256": "d411e4ff23da704771fe40a3eae450cc8b22bd2ccdf16becb6c3b501da628a85",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 29039
+      },
+      "meta": "skills/customs-trade-compliance/meta.json",
+      "path": "skills/customs-trade-compliance/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/customs-trade-compliance/SKILL.md",
+          "sha256": "d411e4ff23da704771fe40a3eae450cc8b22bd2ccdf16becb6c3b501da628a85",
+          "name": "customs-trade-compliance",
+          "description": "Codified customs and trade compliance expertise — HS/HTS tariff classification with GRI rules, commercial invoices and entry documentation, Incoterms 2020, FTA qualification and duty optimization (USMCA, RCEP, FTZs, drawback), denied-party screening, and penalty mitigation across US, EU, UK, and APAC jurisdictions. Use when classifying goods, preparing import/export documentation, screening restricted parties, responding to customs audits or CF-28/penalty notices, or optimizing duties."
+        }
+      },
+      "notice": "skills/customs-trade-compliance/NOTICE"
     },
     {
       "id": "dart-flutter-patterns",
@@ -3166,6 +3849,143 @@
       "notice": "skills/dart-flutter-patterns/NOTICE"
     },
     {
+      "id": "dashboard-builder",
+      "name": "dashboard-builder",
+      "description": "Build monitoring dashboards that answer real operator questions for Grafana, SigNoz, and similar platforms. Use when turning metrics into a working dashboard instead of a vanity board.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/dashboard-builder",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "research"
+      ],
+      "chars": 2060,
+      "tokens": 515,
+      "sha256": "83ae002d4a8425dc779cc0c5efd85230746b99cef16a7f71a8a2ce19e9630e53",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 2358
+      },
+      "meta": "skills/dashboard-builder/meta.json",
+      "path": "skills/dashboard-builder/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/dashboard-builder/SKILL.md",
+          "sha256": "83ae002d4a8425dc779cc0c5efd85230746b99cef16a7f71a8a2ce19e9630e53",
+          "name": "dashboard-builder",
+          "description": "Build monitoring dashboards that answer real operator questions for Grafana, SigNoz, and similar platforms. Use when turning metrics into a working dashboard instead of a vanity board."
+        }
+      },
+      "notice": "skills/dashboard-builder/NOTICE"
+    },
+    {
+      "id": "data-scraper-agent",
+      "name": "data-scraper-agent",
+      "description": "Build a fully automated AI-powered data collection agent for any public source — job boards, prices, news, GitHub, sports, anything. Runs on a schedule, enriches data with a free LLM (Gemini Flash), stores results in Notion/Sheets/Supabase, and learns from user feedback. Runs 100% free on GitHub Actions. Use when the user wants to monitor, collect, or track any public data automatically.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/data-scraper-agent",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "research"
+      ],
+      "chars": 25703,
+      "tokens": 6426,
+      "sha256": "f2387bb612bb6a266b31989b9048c53a4e838686abc404e7a6ed5b2f515bef56",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 26449
+      },
+      "meta": "skills/data-scraper-agent/meta.json",
+      "path": "skills/data-scraper-agent/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/data-scraper-agent/SKILL.md",
+          "sha256": "f2387bb612bb6a266b31989b9048c53a4e838686abc404e7a6ed5b2f515bef56",
+          "name": "data-scraper-agent",
+          "description": "Build a fully automated AI-powered data collection agent for any public source — job boards, prices, news, GitHub, sports, anything. Runs on a schedule, enriches data with a free LLM (Gemini Flash), stores results in Notion/Sheets/Supabase, and learns from user feedback. Runs 100% free on GitHub Actions. Use when the user wants to monitor, collect, or track any public data automatically."
+        }
+      },
+      "notice": "skills/data-scraper-agent/NOTICE"
+    },
+    {
+      "id": "data-throughput-accelerator",
+      "name": "data-throughput-accelerator",
+      "description": "Diagnose and accelerate large data movement — ingestion, backfill, export, ETL, warehouse loading, manifest catch-up, and table synchronization — by isolating the true bottleneck, benchmarking variants, and codifying the fastest path with a hard accounting block proving rows and timestamps cohere. Use when a pipeline or backfill is too slow and must get faster without losing data correctness.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/data-throughput-accelerator",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "research"
+      ],
+      "chars": 2295,
+      "tokens": 574,
+      "sha256": "7ad71de88c4de1c1c1b4bfe61e364f995766985cd58663ea678f6cf031e4185f",
+      "has_scripts": false,
+      "flags": [
+        "declares_tools"
+      ],
+      "bundle": {
+        "files": 1,
+        "bytes": 2832
+      },
+      "meta": "skills/data-throughput-accelerator/meta.json",
+      "path": "skills/data-throughput-accelerator/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/data-throughput-accelerator/SKILL.md",
+          "sha256": "7ad71de88c4de1c1c1b4bfe61e364f995766985cd58663ea678f6cf031e4185f",
+          "name": "data-throughput-accelerator",
+          "description": "Diagnose and accelerate large data movement — ingestion, backfill, export, ETL, warehouse loading, manifest catch-up, and table synchronization — by isolating the true bottleneck, benchmarking variants, and codifying the fastest path with a hard accounting block proving rows and timestamps cohere. Use when a pipeline or backfill is too slow and must get faster without losing data correctness."
+        }
+      },
+      "notice": "skills/data-throughput-accelerator/NOTICE"
+    },
+    {
       "id": "database-migrations",
       "name": "database-migrations",
       "description": "Safe, reversible database migration patterns: forward-only production changes, expand-contract zero-downtime renames, concurrent indexes, batched backfills, and per-tool workflows for PostgreSQL, Prisma, Drizzle, Kysely, Django, and golang-migrate. Use when writing a schema or data migration, adding a column or index to a large table, planning a rollback, or preparing a zero-downtime deploy.",
@@ -3213,6 +4033,51 @@
         }
       },
       "notice": "skills/database-migrations/NOTICE"
+    },
+    {
+      "id": "deep-research",
+      "name": "deep-research",
+      "description": "Produce cited research reports from multiple web sources using firecrawl and exa MCP tools — plan sub-questions, search and deep-read sources, then synthesize findings with inline citations and confidence levels. Use when the user asks to research a topic in depth, run a deep dive or investigation, or do competitive analysis, technology evaluation, market sizing, or due diligence on a company.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/deep-research",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "research"
+      ],
+      "chars": 5579,
+      "tokens": 1395,
+      "sha256": "09ce4ff40e02a506b7a32e71eaf4a8db7685c4f3c703cb074b9a508e72ae8f6f",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 6057
+      },
+      "meta": "skills/deep-research/meta.json",
+      "path": "skills/deep-research/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/deep-research/SKILL.md",
+          "sha256": "09ce4ff40e02a506b7a32e71eaf4a8db7685c4f3c703cb074b9a508e72ae8f6f",
+          "name": "deep-research",
+          "description": "Produce cited research reports from multiple web sources using firecrawl and exa MCP tools — plan sub-questions, search and deep-read sources, then synthesize findings with inline citations and confidence levels. Use when the user asks to research a topic in depth, run a deep dive or investigation, or do competitive analysis, technology evaluation, market sizing, or due diligence on a company."
+        }
+      },
+      "notice": "skills/deep-research/NOTICE"
     },
     {
       "id": "deepseek-harness-setup",
@@ -4110,6 +4975,51 @@
       "notice": "skills/docs-governance/NOTICE"
     },
     {
+      "id": "documentation-lookup",
+      "name": "documentation-lookup",
+      "description": "Use up-to-date library and framework docs via Context7 MCP instead of training data. Activates for setup questions, API references, code examples, or when the user names a framework (e.g. React, Next.js, Prisma).",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/documentation-lookup",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "research"
+      ],
+      "chars": 4625,
+      "tokens": 1157,
+      "sha256": "b8b27bda16a3661421f0ef04f35288f28a6bf0dbc42acccf7d23fce81a32ece1",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 4912
+      },
+      "meta": "skills/documentation-lookup/meta.json",
+      "path": "skills/documentation-lookup/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/documentation-lookup/SKILL.md",
+          "sha256": "b8b27bda16a3661421f0ef04f35288f28a6bf0dbc42acccf7d23fce81a32ece1",
+          "name": "documentation-lookup",
+          "description": "Use up-to-date library and framework docs via Context7 MCP instead of training data. Activates for setup questions, API references, code examples, or when the user names a framework (e.g. React, Next.js, Prisma)."
+        }
+      },
+      "notice": "skills/documentation-lookup/NOTICE"
+    },
+    {
       "id": "dotnet-patterns",
       "name": "dotnet-patterns",
       "description": "Idiomatic C# and .NET patterns, conventions, dependency injection, async/await, and best practices for building robust, maintainable .NET applications. Use when writing or reviewing C# / .NET code — DI, async, or general conventions.",
@@ -4483,6 +5393,96 @@
       "notice": "skills/edge-to-edge/NOTICE"
     },
     {
+      "id": "email-ops",
+      "name": "email-ops",
+      "description": "Evidence-first mailbox triage, drafting, send verification, and sent-mail-safe follow-up workflow for ECC. Use when the user wants to organize email, draft or send through the real mail surface, or prove what landed in Sent.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/email-ops",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "marketing"
+      ],
+      "chars": 4107,
+      "tokens": 1027,
+      "sha256": "ba4ea541bfd21c6e93ec035ce9b9bd57a0036eca953de7e676bace4c406d9ca2",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 4401
+      },
+      "meta": "skills/email-ops/meta.json",
+      "path": "skills/email-ops/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/email-ops/SKILL.md",
+          "sha256": "ba4ea541bfd21c6e93ec035ce9b9bd57a0036eca953de7e676bace4c406d9ca2",
+          "name": "email-ops",
+          "description": "Evidence-first mailbox triage, drafting, send verification, and sent-mail-safe follow-up workflow for ECC. Use when the user wants to organize email, draft or send through the real mail surface, or prove what landed in Sent."
+        }
+      },
+      "notice": "skills/email-ops/NOTICE"
+    },
+    {
+      "id": "energy-procurement",
+      "name": "energy-procurement",
+      "description": "Procure electricity and natural gas for commercial and industrial facilities: tariff and rate-schedule optimization, demand-charge mitigation, supplier RFPs, fixed/index/block-and-index hedging, renewable PPA and REC evaluation, and sustainability reporting. Use when procuring energy, optimizing utility tariffs, managing demand charges, evaluating PPAs, or building energy budgets and hedge strategies.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "Apache-2.0",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/energy-procurement",
+        "upstream_licence": "Apache-2.0",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "logistics"
+      ],
+      "chars": 29152,
+      "tokens": 7288,
+      "sha256": "0f5bb58472657c53fa2b0a62910ccb45deb1fba83a0550c5499bb0e0a2f04e9b",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 29934
+      },
+      "meta": "skills/energy-procurement/meta.json",
+      "path": "skills/energy-procurement/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/energy-procurement/SKILL.md",
+          "sha256": "0f5bb58472657c53fa2b0a62910ccb45deb1fba83a0550c5499bb0e0a2f04e9b",
+          "name": "energy-procurement",
+          "description": "Procure electricity and natural gas for commercial and industrial facilities: tariff and rate-schedule optimization, demand-charge mitigation, supplier RFPs, fixed/index/block-and-index hedging, renewable PPA and REC evaluation, and sustainability reporting. Use when procuring energy, optimizing utility tariffs, managing demand charges, evaluating PPAs, or building energy budgets and hedge strategies."
+        }
+      },
+      "notice": "skills/energy-procurement/NOTICE"
+    },
+    {
       "id": "enterprise-agent-ops",
       "name": "enterprise-agent-ops",
       "description": "Operational controls for long-lived or cloud-hosted agent systems — runtime lifecycle (start, pause, stop, restart), observability (logs, metrics, traces), least-privilege safety scopes and kill switches, and rollout/rollback change management with audit logs and success/cost metrics. Use when running production agent fleets on PM2, systemd, or containers that need monitoring, incident response, or deployment gates.",
@@ -4573,6 +5573,54 @@
         }
       },
       "notice": "skills/error-handling/NOTICE"
+    },
+    {
+      "id": "esign-field-placement",
+      "name": "esign-field-placement",
+      "description": "Deterministic method for placing signature, date, and text fields in a web e-signature composer through a browser automation session, using a fixed signature page, numeric Location panel coordinates instead of drag, and a save-as-draft default. Use when automating envelope preparation for generated agreements and you need repeatable field positions, correct per-recipient ownership, and a hard gate before anything is sent or signed.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/esign-field-placement",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "logistics"
+      ],
+      "chars": 9846,
+      "tokens": 2462,
+      "sha256": "aab8a0e575a75c318c60fa7952b822f1bed76d48abe5b10a1f7bd91925060fa6",
+      "has_scripts": false,
+      "flags": [
+        "bundled_files",
+        "email"
+      ],
+      "bundle": {
+        "files": 2,
+        "bytes": 14984
+      },
+      "meta": "skills/esign-field-placement/meta.json",
+      "path": "skills/esign-field-placement/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/esign-field-placement/SKILL.md",
+          "sha256": "aab8a0e575a75c318c60fa7952b822f1bed76d48abe5b10a1f7bd91925060fa6",
+          "name": "esign-field-placement",
+          "description": "Deterministic method for placing signature, date, and text fields in a web e-signature composer through a browser automation session, using a fixed signature page, numeric Location panel coordinates instead of drag, and a save-as-draft default. Use when automating envelope preparation for generated agreements and you need repeatable field positions, correct per-recipient ownership, and a hard gate before anything is sent or signed."
+        }
+      },
+      "notice": "skills/esign-field-placement/NOTICE"
     },
     {
       "id": "eval-harness",
@@ -4669,6 +5717,51 @@
       "notice": "skills/evm-token-decimals/NOTICE"
     },
     {
+      "id": "exa-search",
+      "name": "exa-search",
+      "description": "Neural search via Exa MCP for web, code, and company research. Use when the user needs web search, code examples, company intel, people lookup, or AI-powered deep research with Exa's neural search engine.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/exa-search",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "research"
+      ],
+      "chars": 4152,
+      "tokens": 1038,
+      "sha256": "21c5234fa9d52a4ee228f0fd5a930bb40b07c85a6867599ac29cf701bbd4cdea",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 4425
+      },
+      "meta": "skills/exa-search/meta.json",
+      "path": "skills/exa-search/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/exa-search/SKILL.md",
+          "sha256": "21c5234fa9d52a4ee228f0fd5a930bb40b07c85a6867599ac29cf701bbd4cdea",
+          "name": "exa-search",
+          "description": "Neural search via Exa MCP for web, code, and company research. Use when the user needs web search, code examples, company intel, people lookup, or AI-powered deep research with Exa's neural search engine."
+        }
+      },
+      "notice": "skills/exa-search/NOTICE"
+    },
+    {
       "id": "executing-plans",
       "name": "executing-plans",
       "description": "Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available",
@@ -4714,6 +5807,51 @@
         }
       },
       "notice": "skills/executing-plans/NOTICE"
+    },
+    {
+      "id": "fal-ai-media",
+      "name": "fal-ai-media",
+      "description": "Unified media generation via fal.ai MCP — image, video, and audio. Covers text-to-image (Nano Banana), text/image-to-video (Seedance, Kling, Veo 3), text-to-speech (CSM-1B), and video-to-audio (ThinkSound). Use when the user wants to generate images, videos, or audio with AI.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/fal-ai-media",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "design"
+      ],
+      "chars": 7142,
+      "tokens": 1786,
+      "sha256": "03fe60d15329dc95216ae740aadd43ef5f21b120e999d7015ea5052f426fdeb4",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 7515
+      },
+      "meta": "skills/fal-ai-media/meta.json",
+      "path": "skills/fal-ai-media/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/fal-ai-media/SKILL.md",
+          "sha256": "03fe60d15329dc95216ae740aadd43ef5f21b120e999d7015ea5052f426fdeb4",
+          "name": "fal-ai-media",
+          "description": "Unified media generation via fal.ai MCP — image, video, and audio. Covers text-to-image (Nano Banana), text/image-to-video (Seedance, Kling, Veo 3), text-to-speech (CSM-1B), and video-to-audio (ThinkSound). Use when the user wants to generate images, videos, or audio with AI."
+        }
+      },
+      "notice": "skills/fal-ai-media/NOTICE"
     },
     {
       "id": "fastapi-patterns",
@@ -4813,6 +5951,51 @@
         }
       },
       "notice": "skills/fastapi-templates/NOTICE"
+    },
+    {
+      "id": "finance-billing-ops",
+      "name": "finance-billing-ops",
+      "description": "Evidence-first revenue, pricing, refunds, team-billing, and billing-model truth workflow for ECC. Use when the user wants a sales snapshot, pricing comparison, duplicate-charge diagnosis, or code-backed billing reality instead of generic payments advice.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/finance-billing-ops",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "marketing"
+      ],
+      "chars": 3503,
+      "tokens": 876,
+      "sha256": "231ba95bcfb1fed78e4a4d0013cfb44d9046cdc0fa8c3ad00e39d12699f6aa8f",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 3831
+      },
+      "meta": "skills/finance-billing-ops/meta.json",
+      "path": "skills/finance-billing-ops/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/finance-billing-ops/SKILL.md",
+          "sha256": "231ba95bcfb1fed78e4a4d0013cfb44d9046cdc0fa8c3ad00e39d12699f6aa8f",
+          "name": "finance-billing-ops",
+          "description": "Evidence-first revenue, pricing, refunds, team-billing, and billing-model truth workflow for ECC. Use when the user wants a sales snapshot, pricing comparison, duplicate-charge diagnosis, or code-backed billing reality instead of generic payments advice."
+        }
+      },
+      "notice": "skills/finance-billing-ops/NOTICE"
     },
     {
       "id": "finishing-a-development-branch",
@@ -5098,6 +6281,54 @@
       "notice": "skills/frontend-design/NOTICE"
     },
     {
+      "id": "frontend-design-direction",
+      "name": "frontend-design-direction",
+      "description": "Set an ECC-specific frontend design direction for production UI work. Use when building or improving websites, dashboards, applications, components, landing pages, visual tools, or any web UI that needs stronger product-specific design judgment.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/frontend-design-direction",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "design",
+        "code"
+      ],
+      "chars": 8489,
+      "tokens": 2123,
+      "sha256": "718743a6243332a2e23a3631d60485b68201c8d6f7ab111da9c62ce694eb0f6d",
+      "has_scripts": true,
+      "flags": [
+        "bundled_files"
+      ],
+      "bundle": {
+        "files": 2,
+        "bytes": 12535
+      },
+      "meta": "skills/frontend-design-direction/meta.json",
+      "path": "skills/frontend-design-direction/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/frontend-design-direction/SKILL.md",
+          "sha256": "718743a6243332a2e23a3631d60485b68201c8d6f7ab111da9c62ce694eb0f6d",
+          "name": "frontend-design-direction",
+          "description": "Set an ECC-specific frontend design direction for production UI work. Use when building or improving websites, dashboards, applications, components, landing pages, visual tools, or any web UI that needs stronger product-specific design judgment."
+        }
+      },
+      "notice": "skills/frontend-design-direction/NOTICE"
+    },
+    {
       "id": "frontend-patterns",
       "name": "frontend-patterns",
       "description": "Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices. Use when building or reviewing React or Next.js components, state, or render performance.",
@@ -5144,6 +6375,54 @@
         }
       },
       "notice": "skills/frontend-patterns/NOTICE"
+    },
+    {
+      "id": "frontend-slides",
+      "name": "frontend-slides",
+      "description": "Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PPT/PPTX to web, or create slides for a talk/pitch. Helps non-designers discover their aesthetic through visual exploration rather than abstract choices.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/frontend-slides",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "design",
+        "code"
+      ],
+      "chars": 6718,
+      "tokens": 1680,
+      "sha256": "f64f32e669e313d2f3e6e30da8a4457797c1272179ccff1dbc0022780834ed05",
+      "has_scripts": true,
+      "flags": [
+        "bundled_files"
+      ],
+      "bundle": {
+        "files": 7,
+        "bytes": 54065
+      },
+      "meta": "skills/frontend-slides/meta.json",
+      "path": "skills/frontend-slides/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/frontend-slides/SKILL.md",
+          "sha256": "f64f32e669e313d2f3e6e30da8a4457797c1272179ccff1dbc0022780834ed05",
+          "name": "frontend-slides",
+          "description": "Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PPT/PPTX to web, or create slides for a talk/pitch. Helps non-designers discover their aesthetic through visual exploration rather than abstract choices."
+        }
+      },
+      "notice": "skills/frontend-slides/NOTICE"
     },
     {
       "id": "frontend-ui-engineering",
@@ -5765,6 +7044,51 @@
       "notice": "skills/golang-testing/NOTICE"
     },
     {
+      "id": "google-workspace-ops",
+      "name": "google-workspace-ops",
+      "description": "Operate across Google Drive, Docs, Sheets, and Slides as one workflow surface for plans, trackers, decks, and shared documents. Use when the user needs to find, summarize, edit, migrate, or clean up Google Workspace assets without dropping to raw tool calls.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/google-workspace-ops",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "marketing"
+      ],
+      "chars": 2403,
+      "tokens": 601,
+      "sha256": "103bc2b0891a3c097e8d67a994db838306ad651d74592f171f351a0714c13651",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 2736
+      },
+      "meta": "skills/google-workspace-ops/meta.json",
+      "path": "skills/google-workspace-ops/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/google-workspace-ops/SKILL.md",
+          "sha256": "103bc2b0891a3c097e8d67a994db838306ad651d74592f171f351a0714c13651",
+          "name": "google-workspace-ops",
+          "description": "Operate across Google Drive, Docs, Sheets, and Slides as one workflow surface for plans, trackers, decks, and shared documents. Use when the user needs to find, summarize, edit, migrate, or clean up Google Workspace assets without dropping to raw tool calls."
+        }
+      },
+      "notice": "skills/google-workspace-ops/NOTICE"
+    },
+    {
       "id": "growth-log",
       "name": "growth-log",
       "description": "Write growth log entries that extract reusable patterns from completed work — root cause, transferable rule, and a recognizable signal — instead of diary-style event narration, with a 4-8 sentence template and merge-duplicates discipline. Use when capturing what was learned after a complex task, debugging session, failure, or rollback, when reviewing progress over a period, or when a delivery gate asks what was learned.",
@@ -5809,6 +7133,96 @@
         }
       },
       "notice": "skills/growth-log/NOTICE"
+    },
+    {
+      "id": "healthcare-cdss-patterns",
+      "name": "healthcare-cdss-patterns",
+      "description": "Clinical Decision Support System (CDSS) development patterns. Drug interaction checking, dose validation, clinical scoring (NEWS2, qSOFA), alert severity classification, and integration into EMR workflows. Use when building clinical decision support — drug interaction checks, dose validation, clinical scoring, or alert severity.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/healthcare-cdss-patterns",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "healthcare"
+      ],
+      "chars": 8927,
+      "tokens": 2232,
+      "sha256": "75a5e6990f97f80657bb39ca79a9dae92bc894de13486d8554aa4c584398ff3b",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 9461
+      },
+      "meta": "skills/healthcare-cdss-patterns/meta.json",
+      "path": "skills/healthcare-cdss-patterns/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/healthcare-cdss-patterns/SKILL.md",
+          "sha256": "75a5e6990f97f80657bb39ca79a9dae92bc894de13486d8554aa4c584398ff3b",
+          "name": "healthcare-cdss-patterns",
+          "description": "Clinical Decision Support System (CDSS) development patterns. Drug interaction checking, dose validation, clinical scoring (NEWS2, qSOFA), alert severity classification, and integration into EMR workflows. Use when building clinical decision support — drug interaction checks, dose validation, clinical scoring, or alert severity."
+        }
+      },
+      "notice": "skills/healthcare-cdss-patterns/NOTICE"
+    },
+    {
+      "id": "healthcare-emr-patterns",
+      "name": "healthcare-emr-patterns",
+      "description": "EMR/EHR development patterns for healthcare applications. Clinical safety, encounter workflows, prescription generation, clinical decision support integration, and accessibility-first UI for medical data entry. Use when building EMR or EHR features such as encounter workflows, prescription generation, or clinical data entry UI.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/healthcare-emr-patterns",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "healthcare"
+      ],
+      "chars": 6102,
+      "tokens": 1526,
+      "sha256": "673f40e91d2fc3486ea50dcf4ed1a3c40b07ff76bf7eadc0546c8d684e11da9a",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 6746
+      },
+      "meta": "skills/healthcare-emr-patterns/meta.json",
+      "path": "skills/healthcare-emr-patterns/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/healthcare-emr-patterns/SKILL.md",
+          "sha256": "673f40e91d2fc3486ea50dcf4ed1a3c40b07ff76bf7eadc0546c8d684e11da9a",
+          "name": "healthcare-emr-patterns",
+          "description": "EMR/EHR development patterns for healthcare applications. Clinical safety, encounter workflows, prescription generation, clinical decision support integration, and accessibility-first UI for medical data entry. Use when building EMR or EHR features such as encounter workflows, prescription generation, or clinical data entry UI."
+        }
+      },
+      "notice": "skills/healthcare-emr-patterns/NOTICE"
     },
     {
       "id": "healthcare-eval-harness",
@@ -5856,6 +7270,51 @@
         }
       },
       "notice": "skills/healthcare-eval-harness/NOTICE"
+    },
+    {
+      "id": "healthcare-phi-compliance",
+      "name": "healthcare-phi-compliance",
+      "description": "Protected Health Information (PHI) and PII compliance patterns for healthcare applications: data classification, row-level access control, tamper-proof audit trails, schema tagging, and common leak vectors such as logs, URLs, and browser storage. Use when code touches patient or clinician data, when implementing HIPAA or GDPR access controls, or when auditing a healthcare system for data exposure.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/healthcare-phi-compliance",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "healthcare"
+      ],
+      "chars": 5174,
+      "tokens": 1294,
+      "sha256": "a19596773c94d46de8e490b3c9f4a72c4eae31ea7c2d4b29db7aa36e28d4f3a3",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 5753
+      },
+      "meta": "skills/healthcare-phi-compliance/meta.json",
+      "path": "skills/healthcare-phi-compliance/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/healthcare-phi-compliance/SKILL.md",
+          "sha256": "a19596773c94d46de8e490b3c9f4a72c4eae31ea7c2d4b29db7aa36e28d4f3a3",
+          "name": "healthcare-phi-compliance",
+          "description": "Protected Health Information (PHI) and PII compliance patterns for healthcare applications: data classification, row-level access control, tamper-proof audit trails, schema tagging, and common leak vectors such as logs, URLs, and browser storage. Use when code touches patient or clinician data, when implementing HIPAA or GDPR access controls, or when auditing a healthcare system for data exposure."
+        }
+      },
+      "notice": "skills/healthcare-phi-compliance/NOTICE"
     },
     {
       "id": "hermes-imports",
@@ -5997,6 +7456,239 @@
       "notice": "skills/hipaa-compliance/NOTICE"
     },
     {
+      "id": "homelab-network-readiness",
+      "name": "homelab-network-readiness",
+      "description": "Readiness checklist for homelab VLAN segmentation, local DNS filtering (Pi-hole, AdGuard Home), and WireGuard-style remote access. Use when planning or reviewing home network changes — splitting a flat network into trusted, IoT, guest, or management VLANs, moving DHCP to a local resolver, or adding VPN access — before changing router, firewall, DHCP, or VPN configuration.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/homelab-network-readiness",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "network"
+      ],
+      "chars": 7318,
+      "tokens": 1830,
+      "sha256": "76dc366a13befcac23033286a6ef23f9283828efcf26871e2809aadc2b200652",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 7782
+      },
+      "meta": "skills/homelab-network-readiness/meta.json",
+      "path": "skills/homelab-network-readiness/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/homelab-network-readiness/SKILL.md",
+          "sha256": "76dc366a13befcac23033286a6ef23f9283828efcf26871e2809aadc2b200652",
+          "name": "homelab-network-readiness",
+          "description": "Readiness checklist for homelab VLAN segmentation, local DNS filtering (Pi-hole, AdGuard Home), and WireGuard-style remote access. Use when planning or reviewing home network changes — splitting a flat network into trusted, IoT, guest, or management VLANs, moving DHCP to a local resolver, or adding VPN access — before changing router, firewall, DHCP, or VPN configuration."
+        }
+      },
+      "notice": "skills/homelab-network-readiness/NOTICE"
+    },
+    {
+      "id": "homelab-network-setup",
+      "name": "homelab-network-setup",
+      "description": "Practical home and homelab network planning for gateways, switches, access points, IP ranges, DHCP reservations, DNS, cabling, and common beginner mistakes. Use when planning or fixing a home or homelab network — gateway, switch, AP, IP ranges, DHCP, DNS, or cabling.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/homelab-network-setup",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "network"
+      ],
+      "chars": 4081,
+      "tokens": 1021,
+      "sha256": "550fc7b73ebe3c8c6e0882ca0c050474200cf59e9cdfd2a8548defba03d428da",
+      "has_scripts": false,
+      "flags": [
+        "private_address"
+      ],
+      "bundle": {
+        "files": 1,
+        "bytes": 4432
+      },
+      "meta": "skills/homelab-network-setup/meta.json",
+      "path": "skills/homelab-network-setup/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/homelab-network-setup/SKILL.md",
+          "sha256": "550fc7b73ebe3c8c6e0882ca0c050474200cf59e9cdfd2a8548defba03d428da",
+          "name": "homelab-network-setup",
+          "description": "Practical home and homelab network planning for gateways, switches, access points, IP ranges, DHCP reservations, DNS, cabling, and common beginner mistakes. Use when planning or fixing a home or homelab network — gateway, switch, AP, IP ranges, DHCP, DNS, or cabling."
+        }
+      },
+      "notice": "skills/homelab-network-setup/NOTICE"
+    },
+    {
+      "id": "homelab-pihole-dns",
+      "name": "homelab-pihole-dns",
+      "description": "Pi-hole installation, blocklist management, DNS-over-HTTPS setup, DHCP integration, local DNS records, and troubleshooting broken DNS resolution on a home network. Use when the task explicitly involves Pi-hole — installing it, managing blocklists, configuring DoH or DHCP, adding local DNS records, or diagnosing DNS resolution with Pi-hole in the path.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/homelab-pihole-dns",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "network"
+      ],
+      "chars": 9064,
+      "tokens": 2266,
+      "sha256": "dbc36ff3ee056c5867a3dc7bac123c7ef36ab01605c79ea616bbcb0933df7e61",
+      "has_scripts": false,
+      "flags": [
+        "private_address"
+      ],
+      "bundle": {
+        "files": 1,
+        "bytes": 9592
+      },
+      "meta": "skills/homelab-pihole-dns/meta.json",
+      "path": "skills/homelab-pihole-dns/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/homelab-pihole-dns/SKILL.md",
+          "sha256": "dbc36ff3ee056c5867a3dc7bac123c7ef36ab01605c79ea616bbcb0933df7e61",
+          "name": "homelab-pihole-dns",
+          "description": "Pi-hole installation, blocklist management, DNS-over-HTTPS setup, DHCP integration, local DNS records, and troubleshooting broken DNS resolution on a home network. Use when the task explicitly involves Pi-hole — installing it, managing blocklists, configuring DoH or DHCP, adding local DNS records, or diagnosing DNS resolution with Pi-hole in the path."
+        }
+      },
+      "notice": "skills/homelab-pihole-dns/NOTICE"
+    },
+    {
+      "id": "homelab-vlan-segmentation",
+      "name": "homelab-vlan-segmentation",
+      "description": "Segmenting home networks into VLANs for IoT, guest, trusted, and server traffic using UniFi, pfSense/OPNsense, and MikroTik — including switch trunk config, firewall rules, and wireless SSID mapping. Use when splitting a home network into IoT, guest, trusted, and server VLANs on UniFi, pfSense/OPNsense, or MikroTik.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/homelab-vlan-segmentation",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "network"
+      ],
+      "chars": 9757,
+      "tokens": 2440,
+      "sha256": "ecc3dce2c25f006c682f932c6aae65a05eaf16b4f88142a58e09b55dee5e5649",
+      "has_scripts": false,
+      "flags": [
+        "private_address"
+      ],
+      "bundle": {
+        "files": 1,
+        "bytes": 10290
+      },
+      "meta": "skills/homelab-vlan-segmentation/meta.json",
+      "path": "skills/homelab-vlan-segmentation/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/homelab-vlan-segmentation/SKILL.md",
+          "sha256": "ecc3dce2c25f006c682f932c6aae65a05eaf16b4f88142a58e09b55dee5e5649",
+          "name": "homelab-vlan-segmentation",
+          "description": "Segmenting home networks into VLANs for IoT, guest, trusted, and server traffic using UniFi, pfSense/OPNsense, and MikroTik — including switch trunk config, firewall rules, and wireless SSID mapping. Use when splitting a home network into IoT, guest, trusted, and server VLANs on UniFi, pfSense/OPNsense, or MikroTik."
+        }
+      },
+      "notice": "skills/homelab-vlan-segmentation/NOTICE"
+    },
+    {
+      "id": "homelab-wireguard-vpn",
+      "name": "homelab-wireguard-vpn",
+      "description": "WireGuard VPN server setup, peer configuration, key generation, split tunneling vs full tunnel routing, and remote access to a home network from mobile and laptop clients. Use when setting up WireGuard for remote access to a home network, or deciding between split and full tunnel routing.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/homelab-wireguard-vpn",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "network"
+      ],
+      "chars": 10201,
+      "tokens": 2551,
+      "sha256": "c768abc037f2af8ca18a82534a9880a943743c99405ce219fbff58f0f43df8fd",
+      "has_scripts": false,
+      "flags": [
+        "private_address"
+      ],
+      "bundle": {
+        "files": 1,
+        "bytes": 10628
+      },
+      "meta": "skills/homelab-wireguard-vpn/meta.json",
+      "path": "skills/homelab-wireguard-vpn/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/homelab-wireguard-vpn/SKILL.md",
+          "sha256": "c768abc037f2af8ca18a82534a9880a943743c99405ce219fbff58f0f43df8fd",
+          "name": "homelab-wireguard-vpn",
+          "description": "WireGuard VPN server setup, peer configuration, key generation, split tunneling vs full tunnel routing, and remote access to a home network from mobile and laptop clients. Use when setting up WireGuard for remote access to a home network, or deciding between split and full tunnel routing."
+        }
+      },
+      "notice": "skills/homelab-wireguard-vpn/NOTICE"
+    },
+    {
       "id": "hookify-rules",
       "name": "hookify-rules",
       "description": "Create and configure hookify rules — markdown files with YAML frontmatter that match bash, file, prompt, or stop events by regex or conditions and show warn/block messages to the agent. Use when creating a hookify rule, writing hook rule syntax, configuring hookify, or adding pattern guardrails such as blocking dangerous commands, .env edits, or debug code.",
@@ -6041,6 +7733,51 @@
         }
       },
       "notice": "skills/hookify-rules/NOTICE"
+    },
+    {
+      "id": "i18n-sync",
+      "name": "i18n-sync",
+      "description": "Translate and synchronize application JSON locale files using source-key usage, project terminology, and focused validation. Use when adding keys or languages, updating source copy, or reviewing missing and stale translations.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/i18n-sync",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "design"
+      ],
+      "chars": 6753,
+      "tokens": 1689,
+      "sha256": "e2826bea78060cc32de812db216493e072ef183fe22f471c7202c00e2dfc453f",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 7051
+      },
+      "meta": "skills/i18n-sync/meta.json",
+      "path": "skills/i18n-sync/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/i18n-sync/SKILL.md",
+          "sha256": "e2826bea78060cc32de812db216493e072ef183fe22f471c7202c00e2dfc453f",
+          "name": "i18n-sync",
+          "description": "Translate and synchronize application JSON locale files using source-key usage, project terminology, and focused validation. Use when adding keys or languages, updating source copy, or reviewing missing and stale translations."
+        }
+      },
+      "notice": "skills/i18n-sync/NOTICE"
     },
     {
       "id": "inherit-legacy-style",
@@ -6137,6 +7874,51 @@
       "notice": "skills/intent-driven-development/NOTICE"
     },
     {
+      "id": "inventory-demand-planning",
+      "name": "inventory-demand-planning",
+      "description": "Codified demand planning expertise for multi-location retailers: demand forecasting method selection, ABC/XYZ segmentation, safety stock and reorder-point optimization, promotional lift and post-promo dip estimation, and seasonal transition and markdown timing. Use when forecasting demand, setting safety stock, planning replenishment, managing promotions, or optimizing inventory levels.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "Apache-2.0",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/inventory-demand-planning",
+        "upstream_licence": "Apache-2.0",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "logistics"
+      ],
+      "chars": 23626,
+      "tokens": 5907,
+      "sha256": "6f8640337445c4d3a6aff239fbe2689db0d82a91d3a1976e5f7b4613f2bec7f1",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 24381
+      },
+      "meta": "skills/inventory-demand-planning/meta.json",
+      "path": "skills/inventory-demand-planning/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/inventory-demand-planning/SKILL.md",
+          "sha256": "6f8640337445c4d3a6aff239fbe2689db0d82a91d3a1976e5f7b4613f2bec7f1",
+          "name": "inventory-demand-planning",
+          "description": "Codified demand planning expertise for multi-location retailers: demand forecasting method selection, ABC/XYZ segmentation, safety stock and reorder-point optimization, promotional lift and post-promo dip estimation, and seasonal transition and markdown timing. Use when forecasting demand, setting safety stock, planning replenishment, managing promotions, or optimizing inventory levels."
+        }
+      },
+      "notice": "skills/inventory-demand-planning/NOTICE"
+    },
+    {
       "id": "investigate-first",
       "name": "investigate-first",
       "description": "Diagnose ambiguous failures before editing. Use for unknown causes, intermittent behavior, performance regressions, or investigations needing evidence-ranked hypotheses.",
@@ -6182,6 +7964,96 @@
         }
       },
       "notice": "skills/investigate-first/NOTICE"
+    },
+    {
+      "id": "investor-materials",
+      "name": "investor-materials",
+      "description": "Create and update pitch decks, one-pagers, investor memos, accelerator applications, financial models, and fundraising materials. Use when the user needs investor-facing documents, projections, use-of-funds tables, milestone plans, or materials that must stay internally consistent across multiple fundraising assets.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/investor-materials",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "marketing"
+      ],
+      "chars": 2345,
+      "tokens": 587,
+      "sha256": "d4073fdcaaada8f999bf793e7e70560b38e390e305ace037d9c5564e17ec477d",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 2735
+      },
+      "meta": "skills/investor-materials/meta.json",
+      "path": "skills/investor-materials/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/investor-materials/SKILL.md",
+          "sha256": "d4073fdcaaada8f999bf793e7e70560b38e390e305ace037d9c5564e17ec477d",
+          "name": "investor-materials",
+          "description": "Create and update pitch decks, one-pagers, investor memos, accelerator applications, financial models, and fundraising materials. Use when the user needs investor-facing documents, projections, use-of-funds tables, milestone plans, or materials that must stay internally consistent across multiple fundraising assets."
+        }
+      },
+      "notice": "skills/investor-materials/NOTICE"
+    },
+    {
+      "id": "investor-outreach",
+      "name": "investor-outreach",
+      "description": "Draft cold emails, warm intro blurbs, follow-ups, update emails, and investor communications for fundraising. Use when the user wants outreach to angels, VCs, strategic investors, or accelerators and needs concise, personalized, investor-facing messaging.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/investor-outreach",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "marketing"
+      ],
+      "chars": 2328,
+      "tokens": 582,
+      "sha256": "8e291d195ed3bd7e726c977d1dd32a58d07d76c940fa8bd4471228836e6f3001",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 2655
+      },
+      "meta": "skills/investor-outreach/meta.json",
+      "path": "skills/investor-outreach/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/investor-outreach/SKILL.md",
+          "sha256": "8e291d195ed3bd7e726c977d1dd32a58d07d76c940fa8bd4471228836e6f3001",
+          "name": "investor-outreach",
+          "description": "Draft cold emails, warm intro blurbs, follow-ups, update emails, and investor communications for fundraising. Use when the user wants outreach to angels, VCs, strategic investors, or accelerators and needs concise, personalized, investor-facing messaging."
+        }
+      },
+      "notice": "skills/investor-outreach/NOTICE"
     },
     {
       "id": "ios-icon-gen",
@@ -7335,6 +9207,53 @@
       "notice": "skills/latency-critical-systems/NOTICE"
     },
     {
+      "id": "lead-intelligence",
+      "name": "lead-intelligence",
+      "description": "AI-native lead intelligence and outreach pipeline. Replaces Apollo, Clay, and ZoomInfo with agent-powered signal scoring, mutual ranking, warm path discovery, source-derived voice modeling, and channel-specific outreach across email, LinkedIn, and X. Use when the user wants to find, qualify, and reach high-value contacts.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/lead-intelligence",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "marketing"
+      ],
+      "chars": 12198,
+      "tokens": 3050,
+      "sha256": "ac80f4e5f125bbe543cb96e0f4a7478c89d342ca5a7a1d94a1425a68baf84425",
+      "has_scripts": false,
+      "flags": [
+        "bundled_files"
+      ],
+      "bundle": {
+        "files": 5,
+        "bytes": 23072
+      },
+      "meta": "skills/lead-intelligence/meta.json",
+      "path": "skills/lead-intelligence/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/lead-intelligence/SKILL.md",
+          "sha256": "ac80f4e5f125bbe543cb96e0f4a7478c89d342ca5a7a1d94a1425a68baf84425",
+          "name": "lead-intelligence",
+          "description": "AI-native lead intelligence and outreach pipeline. Replaces Apollo, Clay, and ZoomInfo with agent-powered signal scoring, mutual ranking, warm path discovery, source-derived voice modeling, and channel-specific outreach across email, LinkedIn, and X. Use when the user wants to find, qualify, and reach high-value contacts."
+        }
+      },
+      "notice": "skills/lead-intelligence/NOTICE"
+    },
+    {
       "id": "lean-build",
       "name": "lean-build",
       "description": "Build feature work with high overbuilding risk. Use for new behavior, product slices, or integrations where repository reuse, strict scope, and an explicit stop condition matter.",
@@ -7568,6 +9487,51 @@
       "notice": "skills/llm-trading-agent-security/NOTICE"
     },
     {
+      "id": "logistics-exception-management",
+      "name": "logistics-exception-management",
+      "description": "Codified freight-exception handling expertise for shipment delays, damages, losses, shortages, and carrier disputes, with escalation protocols, carrier-specific behaviors by mode, claims procedures, and eat-the-cost vs fight-the-claim judgment frameworks. Use when handling shipping exceptions, freight claims, delivery issues, or carrier disputes.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "Apache-2.0",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/logistics-exception-management",
+        "upstream_licence": "Apache-2.0",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "logistics"
+      ],
+      "chars": 16208,
+      "tokens": 4052,
+      "sha256": "faa4273d20db6d4a09b50286773bf27bcba592e191b0a2b43e46ed98b903065f",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 16818
+      },
+      "meta": "skills/logistics-exception-management/meta.json",
+      "path": "skills/logistics-exception-management/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/logistics-exception-management/SKILL.md",
+          "sha256": "faa4273d20db6d4a09b50286773bf27bcba592e191b0a2b43e46ed98b903065f",
+          "name": "logistics-exception-management",
+          "description": "Codified freight-exception handling expertise for shipment delays, damages, losses, shortages, and carrier disputes, with escalation protocols, carrier-specific behaviors by mode, claims procedures, and eat-the-cost vs fight-the-claim judgment frameworks. Use when handling shipping exceptions, freight claims, delivery issues, or carrier disputes."
+        }
+      },
+      "notice": "skills/logistics-exception-management/NOTICE"
+    },
+    {
       "id": "loop-design-check",
       "name": "loop-design-check",
       "description": "Design a goal-oriented agent loop or review one for failure modes: spinning, Goodhart-gaming the verifier, or running a wrong answer to completion. Covers machine-decidable goals, loop types, plan/build/judge skeletons, and runaway prevention; mechanism wiring lives in autonomous-loops. Use when designing, writing, or checking an agent loop. 中文触发：写 loop、设计 loop、做一个 loop、检查 loop 对不对、loop 体检、loop 会不会跑飞、可判定目标、五个崩法、plan build judge。",
@@ -7612,6 +9576,284 @@
         }
       },
       "notice": "skills/loop-design-check/NOTICE"
+    },
+    {
+      "id": "mailtrap-email-integration",
+      "name": "mailtrap-email-integration",
+      "description": "Guides agents through integrating transactional email sending via Mailtrap's Email API, including sandbox testing, domain verification, and API authentication. Use when implementing email-sending features, debugging delivery issues, or setting up safe dev/staging email testing.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/mailtrap-email-integration",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "marketing"
+      ],
+      "chars": 3473,
+      "tokens": 869,
+      "sha256": "f94f0671d16488c545d6e40e1f138900465334f69ccb019ba453affa999938f8",
+      "has_scripts": false,
+      "flags": [
+        "email"
+      ],
+      "bundle": {
+        "files": 1,
+        "bytes": 3820
+      },
+      "meta": "skills/mailtrap-email-integration/meta.json",
+      "path": "skills/mailtrap-email-integration/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/mailtrap-email-integration/SKILL.md",
+          "sha256": "f94f0671d16488c545d6e40e1f138900465334f69ccb019ba453affa999938f8",
+          "name": "mailtrap-email-integration",
+          "description": "Guides agents through integrating transactional email sending via Mailtrap's Email API, including sandbox testing, domain verification, and API authentication. Use when implementing email-sending features, debugging delivery issues, or setting up safe dev/staging email testing."
+        }
+      },
+      "notice": "skills/mailtrap-email-integration/NOTICE"
+    },
+    {
+      "id": "make-interfaces-feel-better",
+      "name": "make-interfaces-feel-better",
+      "description": "Apply concrete design-engineering details that make interfaces feel polished. Use when reviewing or improving UI spacing, typography, borders, shadows, motion, hit areas, icons, text wrapping, and interaction states.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/make-interfaces-feel-better",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "design",
+        "code"
+      ],
+      "chars": 4491,
+      "tokens": 1123,
+      "sha256": "6adaa593a560364c14468baa772e66316c3e475e9e5bde8ab29698a99a2d057c",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 4795
+      },
+      "meta": "skills/make-interfaces-feel-better/meta.json",
+      "path": "skills/make-interfaces-feel-better/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/make-interfaces-feel-better/SKILL.md",
+          "sha256": "6adaa593a560364c14468baa772e66316c3e475e9e5bde8ab29698a99a2d057c",
+          "name": "make-interfaces-feel-better",
+          "description": "Apply concrete design-engineering details that make interfaces feel polished. Use when reviewing or improving UI spacing, typography, borders, shadows, motion, hit areas, icons, text wrapping, and interaction states."
+        }
+      },
+      "notice": "skills/make-interfaces-feel-better/NOTICE"
+    },
+    {
+      "id": "manim-video",
+      "name": "manim-video",
+      "description": "Build reusable Manim explainers for technical concepts, graphs, system diagrams, and product walkthroughs, then hand off to the wider ECC video stack if needed. Use when the user wants a clean animated explainer rather than a generic talking-head script.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/manim-video",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "design"
+      ],
+      "chars": 2586,
+      "tokens": 647,
+      "sha256": "baff3852e50bc96b7c8edb5029dc403aff1a1eb9703d1577f0a6c269e909c773",
+      "has_scripts": true,
+      "flags": [
+        "bundled_files"
+      ],
+      "bundle": {
+        "files": 2,
+        "bytes": 5803
+      },
+      "meta": "skills/manim-video/meta.json",
+      "path": "skills/manim-video/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/manim-video/SKILL.md",
+          "sha256": "baff3852e50bc96b7c8edb5029dc403aff1a1eb9703d1577f0a6c269e909c773",
+          "name": "manim-video",
+          "description": "Build reusable Manim explainers for technical concepts, graphs, system diagrams, and product walkthroughs, then hand off to the wider ECC video stack if needed. Use when the user wants a clean animated explainer rather than a generic talking-head script."
+        }
+      },
+      "notice": "skills/manim-video/NOTICE"
+    },
+    {
+      "id": "market-research",
+      "name": "market-research",
+      "description": "Conduct market research, competitive analysis, investor due diligence, and industry intelligence with source attribution and decision-oriented summaries. Use when the user wants market sizing, competitor comparisons, fund research, technology scans, or research that informs business decisions.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/market-research",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "marketing"
+      ],
+      "chars": 3448,
+      "tokens": 862,
+      "sha256": "f2ff274ea1c72e66369f9a991a6092f45c76443322d17b7a096006113e707079",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 3816
+      },
+      "meta": "skills/market-research/meta.json",
+      "path": "skills/market-research/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/market-research/SKILL.md",
+          "sha256": "f2ff274ea1c72e66369f9a991a6092f45c76443322d17b7a096006113e707079",
+          "name": "market-research",
+          "description": "Conduct market research, competitive analysis, investor due diligence, and industry intelligence with source attribution and decision-oriented summaries. Use when the user wants market sizing, competitor comparisons, fund research, technology scans, or research that informs business decisions."
+        }
+      },
+      "notice": "skills/market-research/NOTICE"
+    },
+    {
+      "id": "marketing-campaign",
+      "name": "marketing-campaign",
+      "description": "End-to-end marketing campaign planning and execution. Covers audience research, positioning, campaign angle definition, landing page copy, email sequences, social posts, ad copy, short-form video scripts, and content calendars. Use as the orchestration layer for multi-channel product launches. Use when planning or executing a multi-channel product launch, or producing landing page, email, social, or ad copy.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/marketing-campaign",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "marketing"
+      ],
+      "chars": 4759,
+      "tokens": 1190,
+      "sha256": "3d651a370faadf596b3a8bc5dc7e70f7bb65d43836300acf24bdb55fcada82b2",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 5293
+      },
+      "meta": "skills/marketing-campaign/meta.json",
+      "path": "skills/marketing-campaign/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/marketing-campaign/SKILL.md",
+          "sha256": "3d651a370faadf596b3a8bc5dc7e70f7bb65d43836300acf24bdb55fcada82b2",
+          "name": "marketing-campaign",
+          "description": "End-to-end marketing campaign planning and execution. Covers audience research, positioning, campaign angle definition, landing page copy, email sequences, social posts, ad copy, short-form video scripts, and content calendars. Use as the orchestration layer for multi-channel product launches. Use when planning or executing a multi-channel product launch, or producing landing page, email, social, or ad copy."
+        }
+      },
+      "notice": "skills/marketing-campaign/NOTICE"
+    },
+    {
+      "id": "master-agreement-generator",
+      "name": "master-agreement-generator",
+      "description": "Generate review drafts of counterparty master agreements from one template plus a JSON spec, with role-selected clauses and a Schedule A workflow limited to the executed agreement's notice authority. Use when you need reproducible drafting and separately reviewed execution preparation.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/master-agreement-generator",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "logistics"
+      ],
+      "chars": 11203,
+      "tokens": 2801,
+      "sha256": "40042e7fb1280a699f8844d9bcb6e4450b14e7cbc2ba5b8957a5da2e02cb9851",
+      "has_scripts": true,
+      "flags": [
+        "bundled_files",
+        "email"
+      ],
+      "bundle": {
+        "files": 4,
+        "bytes": 25863
+      },
+      "meta": "skills/master-agreement-generator/meta.json",
+      "path": "skills/master-agreement-generator/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/master-agreement-generator/SKILL.md",
+          "sha256": "40042e7fb1280a699f8844d9bcb6e4450b14e7cbc2ba5b8957a5da2e02cb9851",
+          "name": "master-agreement-generator",
+          "description": "Generate review drafts of counterparty master agreements from one template plus a JSON spec, with role-selected clauses and a Schedule A workflow limited to the executed agreement's notice authority. Use when you need reproducible drafting and separately reviewed execution preparation."
+        }
+      },
+      "notice": "skills/master-agreement-generator/NOTICE"
     },
     {
       "id": "mcp-dependency-review",
@@ -7752,6 +9994,51 @@
         }
       },
       "notice": "skills/megacave/NOTICE"
+    },
+    {
+      "id": "messages-ops",
+      "name": "messages-ops",
+      "description": "Evidence-first live messaging workflow for ECC. Use when the user wants to read texts or DMs, recover a recent one-time code, inspect a thread before replying, or prove which message source was actually checked.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/messages-ops",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "marketing"
+      ],
+      "chars": 2618,
+      "tokens": 655,
+      "sha256": "4ad85ce535ebc6583a6e8049095dd3c22e39ef443f0d6e6a5466e0b47cfc3136",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 2896
+      },
+      "meta": "skills/messages-ops/meta.json",
+      "path": "skills/messages-ops/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/messages-ops/SKILL.md",
+          "sha256": "4ad85ce535ebc6583a6e8049095dd3c22e39ef443f0d6e6a5466e0b47cfc3136",
+          "name": "messages-ops",
+          "description": "Evidence-first live messaging workflow for ECC. Use when the user wants to read texts or DMs, recover a recent one-time code, inspect a thread before replying, or prove which message source was actually checked."
+        }
+      },
+      "notice": "skills/messages-ops/NOTICE"
     },
     {
       "id": "migration",
@@ -7992,6 +10279,144 @@
       "notice": "skills/module-regression/NOTICE"
     },
     {
+      "id": "motion-advanced",
+      "name": "motion-advanced",
+      "description": "Advanced motion patterns for React / Next.js — drag & drop, gestures, text animations, SVG path drawing, custom hooks, imperative sequences (useAnimate), loaders, and the full API decision tree. Requires motion-foundations. Use when building drag and drop, gestures, text or SVG animation, or imperative animation sequences in React or Next.js.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/motion-advanced",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "design",
+        "code"
+      ],
+      "chars": 18274,
+      "tokens": 4569,
+      "sha256": "18f1af2dc9f531ff167b08542a237a28b1784d0e6f926a83b24472879de8a28e",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 18800
+      },
+      "meta": "skills/motion-advanced/meta.json",
+      "path": "skills/motion-advanced/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/motion-advanced/SKILL.md",
+          "sha256": "18f1af2dc9f531ff167b08542a237a28b1784d0e6f926a83b24472879de8a28e",
+          "name": "motion-advanced",
+          "description": "Advanced motion patterns for React / Next.js — drag & drop, gestures, text animations, SVG path drawing, custom hooks, imperative sequences (useAnimate), loaders, and the full API decision tree. Requires motion-foundations. Use when building drag and drop, gestures, text or SVG animation, or imperative animation sequences in React or Next.js."
+        }
+      },
+      "notice": "skills/motion-advanced/NOTICE"
+    },
+    {
+      "id": "motion-foundations",
+      "name": "motion-foundations",
+      "description": "Motion tokens, spring presets, performance rules, device adaptation, accessibility enforcement, and SSR safety for React / Next.js using motion/react. Foundation layer — all other motion skills depend on this. Use when setting up motion tokens, spring presets, reduced-motion handling, or SSR-safe animation in React or Next.js.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/motion-foundations",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "design",
+        "code"
+      ],
+      "chars": 9267,
+      "tokens": 2317,
+      "sha256": "892ce737035065bdc4583f0b344873aa3552b572809dc6c2b3d89f847577d9ba",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 9797
+      },
+      "meta": "skills/motion-foundations/meta.json",
+      "path": "skills/motion-foundations/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/motion-foundations/SKILL.md",
+          "sha256": "892ce737035065bdc4583f0b344873aa3552b572809dc6c2b3d89f847577d9ba",
+          "name": "motion-foundations",
+          "description": "Motion tokens, spring presets, performance rules, device adaptation, accessibility enforcement, and SSR safety for React / Next.js using motion/react. Foundation layer — all other motion skills depend on this. Use when setting up motion tokens, spring presets, reduced-motion handling, or SSR-safe animation in React or Next.js."
+        }
+      },
+      "notice": "skills/motion-foundations/NOTICE"
+    },
+    {
+      "id": "motion-patterns",
+      "name": "motion-patterns",
+      "description": "Production-ready animation patterns for React / Next.js — button, modal, toast, stagger, page transitions, exit animations, scroll, and layout — built on motion-foundations tokens and springs. Use when animating a specific UI element in React or Next.js — button, modal, toast, stagger, page transition, or scroll.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/motion-patterns",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "design",
+        "code"
+      ],
+      "chars": 12920,
+      "tokens": 3230,
+      "sha256": "eea3c88b8d3941fe2d83baccbb2aeed4b3d9d38e47b73ce8d56d7b188e8f126f",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 13418
+      },
+      "meta": "skills/motion-patterns/meta.json",
+      "path": "skills/motion-patterns/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/motion-patterns/SKILL.md",
+          "sha256": "eea3c88b8d3941fe2d83baccbb2aeed4b3d9d38e47b73ce8d56d7b188e8f126f",
+          "name": "motion-patterns",
+          "description": "Production-ready animation patterns for React / Next.js — button, modal, toast, stagger, page transitions, exit animations, scroll, and layout — built on motion-foundations tokens and springs. Use when animating a specific UI element in React or Next.js — button, modal, toast, stagger, page transition, or scroll."
+        }
+      },
+      "notice": "skills/motion-patterns/NOTICE"
+    },
+    {
       "id": "mybatis-patterns",
       "name": "mybatis-patterns",
       "description": "MyBatis and MyBatis-Spring patterns for mapper design, XML and annotation SQL, result mapping, dynamic SQL safety, transactions, batching, pagination, and query performance. Use when building or reviewing Java persistence code with MyBatis, Spring Boot, MyBatis-Spring, or MyBatis-based legacy applications.",
@@ -8230,6 +10655,186 @@
       "notice": "skills/nestjs-patterns/NOTICE"
     },
     {
+      "id": "netmiko-ssh-automation",
+      "name": "netmiko-ssh-automation",
+      "description": "Safe Python Netmiko patterns for read-only collection, bounded batch SSH, TextFSM parsing, guarded config changes, timeouts, and network automation error handling. Use when automating network device access with Python Netmiko, whether collecting state or pushing guarded config changes.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/netmiko-ssh-automation",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "network"
+      ],
+      "chars": 5677,
+      "tokens": 1420,
+      "sha256": "b0ccd5d42ad17b0145efc1b060e9498099e1825850e334f830d5446019871919",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 6046
+      },
+      "meta": "skills/netmiko-ssh-automation/meta.json",
+      "path": "skills/netmiko-ssh-automation/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/netmiko-ssh-automation/SKILL.md",
+          "sha256": "b0ccd5d42ad17b0145efc1b060e9498099e1825850e334f830d5446019871919",
+          "name": "netmiko-ssh-automation",
+          "description": "Safe Python Netmiko patterns for read-only collection, bounded batch SSH, TextFSM parsing, guarded config changes, timeouts, and network automation error handling. Use when automating network device access with Python Netmiko, whether collecting state or pushing guarded config changes."
+        }
+      },
+      "notice": "skills/netmiko-ssh-automation/NOTICE"
+    },
+    {
+      "id": "network-bgp-diagnostics",
+      "name": "network-bgp-diagnostics",
+      "description": "Diagnostics-only BGP troubleshooting patterns for neighbor state, route exchange, prefix policy, AS path inspection, and safe evidence collection. Use when a BGP neighbor is down, routes are missing, or prefix policy and AS path need inspection.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/network-bgp-diagnostics",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "network"
+      ],
+      "chars": 5312,
+      "tokens": 1328,
+      "sha256": "8394f5aa16e60a378a0142a7b7e20711374bf02578d4332b7f76e95620a1df03",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 5641
+      },
+      "meta": "skills/network-bgp-diagnostics/meta.json",
+      "path": "skills/network-bgp-diagnostics/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/network-bgp-diagnostics/SKILL.md",
+          "sha256": "8394f5aa16e60a378a0142a7b7e20711374bf02578d4332b7f76e95620a1df03",
+          "name": "network-bgp-diagnostics",
+          "description": "Diagnostics-only BGP troubleshooting patterns for neighbor state, route exchange, prefix policy, AS path inspection, and safe evidence collection. Use when a BGP neighbor is down, routes are missing, or prefix policy and AS path need inspection."
+        }
+      },
+      "notice": "skills/network-bgp-diagnostics/NOTICE"
+    },
+    {
+      "id": "network-config-validation",
+      "name": "network-config-validation",
+      "description": "Pre-deployment checks for router and switch configuration, including dangerous commands, duplicate addresses, subnet overlaps, stale references, management-plane risk, and IOS-style security hygiene. Use when reviewing a router or switch configuration before deployment.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/network-config-validation",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "network"
+      ],
+      "chars": 7371,
+      "tokens": 1843,
+      "sha256": "d59c8634c0316cd06550e2ed430fe9de99c1e0a455d5665ef140af388363a3a7",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 7727
+      },
+      "meta": "skills/network-config-validation/meta.json",
+      "path": "skills/network-config-validation/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/network-config-validation/SKILL.md",
+          "sha256": "d59c8634c0316cd06550e2ed430fe9de99c1e0a455d5665ef140af388363a3a7",
+          "name": "network-config-validation",
+          "description": "Pre-deployment checks for router and switch configuration, including dangerous commands, duplicate addresses, subnet overlaps, stale references, management-plane risk, and IOS-style security hygiene. Use when reviewing a router or switch configuration before deployment."
+        }
+      },
+      "notice": "skills/network-config-validation/NOTICE"
+    },
+    {
+      "id": "network-interface-health",
+      "name": "network-interface-health",
+      "description": "Diagnose interface errors, drops, CRCs, duplex mismatches, flapping, speed negotiation issues, and counter trends on routers, switches, and Linux hosts. Use when an interface shows errors, drops, CRCs, flapping, or a duplex or speed mismatch.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/network-interface-health",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "network"
+      ],
+      "chars": 5427,
+      "tokens": 1357,
+      "sha256": "cbdb9f3bf2b6697a77706bce133998ca3d9eecd6089e1a684576c294e5146e5d",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 5754
+      },
+      "meta": "skills/network-interface-health/meta.json",
+      "path": "skills/network-interface-health/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/network-interface-health/SKILL.md",
+          "sha256": "cbdb9f3bf2b6697a77706bce133998ca3d9eecd6089e1a684576c294e5146e5d",
+          "name": "network-interface-health",
+          "description": "Diagnose interface errors, drops, CRCs, duplex mismatches, flapping, speed negotiation issues, and counter trends on routers, switches, and Linux hosts. Use when an interface shows errors, drops, CRCs, flapping, or a duplex or speed mismatch."
+        }
+      },
+      "notice": "skills/network-interface-health/NOTICE"
+    },
+    {
       "id": "nextjs-turbopack",
       "name": "nextjs-turbopack",
       "description": "Next.js 16+ and Turbopack guidance — incremental Rust bundling, file-system caching, faster dev startup and HMR, Turbopack vs webpack tradeoffs, and the middleware.ts to proxy.ts filename change. Use when developing or debugging Next.js 16+ apps, diagnosing slow dev startup or hot reload, choosing between bundlers, or reviewing middleware/proxy file naming.",
@@ -8324,6 +10929,53 @@
         }
       },
       "notice": "skills/nodejs-keccak256/NOTICE"
+    },
+    {
+      "id": "nutrient-document-processing",
+      "name": "nutrient-document-processing",
+      "description": "Process, convert, OCR, extract, redact, sign, and fill documents using the Nutrient DWS API. Works with PDFs, DOCX, XLSX, PPTX, HTML, and images. Use when converting, OCRing, extracting from, redacting, signing, or filling documents via the Nutrient DWS API.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/nutrient-document-processing",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "research"
+      ],
+      "chars": 5674,
+      "tokens": 1419,
+      "sha256": "bd0438b2fc06173f71ad939ba81522577d3d167ba840e0c0a1130ecb84ae2647",
+      "has_scripts": false,
+      "flags": [
+        "email"
+      ],
+      "bundle": {
+        "files": 1,
+        "bytes": 6015
+      },
+      "meta": "skills/nutrient-document-processing/meta.json",
+      "path": "skills/nutrient-document-processing/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/nutrient-document-processing/SKILL.md",
+          "sha256": "bd0438b2fc06173f71ad939ba81522577d3d167ba840e0c0a1130ecb84ae2647",
+          "name": "nutrient-document-processing",
+          "description": "Process, convert, OCR, extract, redact, sign, and fill documents using the Nutrient DWS API. Works with PDFs, DOCX, XLSX, PPTX, HTML, and images. Use when converting, OCRing, extracting from, redacting, signing, or filling documents via the Nutrient DWS API."
+        }
+      },
+      "notice": "skills/nutrient-document-processing/NOTICE"
     },
     {
       "id": "nuxt4-patterns",
@@ -9498,6 +12150,51 @@
       "notice": "skills/postgres-patterns/NOTICE"
     },
     {
+      "id": "prediction-market-oracle-research",
+      "name": "prediction-market-oracle-research",
+      "description": "Research prediction markets as data sources or oracle signals for products, agents, dashboards, and corporate decision intelligence. Use for source-grounded analysis of market-implied probabilities, caveats, and integration patterns without investment advice. Use when evaluating prediction markets as a data source or oracle signal for a product, agent, or dashboard.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/prediction-market-oracle-research",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "research"
+      ],
+      "chars": 1850,
+      "tokens": 463,
+      "sha256": "d52d586f9e1a1aa86a49455f7cefb5377dd4c473740317c8d4ceb3912f4b21c8",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 2306
+      },
+      "meta": "skills/prediction-market-oracle-research/meta.json",
+      "path": "skills/prediction-market-oracle-research/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/prediction-market-oracle-research/SKILL.md",
+          "sha256": "d52d586f9e1a1aa86a49455f7cefb5377dd4c473740317c8d4ceb3912f4b21c8",
+          "name": "prediction-market-oracle-research",
+          "description": "Research prediction markets as data sources or oracle signals for products, agents, dashboards, and corporate decision intelligence. Use for source-grounded analysis of market-implied probabilities, caveats, and integration patterns without investment advice. Use when evaluating prediction markets as a data source or oracle signal for a product, agent, or dashboard."
+        }
+      },
+      "notice": "skills/prediction-market-oracle-research/NOTICE"
+    },
+    {
       "id": "prediction-market-risk-review",
       "name": "prediction-market-risk-review",
       "description": "Review prediction-market, basket, oracle, and trading-agent workflows for compliance, safety, data-quality, privacy, and execution risk. Use before any workflow handles venue auth, user portfolio data, API keys, or trade planning.",
@@ -9591,6 +12288,96 @@
       "notice": "skills/prisma-patterns/NOTICE"
     },
     {
+      "id": "product-capability",
+      "name": "product-capability",
+      "description": "Translate PRD intent, roadmap asks, or product discussions into an implementation-ready capability plan that exposes constraints, invariants, interfaces, and unresolved decisions before multi-service work starts. Use when the user needs an ECC-native PRD-to-SRS lane instead of vague planning prose.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/product-capability",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "marketing"
+      ],
+      "chars": 4064,
+      "tokens": 1016,
+      "sha256": "6ed20076a949efddd11fc541f5b413c294cc5e8063d0316360e930a29c13c70d",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 4436
+      },
+      "meta": "skills/product-capability/meta.json",
+      "path": "skills/product-capability/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/product-capability/SKILL.md",
+          "sha256": "6ed20076a949efddd11fc541f5b413c294cc5e8063d0316360e930a29c13c70d",
+          "name": "product-capability",
+          "description": "Translate PRD intent, roadmap asks, or product discussions into an implementation-ready capability plan that exposes constraints, invariants, interfaces, and unresolved decisions before multi-service work starts. Use when the user needs an ECC-native PRD-to-SRS lane instead of vague planning prose."
+        }
+      },
+      "notice": "skills/product-capability/NOTICE"
+    },
+    {
+      "id": "product-lens",
+      "name": "product-lens",
+      "description": "Validate the why before building through four product diagnostics — a YC-style product diagnostic that produces PRODUCT-BRIEF.md with a go/no-go recommendation, a founder review scoring product-market-fit signals, a user journey audit measuring time-to-value, and ICE feature prioritization. Use when pressure-testing product direction, choosing between features, sanity-checking a launch, or converting a vague idea into a product brief.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/product-lens",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "marketing"
+      ],
+      "chars": 2856,
+      "tokens": 714,
+      "sha256": "eac84aa5a29f818299b0b72839517bd7d94f04f6178d10d471a97486a0dca57f",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 3373
+      },
+      "meta": "skills/product-lens/meta.json",
+      "path": "skills/product-lens/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/product-lens/SKILL.md",
+          "sha256": "eac84aa5a29f818299b0b72839517bd7d94f04f6178d10d471a97486a0dca57f",
+          "name": "product-lens",
+          "description": "Validate the why before building through four product diagnostics — a YC-style product diagnostic that produces PRODUCT-BRIEF.md with a go/no-go recommendation, a founder review scoring product-market-fit signals, a user journey audit measuring time-to-value, and ICE feature prioritization. Use when pressure-testing product direction, choosing between features, sanity-checking a launch, or converting a vague idea into a product brief."
+        }
+      },
+      "notice": "skills/product-lens/NOTICE"
+    },
+    {
       "id": "production-audit",
       "name": "production-audit",
       "description": "Local-evidence production readiness audit for shipped apps, pre-launch reviews, post-merge checks, and \"what breaks in prod?\" questions without sending repo data to an external audit service. Use when auditing production readiness before launch, after a merge, or when asked what breaks in prod.",
@@ -9635,6 +12422,51 @@
         }
       },
       "notice": "skills/production-audit/NOTICE"
+    },
+    {
+      "id": "production-scheduling",
+      "name": "production-scheduling",
+      "description": "Codified expertise for production scheduling, job sequencing, line balancing, changeover optimization, and bottleneck resolution in discrete and batch manufacturing. Informed by production schedulers with 15+ years experience. Includes TOC/drum-buffer-rope, SMED, OEE analysis, disruption response frameworks, and ERP/MES interaction patterns. Use when scheduling production, resolving bottlenecks, optimizing changeovers, responding to disruptions, or balancing manufacturing lines.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "Apache-2.0",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/production-scheduling",
+        "upstream_licence": "Apache-2.0",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "logistics"
+      ],
+      "chars": 27775,
+      "tokens": 6944,
+      "sha256": "03ff0c6a604db37b998641d5574ecbb5f96afe9d47d3e519d95c524ab6edfb57",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 28542
+      },
+      "meta": "skills/production-scheduling/meta.json",
+      "path": "skills/production-scheduling/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/production-scheduling/SKILL.md",
+          "sha256": "03ff0c6a604db37b998641d5574ecbb5f96afe9d47d3e519d95c524ab6edfb57",
+          "name": "production-scheduling",
+          "description": "Codified expertise for production scheduling, job sequencing, line balancing, changeover optimization, and bottleneck resolution in discrete and batch manufacturing. Informed by production schedulers with 15+ years experience. Includes TOC/drum-buffer-rope, SMED, OEE analysis, disruption response frameworks, and ERP/MES interaction patterns. Use when scheduling production, resolving bottlenecks, optimizing changeovers, responding to disruptions, or balancing manufacturing lines."
+        }
+      },
+      "notice": "skills/production-scheduling/NOTICE"
     },
     {
       "id": "project-flow-ops",
@@ -9969,6 +12801,51 @@
         }
       },
       "notice": "skills/pytorch-patterns/NOTICE"
+    },
+    {
+      "id": "quality-nonconformance",
+      "name": "quality-nonconformance",
+      "description": "Quality control and non-conformance management for regulated manufacturing (FDA 21 CFR 820, IATF 16949, AS9100): NCR lifecycle and disposition, 5-Why/Ishikawa/fault-tree/8D root cause analysis, CAPA systems, SPC interpretation, AQL sampling, and supplier quality audits. Use when investigating non-conformances, performing root cause analysis, managing CAPAs, interpreting SPC data, or handling supplier quality issues.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "Apache-2.0",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/quality-nonconformance",
+        "upstream_licence": "Apache-2.0",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "logistics"
+      ],
+      "chars": 29551,
+      "tokens": 7388,
+      "sha256": "6fc9f8d2828795df985fde20a1ec086463948c9947dba9384ea214915daf67d6",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 30261
+      },
+      "meta": "skills/quality-nonconformance/meta.json",
+      "path": "skills/quality-nonconformance/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/quality-nonconformance/SKILL.md",
+          "sha256": "6fc9f8d2828795df985fde20a1ec086463948c9947dba9384ea214915daf67d6",
+          "name": "quality-nonconformance",
+          "description": "Quality control and non-conformance management for regulated manufacturing (FDA 21 CFR 820, IATF 16949, AS9100): NCR lifecycle and disposition, 5-Why/Ishikawa/fault-tree/8D root cause analysis, CAPA systems, SPC interpretation, AQL sampling, and supplier quality audits. Use when investigating non-conformances, performing root cause analysis, managing CAPAs, interpreting SPC data, or handling supplier quality issues."
+        }
+      },
+      "notice": "skills/quality-nonconformance/NOTICE"
     },
     {
       "id": "quarkus-patterns",
@@ -10777,6 +13654,53 @@
       "notice": "skills/regex-vs-llm-structured-text/NOTICE"
     },
     {
+      "id": "remotion-video-creation",
+      "name": "remotion-video-creation",
+      "description": "Best practices for Remotion - Video creation in React. 29 domain-specific rules covering 3D, animations, audio, captions, charts, transitions, and more. Use when building video in React with Remotion — animations, audio, captions, charts, or transitions.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/remotion-video-creation",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "design"
+      ],
+      "chars": 3249,
+      "tokens": 813,
+      "sha256": "ef5da8e66be61cbc7a23db8dbef60f5d6a4ef2d81197620549529d4f6bdfab24",
+      "has_scripts": false,
+      "flags": [
+        "bundled_files"
+      ],
+      "bundle": {
+        "files": 32,
+        "bytes": 78058
+      },
+      "meta": "skills/remotion-video-creation/meta.json",
+      "path": "skills/remotion-video-creation/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/remotion-video-creation/SKILL.md",
+          "sha256": "ef5da8e66be61cbc7a23db8dbef60f5d6a4ef2d81197620549529d4f6bdfab24",
+          "name": "remotion-video-creation",
+          "description": "Best practices for Remotion - Video creation in React. 29 domain-specific rules covering 3D, animations, audio, captions, charts, transitions, and more. Use when building video in React with Remotion — animations, audio, captions, charts, or transitions."
+        }
+      },
+      "notice": "skills/remotion-video-creation/NOTICE"
+    },
+    {
       "id": "repo-scan",
       "name": "repo-scan",
       "description": "Bootstrap pointer that installs the external repo-scan skill from a pinned, reviewable commit. Use when repo-scan must be installed before running its cross-stack source-code asset audit; this ECC pointer does not perform the audit itself.",
@@ -10868,6 +13792,96 @@
         }
       },
       "notice": "skills/requesting-code-review/NOTICE"
+    },
+    {
+      "id": "research-ops",
+      "name": "research-ops",
+      "description": "Evidence-first current-state research workflow for ECC. Use when the user wants fresh facts, comparisons, enrichment, or a recommendation built from current public evidence and any supplied local context.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/research-ops",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "research"
+      ],
+      "chars": 3334,
+      "tokens": 834,
+      "sha256": "82cb177f1cadea5364b58f81be7cce076f032c9086b20248597e4055fc92d632",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 3605
+      },
+      "meta": "skills/research-ops/meta.json",
+      "path": "skills/research-ops/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/research-ops/SKILL.md",
+          "sha256": "82cb177f1cadea5364b58f81be7cce076f032c9086b20248597e4055fc92d632",
+          "name": "research-ops",
+          "description": "Evidence-first current-state research workflow for ECC. Use when the user wants fresh facts, comparisons, enrichment, or a recommendation built from current public evidence and any supplied local context."
+        }
+      },
+      "notice": "skills/research-ops/NOTICE"
+    },
+    {
+      "id": "returns-reverse-logistics",
+      "name": "returns-reverse-logistics",
+      "description": "Codified expertise for returns authorization, receipt and inspection, disposition decisions, refund processing, fraud detection, and warranty claims management. Informed by returns operations managers with 15+ years experience. Includes grading frameworks, disposition economics, fraud pattern recognition, and vendor recovery processes. Use when handling product returns, reverse logistics, refund decisions, return fraud detection, or warranty claims.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "Apache-2.0",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/returns-reverse-logistics",
+        "upstream_licence": "Apache-2.0",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "logistics"
+      ],
+      "chars": 23972,
+      "tokens": 5993,
+      "sha256": "cf2c638b87b62b361c2bba0962074c9c623a98e34467c4ff492d686dab9d2b0f",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 24668
+      },
+      "meta": "skills/returns-reverse-logistics/meta.json",
+      "path": "skills/returns-reverse-logistics/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/returns-reverse-logistics/SKILL.md",
+          "sha256": "cf2c638b87b62b361c2bba0962074c9c623a98e34467c4ff492d686dab9d2b0f",
+          "name": "returns-reverse-logistics",
+          "description": "Codified expertise for returns authorization, receipt and inspection, disposition decisions, refund processing, fraud detection, and warranty claims management. Informed by returns operations managers with 15+ years experience. Includes grading frameworks, disposition economics, fraud pattern recognition, and vendor recovery processes. Use when handling product returns, reverse logistics, refund decisions, return fraud detection, or warranty claims."
+        }
+      },
+      "notice": "skills/returns-reverse-logistics/NOTICE"
     },
     {
       "id": "roundhouse-x402",
@@ -11199,6 +14213,278 @@
       "notice": "skills/santa-method/NOTICE"
     },
     {
+      "id": "scientific-db-openalex-database",
+      "name": "scientific-db-openalex-database",
+      "description": "OpenAlex REST API workflows for cross-disciplinary literature search, DOI/PMID lookup, open-access links, citation counts, and reproducible search logs. Use when a task needs scholarly works from every field (not only biomedicine), or needs to resolve a DOI, PMID or OpenAlex ID to full metadata.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/scientific-db-openalex-database",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "research"
+      ],
+      "chars": 6494,
+      "tokens": 1624,
+      "sha256": "84c38b38c6aa54d064c286274adebde9136fbc902e7ec660b685e9b85f3066a4",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 6881
+      },
+      "meta": "skills/scientific-db-openalex-database/meta.json",
+      "path": "skills/scientific-db-openalex-database/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/scientific-db-openalex-database/SKILL.md",
+          "sha256": "84c38b38c6aa54d064c286274adebde9136fbc902e7ec660b685e9b85f3066a4",
+          "name": "scientific-db-openalex-database",
+          "description": "OpenAlex REST API workflows for cross-disciplinary literature search, DOI/PMID lookup, open-access links, citation counts, and reproducible search logs. Use when a task needs scholarly works from every field (not only biomedicine), or needs to resolve a DOI, PMID or OpenAlex ID to full metadata."
+        }
+      },
+      "notice": "skills/scientific-db-openalex-database/NOTICE"
+    },
+    {
+      "id": "scientific-db-pubmed-database",
+      "name": "scientific-db-pubmed-database",
+      "description": "Direct PubMed and NCBI E-utilities search workflows for biomedical literature, MeSH queries, PMID lookup, citation retrieval, and API-backed literature monitoring. Use when a task needs biomedical literature from PubMed rather than general web search.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/scientific-db-pubmed-database",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "research"
+      ],
+      "chars": 4486,
+      "tokens": 1122,
+      "sha256": "e2532293961be7e7b71163415224139cd06dd29f5373e0e538cbcf7a5c8a556b",
+      "has_scripts": false,
+      "flags": [
+        "email"
+      ],
+      "bundle": {
+        "files": 1,
+        "bytes": 4827
+      },
+      "meta": "skills/scientific-db-pubmed-database/meta.json",
+      "path": "skills/scientific-db-pubmed-database/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/scientific-db-pubmed-database/SKILL.md",
+          "sha256": "e2532293961be7e7b71163415224139cd06dd29f5373e0e538cbcf7a5c8a556b",
+          "name": "scientific-db-pubmed-database",
+          "description": "Direct PubMed and NCBI E-utilities search workflows for biomedical literature, MeSH queries, PMID lookup, citation retrieval, and API-backed literature monitoring. Use when a task needs biomedical literature from PubMed rather than general web search."
+        }
+      },
+      "notice": "skills/scientific-db-pubmed-database/NOTICE"
+    },
+    {
+      "id": "scientific-db-uspto-database",
+      "name": "scientific-db-uspto-database",
+      "description": "USPTO patent and trademark data workflow for official record lookup, PatentSearch queries, TSDR checks, assignment data, and reproducible IP research logs. Use when a task needs official United States patent or trademark records from USPTO systems.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/scientific-db-uspto-database",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "research"
+      ],
+      "chars": 5994,
+      "tokens": 1499,
+      "sha256": "affe62d1de3103997d458241e137e227b1252b8ea706c785e4cfefc458cfb909",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 6331
+      },
+      "meta": "skills/scientific-db-uspto-database/meta.json",
+      "path": "skills/scientific-db-uspto-database/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/scientific-db-uspto-database/SKILL.md",
+          "sha256": "affe62d1de3103997d458241e137e227b1252b8ea706c785e4cfefc458cfb909",
+          "name": "scientific-db-uspto-database",
+          "description": "USPTO patent and trademark data workflow for official record lookup, PatentSearch queries, TSDR checks, assignment data, and reproducible IP research logs. Use when a task needs official United States patent or trademark records from USPTO systems."
+        }
+      },
+      "notice": "skills/scientific-db-uspto-database/NOTICE"
+    },
+    {
+      "id": "scientific-pkg-gget",
+      "name": "scientific-pkg-gget",
+      "description": "gget CLI and Python workflow for quick genomic database queries, sequence lookup, BLAST-style searches, enrichment checks, and reproducible bioinformatics evidence logs. Use when a task needs quick bioinformatics lookup across genomic reference databases with the gget CLI or Python package.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/scientific-pkg-gget",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "research"
+      ],
+      "chars": 4718,
+      "tokens": 1180,
+      "sha256": "4588c910b68d6213506857ff5bcbf141a5a64cd33a04f81e5f077b65b0e46832",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 5089
+      },
+      "meta": "skills/scientific-pkg-gget/meta.json",
+      "path": "skills/scientific-pkg-gget/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/scientific-pkg-gget/SKILL.md",
+          "sha256": "4588c910b68d6213506857ff5bcbf141a5a64cd33a04f81e5f077b65b0e46832",
+          "name": "scientific-pkg-gget",
+          "description": "gget CLI and Python workflow for quick genomic database queries, sequence lookup, BLAST-style searches, enrichment checks, and reproducible bioinformatics evidence logs. Use when a task needs quick bioinformatics lookup across genomic reference databases with the gget CLI or Python package."
+        }
+      },
+      "notice": "skills/scientific-pkg-gget/NOTICE"
+    },
+    {
+      "id": "scientific-thinking-literature-review",
+      "name": "scientific-thinking-literature-review",
+      "description": "Systematic literature-review workflow for academic, biomedical, technical, and scientific topics, including search planning, source screening, synthesis, citation checks, and evidence logging. Use when the task is to find, screen, synthesize, and cite a body of academic or technical literature.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/scientific-thinking-literature-review",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "research"
+      ],
+      "chars": 4834,
+      "tokens": 1209,
+      "sha256": "141ca7296ba86a12178a212b04d74d91ff714660591c20ea85667438d87849a3",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 5227
+      },
+      "meta": "skills/scientific-thinking-literature-review/meta.json",
+      "path": "skills/scientific-thinking-literature-review/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/scientific-thinking-literature-review/SKILL.md",
+          "sha256": "141ca7296ba86a12178a212b04d74d91ff714660591c20ea85667438d87849a3",
+          "name": "scientific-thinking-literature-review",
+          "description": "Systematic literature-review workflow for academic, biomedical, technical, and scientific topics, including search planning, source screening, synthesis, citation checks, and evidence logging. Use when the task is to find, screen, synthesize, and cite a body of academic or technical literature."
+        }
+      },
+      "notice": "skills/scientific-thinking-literature-review/NOTICE"
+    },
+    {
+      "id": "scientific-thinking-scholar-evaluation",
+      "name": "scientific-thinking-scholar-evaluation",
+      "description": "Structured scholarly-work evaluation for papers, proposals, literature reviews, methods sections, evidence quality, citation support, and research-writing feedback. Use when evaluating academic or scientific work — papers, proposals, methods sections, or evidence quality — against a repeatable rubric.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/scientific-thinking-scholar-evaluation",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "research"
+      ],
+      "chars": 4501,
+      "tokens": 1126,
+      "sha256": "910fd7a79101b48369abff84167e6b05aeac7d6e1ff9b8ee81c7e6c9c748a316",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 4906
+      },
+      "meta": "skills/scientific-thinking-scholar-evaluation/meta.json",
+      "path": "skills/scientific-thinking-scholar-evaluation/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/scientific-thinking-scholar-evaluation/SKILL.md",
+          "sha256": "910fd7a79101b48369abff84167e6b05aeac7d6e1ff9b8ee81c7e6c9c748a316",
+          "name": "scientific-thinking-scholar-evaluation",
+          "description": "Structured scholarly-work evaluation for papers, proposals, literature reviews, methods sections, evidence quality, citation support, and research-writing feedback. Use when evaluating academic or scientific work — papers, proposals, methods sections, or evidence quality — against a repeatable rubric."
+        }
+      },
+      "notice": "skills/scientific-thinking-scholar-evaluation/NOTICE"
+    },
+    {
       "id": "search-first",
       "name": "search-first",
       "description": "Research-before-coding workflow: search npm/PyPI, MCP servers, skills, and GitHub for existing tools before writing custom code, then adopt, extend, or build. Launches the researcher agent for non-trivial needs. Use when starting a feature, adding a dependency or integration, or about to write a utility that may already exist.",
@@ -11433,6 +14719,96 @@
       "notice": "skills/security-scan/NOTICE"
     },
     {
+      "id": "seo",
+      "name": "seo",
+      "description": "Audit, plan, and implement SEO improvements across technical SEO, on-page optimization, structured data, Core Web Vitals, and content strategy. Use when the user wants better search visibility, SEO remediation, schema markup, sitemap/robots work, or keyword mapping.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/seo",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "marketing"
+      ],
+      "chars": 3992,
+      "tokens": 998,
+      "sha256": "8cbaf19d36bd328e1181e176ce852577f8cbe570aa2d52fc1d82201c6a846a22",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 4320
+      },
+      "meta": "skills/seo/meta.json",
+      "path": "skills/seo/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/seo/SKILL.md",
+          "sha256": "8cbaf19d36bd328e1181e176ce852577f8cbe570aa2d52fc1d82201c6a846a22",
+          "name": "seo",
+          "description": "Audit, plan, and implement SEO improvements across technical SEO, on-page optimization, structured data, Core Web Vitals, and content strategy. Use when the user wants better search visibility, SEO remediation, schema markup, sitemap/robots work, or keyword mapping."
+        }
+      },
+      "notice": "skills/seo/NOTICE"
+    },
+    {
+      "id": "short-video-distribution",
+      "name": "short-video-distribution",
+      "description": "Ship a finished vertical video to TikTok, YouTube Shorts, and Instagram Reels. Checks the file against each platform's limits, writes native captions and titles, handles privacy and disclosure choices, gets explicit approval, then publishes through whichever path the user has (a connected publishing MCP server, the platform APIs, or a manual upload sheet) and returns the live links. Use after a video is rendered or edited and the user wants it posted as a Short, Reel, or TikTok.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/short-video-distribution",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "marketing"
+      ],
+      "chars": 7870,
+      "tokens": 1968,
+      "sha256": "1a4a7894c74efbb7b48b5b33bfd5762e7380b6dd67115b44d62ddf8bd11a31e5",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 8432
+      },
+      "meta": "skills/short-video-distribution/meta.json",
+      "path": "skills/short-video-distribution/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/short-video-distribution/SKILL.md",
+          "sha256": "1a4a7894c74efbb7b48b5b33bfd5762e7380b6dd67115b44d62ddf8bd11a31e5",
+          "name": "short-video-distribution",
+          "description": "Ship a finished vertical video to TikTok, YouTube Shorts, and Instagram Reels. Checks the file against each platform's limits, writes native captions and titles, handles privacy and disclosure choices, gets explicit approval, then publishes through whichever path the user has (a connected publishing MCP server, the platform APIs, or a manual upload sheet) and returns the live links. Use after a video is rendered or edited and the user wants it posted as a Short, Reel, or TikTok."
+        }
+      },
+      "notice": "skills/short-video-distribution/NOTICE"
+    },
+    {
       "id": "skill-comply",
       "name": "skill-comply",
       "description": "Visualize whether skills, rules, and agent definitions are actually followed — auto-generates scenarios at 3 prompt strictness levels, runs agents, classifies behavioral sequences, and reports compliance rates with full tool call timelines. Use when checking whether agents actually follow the skills, rules, and definitions they were given, rather than assuming they do.",
@@ -11621,6 +14997,96 @@
         }
       },
       "notice": "skills/skill-stocktake/NOTICE"
+    },
+    {
+      "id": "social-graph-ranker",
+      "name": "social-graph-ranker",
+      "description": "Weighted social-graph ranking for warm intro discovery, bridge scoring, and network gap analysis across X and LinkedIn. Use when the user wants the reusable graph-ranking engine itself, not the broader outreach or network-maintenance workflow layered on top of it.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/social-graph-ranker",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "marketing"
+      ],
+      "chars": 3797,
+      "tokens": 950,
+      "sha256": "e5b38f4998615a132f29f9d78e814c2316c05a942efe6395a05bd2812d8343d0",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 4156
+      },
+      "meta": "skills/social-graph-ranker/meta.json",
+      "path": "skills/social-graph-ranker/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/social-graph-ranker/SKILL.md",
+          "sha256": "e5b38f4998615a132f29f9d78e814c2316c05a942efe6395a05bd2812d8343d0",
+          "name": "social-graph-ranker",
+          "description": "Weighted social-graph ranking for warm intro discovery, bridge scoring, and network gap analysis across X and LinkedIn. Use when the user wants the reusable graph-ranking engine itself, not the broader outreach or network-maintenance workflow layered on top of it."
+        }
+      },
+      "notice": "skills/social-graph-ranker/NOTICE"
+    },
+    {
+      "id": "social-publisher",
+      "name": "social-publisher",
+      "description": "Agent-driven scheduling and publishing of social media posts across 13 platforms via SocialClaw. Use when the user wants to publish to X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit, WordPress, or Pinterest — or when managing campaigns, uploading media, or monitoring post delivery status.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/social-publisher",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "marketing"
+      ],
+      "chars": 4779,
+      "tokens": 1195,
+      "sha256": "281e71d4549a51b90147a0d26973eb9f2b70c03b11840393e15b0ef0ad1c1e47",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 5195
+      },
+      "meta": "skills/social-publisher/meta.json",
+      "path": "skills/social-publisher/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/social-publisher/SKILL.md",
+          "sha256": "281e71d4549a51b90147a0d26973eb9f2b70c03b11840393e15b0ef0ad1c1e47",
+          "name": "social-publisher",
+          "description": "Agent-driven scheduling and publishing of social media posts across 13 platforms via SocialClaw. Use when the user wants to publish to X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit, WordPress, or Pinterest — or when managing campaigns, uploading media, or monitoring post delivery status."
+        }
+      },
+      "notice": "skills/social-publisher/NOTICE"
     },
     {
       "id": "springboot-patterns",
@@ -12387,6 +15853,192 @@
       "notice": "skills/systematic-debugging/NOTICE"
     },
     {
+      "id": "taste",
+      "name": "taste",
+      "description": "Creative-direction layer for music videos and short-form edits in the angelcore / cloud-trance / hyperpop family — a named-genre aesthetic vocabulary, mood + color + light system, beat-synced editing grammar, and a pipeline chaining ECC's video skills from b-roll generation to distribution. Use when a video must feel intentional rather than merely functional — music videos, fancams, moodboard-driven reels, or giving AI-generated b-roll a coherent visual direction.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/taste",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "design"
+      ],
+      "chars": 14813,
+      "tokens": 3704,
+      "sha256": "9e53cfdde0e96e5cdbd4576d419f7dd014c5463ae5314d25a3ed34bb6230f0c7",
+      "has_scripts": false,
+      "flags": [
+        "bundled_files"
+      ],
+      "bundle": {
+        "files": 2,
+        "bytes": 20275
+      },
+      "meta": "skills/taste/meta.json",
+      "path": "skills/taste/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/taste/SKILL.md",
+          "sha256": "9e53cfdde0e96e5cdbd4576d419f7dd014c5463ae5314d25a3ed34bb6230f0c7",
+          "name": "taste",
+          "description": "Creative-direction layer for music videos and short-form edits in the angelcore / cloud-trance / hyperpop family — a named-genre aesthetic vocabulary, mood + color + light system, beat-synced editing grammar, and a pipeline chaining ECC's video skills from b-roll generation to distribution. Use when a video must feel intentional rather than merely functional — music videos, fancams, moodboard-driven reels, or giving AI-generated b-roll a coherent visual direction."
+        }
+      },
+      "notice": "skills/taste/NOTICE"
+    },
+    {
+      "id": "taste-application",
+      "name": "taste-application",
+      "description": "Generate new video against a distilled style pack and cut it into a finished piece - plan takes from the reference's cut rhythm, generate on fal, grade with the pack's measured LUT, cut at the measured cadence, weave in existing footage, composite overlay plates, mint 3D props, and verify the result numerically. Use when the user wants to make a video in a captured style, supplement existing footage, or assemble generated clips into a real edit.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/taste-application",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "design"
+      ],
+      "chars": 19205,
+      "tokens": 4802,
+      "sha256": "948f505e0e0adf064f805eb91d9a613e17bd987daad8d005d95a605e1dcacf16",
+      "has_scripts": true,
+      "flags": [
+        "bundled_files"
+      ],
+      "bundle": {
+        "files": 81,
+        "bytes": 774041
+      },
+      "meta": "skills/taste-application/meta.json",
+      "path": "skills/taste-application/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/taste-application/SKILL.md",
+          "sha256": "948f505e0e0adf064f805eb91d9a613e17bd987daad8d005d95a605e1dcacf16",
+          "name": "taste-application",
+          "description": "Generate new video against a distilled style pack and cut it into a finished piece - plan takes from the reference's cut rhythm, generate on fal, grade with the pack's measured LUT, cut at the measured cadence, weave in existing footage, composite overlay plates, mint 3D props, and verify the result numerically. Use when the user wants to make a video in a captured style, supplement existing footage, or assemble generated clips into a real edit."
+        }
+      },
+      "notice": "skills/taste-application/NOTICE"
+    },
+    {
+      "id": "taste-distillation",
+      "name": "taste-distillation",
+      "description": "Measure a set of reference videos into a reusable style pack - colour grade as a 3D LUT, cut rhythm as a shot-length distribution, hero stills, screen-blend overlay plates, and a text spec for a generative model. Use when the user wants to capture the look of reference footage, build a repeatable look, mint assets from references, or reproduce someone's grade and pacing.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/taste-distillation",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "design"
+      ],
+      "chars": 8646,
+      "tokens": 2162,
+      "sha256": "137f03c0ee22da291ea778e52596e2408059bd2ed8920afce4bb31c4af113765",
+      "has_scripts": true,
+      "flags": [
+        "bundled_files"
+      ],
+      "bundle": {
+        "files": 15,
+        "bytes": 184114
+      },
+      "meta": "skills/taste-distillation/meta.json",
+      "path": "skills/taste-distillation/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/taste-distillation/SKILL.md",
+          "sha256": "137f03c0ee22da291ea778e52596e2408059bd2ed8920afce4bb31c4af113765",
+          "name": "taste-distillation",
+          "description": "Measure a set of reference videos into a reusable style pack - colour grade as a 3D LUT, cut rhythm as a shot-length distribution, hero stills, screen-blend overlay plates, and a text spec for a generative model. Use when the user wants to capture the look of reference footage, build a repeatable look, mint assets from references, or reproduce someone's grade and pacing."
+        }
+      },
+      "notice": "skills/taste-distillation/NOTICE"
+    },
+    {
+      "id": "tasteforge-video",
+      "name": "tasteforge-video",
+      "description": "Use for file-driven multimodal image, video, and 3D-asset discovery; taste interviews; distill or apply workflows; style-pack validation; editable EDL/FCPXML export; provenance audits; and offline planning that must fail closed before provider generation.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/tasteforge-video",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "design"
+      ],
+      "chars": 14578,
+      "tokens": 3645,
+      "sha256": "26350c386f8ab77850f663a272c6b9848759e9ef694a0071b3cac07f0e050e69",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 14932
+      },
+      "meta": "skills/tasteforge-video/meta.json",
+      "path": "skills/tasteforge-video/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/tasteforge-video/SKILL.md",
+          "sha256": "26350c386f8ab77850f663a272c6b9848759e9ef694a0071b3cac07f0e050e69",
+          "name": "tasteforge-video",
+          "description": "Use for file-driven multimodal image, video, and 3D-asset discovery; taste interviews; distill or apply workflows; style-pack validation; editable EDL/FCPXML export; provenance audits; and offline planning that must fail closed before provider generation."
+        }
+      },
+      "notice": "skills/tasteforge-video/NOTICE"
+    },
+    {
       "id": "tdd-workflow",
       "name": "tdd-workflow",
       "description": "Test-driven development workflow: write a failing test first, watch it fail, implement the smallest change to green, then refactor with 80%+ coverage across unit, integration, and E2E tests. Use when writing a new feature, fixing a bug, refactoring, or when told to write failing tests first.",
@@ -13002,6 +16654,96 @@
       "notice": "skills/typescript-patterns/NOTICE"
     },
     {
+      "id": "ui-canvas",
+      "name": "ui-canvas",
+      "description": "Preview a UI component mockup in a local browser canvas where the human directly edits it (move, resize, edit text, delete, restyle), switches mobile/desktop/custom viewports, tests it, chats with you, and clicks Save and Finish. You then turn the exported edited markup into the production component. Use before committing or rebuilding a feature just to check a visual change.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/ui-canvas",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "design"
+      ],
+      "chars": 11732,
+      "tokens": 2933,
+      "sha256": "e75c751439b562915af8cc94039d0af03a1993f79c7ffbced83e974023f89380",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 12227
+      },
+      "meta": "skills/ui-canvas/meta.json",
+      "path": "skills/ui-canvas/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/ui-canvas/SKILL.md",
+          "sha256": "e75c751439b562915af8cc94039d0af03a1993f79c7ffbced83e974023f89380",
+          "name": "ui-canvas",
+          "description": "Preview a UI component mockup in a local browser canvas where the human directly edits it (move, resize, edit text, delete, restyle), switches mobile/desktop/custom viewports, tests it, chats with you, and clicks Save and Finish. You then turn the exported edited markup into the production component. Use before committing or rebuilding a feature just to check a visual change."
+        }
+      },
+      "notice": "skills/ui-canvas/NOTICE"
+    },
+    {
+      "id": "ui-demo",
+      "name": "ui-demo",
+      "description": "Record polished UI demo videos using Playwright. Use when the user asks to create a demo, walkthrough, screen recording, or tutorial video of a web application. Produces WebM videos with visible cursor, natural pacing, and professional feel.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/ui-demo",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "design"
+      ],
+      "chars": 14953,
+      "tokens": 3739,
+      "sha256": "4696a887dfe47ae46164fe409de8b8da64071a56c2e4c08fa9da319bebee92d2",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 15256
+      },
+      "meta": "skills/ui-demo/meta.json",
+      "path": "skills/ui-demo/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/ui-demo/SKILL.md",
+          "sha256": "4696a887dfe47ae46164fe409de8b8da64071a56c2e4c08fa9da319bebee92d2",
+          "name": "ui-demo",
+          "description": "Record polished UI demo videos using Playwright. Use when the user asks to create a demo, walkthrough, screen recording, or tutorial video of a web application. Produces WebM videos with visible cursor, natural pacing, and professional feel."
+        }
+      },
+      "notice": "skills/ui-demo/NOTICE"
+    },
+    {
       "id": "ui-to-vue",
       "name": "ui-to-vue",
       "description": "Use when the user has UI screenshots or design exports that need batch conversion into Vue 3 components, especially with Vant, Element Plus, or Ant Design Vue.",
@@ -13242,6 +16984,51 @@
       "notice": "skills/unified-memory/NOTICE"
     },
     {
+      "id": "unified-notifications-ops",
+      "name": "unified-notifications-ops",
+      "description": "Operate notifications as one ECC-native workflow across GitHub, Linear, desktop alerts, hooks, and connected communication surfaces. Use when the real problem is alert routing, deduplication, escalation, or inbox collapse.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/unified-notifications-ops",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "marketing"
+      ],
+      "chars": 5328,
+      "tokens": 1332,
+      "sha256": "e571b63ea64f9a981ad4e7f535a98e4614fa7fbdd068d29d729751599e1ecaa1",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 5630
+      },
+      "meta": "skills/unified-notifications-ops/meta.json",
+      "path": "skills/unified-notifications-ops/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/unified-notifications-ops/SKILL.md",
+          "sha256": "e571b63ea64f9a981ad4e7f535a98e4614fa7fbdd068d29d729751599e1ecaa1",
+          "name": "unified-notifications-ops",
+          "description": "Operate notifications as one ECC-native workflow across GitHub, Linear, desktop alerts, hooks, and connected communication surfaces. Use when the real problem is alert routing, deduplication, escalation, or inbox collapse."
+        }
+      },
+      "notice": "skills/unified-notifications-ops/NOTICE"
+    },
+    {
       "id": "using-git-worktrees",
       "name": "using-git-worktrees",
       "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback",
@@ -13470,6 +17257,148 @@
         }
       },
       "notice": "skills/verify-and-stop/NOTICE"
+    },
+    {
+      "id": "video-editing",
+      "name": "video-editing",
+      "description": "AI-assisted video editing workflows for cutting, structuring, and augmenting real footage. Covers the full pipeline from raw capture through FFmpeg, Remotion, ElevenLabs, fal.ai, and final polish in Descript or CapCut. Use when the user wants to edit video, cut footage, create vlogs, or build video content.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/video-editing",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "design"
+      ],
+      "chars": 11362,
+      "tokens": 2841,
+      "sha256": "e14091d1d4ca031ee39fac0b572487c73ebee9e7772b3338feba9adfd162f467",
+      "has_scripts": true,
+      "flags": [
+        "bundled_files"
+      ],
+      "bundle": {
+        "files": 13,
+        "bytes": 30416
+      },
+      "meta": "skills/video-editing/meta.json",
+      "path": "skills/video-editing/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/video-editing/SKILL.md",
+          "sha256": "e14091d1d4ca031ee39fac0b572487c73ebee9e7772b3338feba9adfd162f467",
+          "name": "video-editing",
+          "description": "AI-assisted video editing workflows for cutting, structuring, and augmenting real footage. Covers the full pipeline from raw capture through FFmpeg, Remotion, ElevenLabs, fal.ai, and final polish in Descript or CapCut. Use when the user wants to edit video, cut footage, create vlogs, or build video content."
+        }
+      },
+      "notice": "skills/video-editing/NOTICE"
+    },
+    {
+      "id": "videodb",
+      "name": "videodb",
+      "description": "Ingest, index, search, edit, and monitor video and audio with the VideoDB Python SDK — upload from files, URLs, or RTSP feeds, build spoken and scene indexes with timestamped search and playable clips, transcode and reframe, do timeline edits (subtitles, overlays, dubbing), and run real-time alerts on live streams or desktop capture. Use when working with video search, transcription, clipping, transcoding, streaming, or live video alerts.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/videodb",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "design"
+      ],
+      "chars": 13837,
+      "tokens": 3460,
+      "sha256": "3ee142fc2eec03631425c18890c9737d8d01d4e974c7f2b9a757221d078e8e6a",
+      "has_scripts": true,
+      "flags": [
+        "bundled_files",
+        "declares_tools"
+      ],
+      "bundle": {
+        "files": 12,
+        "bytes": 129318
+      },
+      "meta": "skills/videodb/meta.json",
+      "path": "skills/videodb/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/videodb/SKILL.md",
+          "sha256": "3ee142fc2eec03631425c18890c9737d8d01d4e974c7f2b9a757221d078e8e6a",
+          "name": "videodb",
+          "description": "Ingest, index, search, edit, and monitor video and audio with the VideoDB Python SDK — upload from files, URLs, or RTSP feeds, build spoken and scene indexes with timestamped search and playable clips, transcode and reframe, do timeline edits (subtitles, overlays, dubbing), and run real-time alerts on live streams or desktop capture. Use when working with video search, transcription, clipping, transcoding, streaming, or live video alerts."
+        }
+      },
+      "notice": "skills/videodb/NOTICE"
+    },
+    {
+      "id": "visa-doc-translate",
+      "name": "visa-doc-translate",
+      "description": "Translate visa document images (bank deposit, employment, income, and retirement certificates; HEIC, PNG, or JPG) into English via OCR and produce a bilingual PDF pairing the original image with a formatted certified-style translation. Use when a visa application needs a document translated to English, an official certificate OCR'd and translated, or a bilingual translation PDF for immigration paperwork.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/visa-doc-translate",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "logistics"
+      ],
+      "chars": 3649,
+      "tokens": 913,
+      "sha256": "0d20d885aec3c8c59d16077b0ffd2f308ce5da9eb54c6c75b61d2df7b4a185ca",
+      "has_scripts": false,
+      "flags": [
+        "bundled_files"
+      ],
+      "bundle": {
+        "files": 2,
+        "bytes": 5989
+      },
+      "meta": "skills/visa-doc-translate/meta.json",
+      "path": "skills/visa-doc-translate/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/visa-doc-translate/SKILL.md",
+          "sha256": "0d20d885aec3c8c59d16077b0ffd2f308ce5da9eb54c6c75b61d2df7b4a185ca",
+          "name": "visa-doc-translate",
+          "description": "Translate visa document images (bank deposit, employment, income, and retirement certificates; HEIC, PNG, or JPG) into English via OCR and produce a bilingual PDF pairing the original image with a formatted certified-style translation. Use when a visa application needs a document translated to English, an official certificate OCR'd and translated, or a bilingual translation PDF for immigration paperwork."
+        }
+      },
+      "notice": "skills/visa-doc-translate/NOTICE"
     },
     {
       "id": "vite-patterns",
@@ -13845,6 +17774,51 @@
         }
       },
       "notice": "skills/writing-skills/NOTICE"
+    },
+    {
+      "id": "x-api",
+      "name": "x-api",
+      "description": "X/Twitter API integration for posting tweets, threads, reading timelines, search, and analytics. Covers OAuth auth patterns, rate limits, and platform-native content posting. Use when the user wants to interact with X programmatically.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "catalog",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/x-api",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc",
+        "marketing"
+      ],
+      "chars": 7127,
+      "tokens": 1782,
+      "sha256": "b3c5ebd7a2f26b3c0477e22cf8e805b3ceaffdf72484d90a5fa55fa60afff96d",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 7438
+      },
+      "meta": "skills/x-api/meta.json",
+      "path": "skills/x-api/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/x-api/SKILL.md",
+          "sha256": "b3c5ebd7a2f26b3c0477e22cf8e805b3ceaffdf72484d90a5fa55fa60afff96d",
+          "name": "x-api",
+          "description": "X/Twitter API integration for posting tweets, threads, reading timelines, search, and analytics. Covers OAuth auth patterns, rate limits, and platform-native content posting. Use when the user wants to interact with X programmatically."
+        }
+      },
+      "notice": "skills/x-api/NOTICE"
     },
     {
       "id": "yoruba-localization-testing",

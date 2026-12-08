@@ -1,0 +1,38 @@
+{
+  "id": "returns-reverse-logistics",
+  "name": "returns-reverse-logistics",
+  "description": "Codified expertise for returns authorization, receipt and inspection, disposition decisions, refund processing, fraud detection, and warranty claims management. Informed by returns operations managers with 15+ years experience. Includes grading frameworks, disposition economics, fraud pattern recognition, and vendor recovery processes. Use when handling product returns, reverse logistics, refund decisions, return fraud detection, or warranty claims.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "Apache-2.0",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/returns-reverse-logistics",
+    "upstream_licence": "Apache-2.0",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "logistics"
+  ],
+  "chars": 23972,
+  "tokens": 5993,
+  "sha256": "cf2c638b87b62b361c2bba0962074c9c623a98e34467c4ff492d686dab9d2b0f",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 24668,
+      "sha256": "e5091d29cedd093a80321615d9670ebdb3c15856f3a99da644e07335167c86df"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

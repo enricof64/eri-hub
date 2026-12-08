@@ -10,7 +10,18 @@
         "skills/perl-testing/SKILL.md",
         "skills/python-testing/SKILL.md",
         "skills/continuous-learning-v2/scripts/detect-project.sh",
-        "skills/git-workflow/SKILL.md"
+        "skills/git-workflow/SKILL.md",
+        "skills/scientific-db-pubmed-database/SKILL.md"
+      ]
+    },
+    {
+      "rules": [
+        "private-ip"
+      ],
+      "paths": [
+        "skills/homelab-vlan-segmentation/SKILL.md",
+        "skills/homelab-pihole-dns/SKILL.md",
+        "skills/homelab-wireguard-vpn/SKILL.md"
       ]
     },
     {

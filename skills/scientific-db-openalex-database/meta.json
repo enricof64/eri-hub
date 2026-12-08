@@ -1,0 +1,38 @@
+{
+  "id": "scientific-db-openalex-database",
+  "name": "scientific-db-openalex-database",
+  "description": "OpenAlex REST API workflows for cross-disciplinary literature search, DOI/PMID lookup, open-access links, citation counts, and reproducible search logs. Use when a task needs scholarly works from every field (not only biomedicine), or needs to resolve a DOI, PMID or OpenAlex ID to full metadata.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/scientific-db-openalex-database",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "research"
+  ],
+  "chars": 6494,
+  "tokens": 1624,
+  "sha256": "84c38b38c6aa54d064c286274adebde9136fbc902e7ec660b685e9b85f3066a4",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 6881,
+      "sha256": "4a15e81704db628e135785e588aa7962045ad77487c00c5819be312245cd5efe"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "logistics-exception-management",
+  "name": "logistics-exception-management",
+  "description": "Codified freight-exception handling expertise for shipment delays, damages, losses, shortages, and carrier disputes, with escalation protocols, carrier-specific behaviors by mode, claims procedures, and eat-the-cost vs fight-the-claim judgment frameworks. Use when handling shipping exceptions, freight claims, delivery issues, or carrier disputes.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "Apache-2.0",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/logistics-exception-management",
+    "upstream_licence": "Apache-2.0",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "logistics"
+  ],
+  "chars": 16208,
+  "tokens": 4052,
+  "sha256": "faa4273d20db6d4a09b50286773bf27bcba592e191b0a2b43e46ed98b903065f",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 16818,
+      "sha256": "7a1723164c36771a57601ade98296293a864c608d189a459dfbe18ab2259b877"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

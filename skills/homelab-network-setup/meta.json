@@ -1,0 +1,40 @@
+{
+  "id": "homelab-network-setup",
+  "name": "homelab-network-setup",
+  "description": "Practical home and homelab network planning for gateways, switches, access points, IP ranges, DHCP reservations, DNS, cabling, and common beginner mistakes. Use when planning or fixing a home or homelab network — gateway, switch, AP, IP ranges, DHCP, DNS, or cabling.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/homelab-network-setup",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "network"
+  ],
+  "chars": 4081,
+  "tokens": 1021,
+  "sha256": "550fc7b73ebe3c8c6e0882ca0c050474200cf59e9cdfd2a8548defba03d428da",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 4432,
+      "sha256": "8104e87516857c7f773da9aba0dd13b61c3e490913adb4555d036614a9a937be"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "private_address"
+  ]
+}
