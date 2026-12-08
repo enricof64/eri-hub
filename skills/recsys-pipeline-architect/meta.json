@@ -1,0 +1,40 @@
+{
+  "id": "recsys-pipeline-architect",
+  "name": "recsys-pipeline-architect",
+  "description": "Design composable recommendation, ranking, and feed pipelines using the six-stage Source→Hydrator→Filter→Scorer→Selector→SideEffect framework popularized by xAI's open-sourced For You algorithm. Use this skill whenever the user is building any system that picks \"the top K items for a (user, context)\" — social feeds, content CMSs, RAG rerankers, task prioritizers, notification triage, search reranking, ad ranking.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/recsys-pipeline-architect",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "data",
+    "ml",
+    "code"
+  ],
+  "chars": 7214,
+  "tokens": 1804,
+  "sha256": "d2a0c69816d7986af45db7ad9ddaf04a17084b43cb49d03578cc2ea1068e745e",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 7788,
+      "sha256": "309fe65f0ffdb44b62005c63ab9f460ddbe813f994e010316f7a2e55fc52e436"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

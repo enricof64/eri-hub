@@ -1,0 +1,41 @@
+{
+  "id": "swift-protocol-di-testing",
+  "name": "swift-protocol-di-testing",
+  "description": "Protocol-based dependency injection for testable Swift code — mock file system, network, and external APIs using focused protocols and Swift Testing. Use when Swift code needs testing and file system, network, or external APIs must be mocked.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/swift-protocol-di-testing",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "mobile",
+    "swift",
+    "ios",
+    "code"
+  ],
+  "chars": 5786,
+  "tokens": 1447,
+  "sha256": "4b61717e3c310a86c921a9d19d98797bb8846d8464d0a8c7f6a64a28317a1c26",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 6112,
+      "sha256": "1e0b9fddf0a731956cdc686fb55dfa1862a5f172a5140299f4ec9d95c7a5e6e9"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

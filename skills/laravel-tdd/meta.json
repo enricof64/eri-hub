@@ -1,0 +1,42 @@
+{
+  "id": "laravel-tdd",
+  "name": "laravel-tdd",
+  "description": "Laravel testing strategies with PHPUnit, Pest, model factories, HTTP tests, Sanctum authentication testing, mocking, and coverage. Use when writing Laravel tests with PHPUnit or Pest, or driving a Laravel feature test-first.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/laravel-tdd",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "backend",
+    "php",
+    "code"
+  ],
+  "chars": 17555,
+  "tokens": 4389,
+  "sha256": "3e5044c72d3c4b745ec26e486d7e6bf6489ff372b84f7d33c528f0afcbf080e0",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 17863,
+      "sha256": "505fa6c5caad022a5db0c359aebdcdcce1ad16e5863dc13ef862aec48cfa1628"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "email"
+  ]
+}

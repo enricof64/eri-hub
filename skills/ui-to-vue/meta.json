@@ -1,0 +1,43 @@
+{
+  "id": "ui-to-vue",
+  "name": "ui-to-vue",
+  "description": "Use when the user has UI screenshots or design exports that need batch conversion into Vue 3 components, especially with Vant, Element Plus, or Ant Design Vue.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/ui-to-vue",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "web",
+    "vue",
+    "javascript",
+    "code"
+  ],
+  "chars": 4580,
+  "tokens": 1145,
+  "sha256": "0cc4381e8552d7e204f4b079653376e27128af32e61a8152a3dc0c06e1558c08",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 4809,
+      "sha256": "cb6c17f7ae28a53b31fb2904180521ccdaa31ad0deafa96c6b4f5b2f4bfea480"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "email"
+  ]
+}

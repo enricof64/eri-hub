@@ -1,0 +1,39 @@
+{
+  "id": "api-connector-builder",
+  "name": "api-connector-builder",
+  "description": "Build a new API connector or provider by matching the target repo's existing integration pattern exactly. Use when adding one more integration without inventing a second architecture.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/api-connector-builder",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "engineering",
+    "code"
+  ],
+  "chars": 2363,
+  "tokens": 591,
+  "sha256": "2c7931a8b4b18a4e78ff1c86bd91b2ec806f282f837d25af5ddd6b4c3e6fd01c",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 2664,
+      "sha256": "00a0d01e234f213d343f0040bbebd56e042978768ce5bb7117776a75bd9547e8"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

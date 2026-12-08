@@ -1,0 +1,43 @@
+{
+  "id": "dart-flutter-patterns",
+  "name": "dart-flutter-patterns",
+  "description": "Production-ready Dart and Flutter patterns covering null safety, immutable state with Freezed, async composition, widget architecture, state management (BLoC, Riverpod, Provider), GoRouter navigation with auth guards, Dio networking, error handling, and testing. Use when writing or reviewing Dart and Flutter code — state, widgets, navigation, networking, or architecture.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/dart-flutter-patterns",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "mobile",
+    "dart",
+    "flutter",
+    "code"
+  ],
+  "chars": 15507,
+  "tokens": 3877,
+  "sha256": "dfbf8bb7f0222dad08d24b267be68bad6a7d055e987170a10f20ba8d096360b4",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 16024,
+      "sha256": "43b6e45cc3f15d8de113ed2aa9884528a9207f83f6bb1901f72a712698705706"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "email"
+  ]
+}

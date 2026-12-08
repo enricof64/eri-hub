@@ -1,0 +1,41 @@
+{
+  "id": "nodejs-keccak256",
+  "name": "nodejs-keccak256",
+  "description": "Prevent Ethereum hashing bugs in JavaScript and TypeScript. Node's sha3-256 is NIST SHA3, not Ethereum Keccak-256, and silently breaks selectors, signatures, storage slots, and address derivation. Use when hashing for Ethereum in JavaScript or TypeScript, or when a selector, signature, storage slot, or derived address is wrong.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/nodejs-keccak256",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "backend",
+    "typescript",
+    "nodejs",
+    "code"
+  ],
+  "chars": 2550,
+  "tokens": 638,
+  "sha256": "7e71ac6b77015b5fa653230f2bbfa99d276d58ca11107e25ebb280434aebeb4b",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 2992,
+      "sha256": "973c1194e28b51f56895617abcbcca82a37d25282e7603700a6bf284459bebdb"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

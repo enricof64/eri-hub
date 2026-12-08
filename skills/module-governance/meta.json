@@ -1,0 +1,41 @@
+{
+  "id": "module-governance",
+  "name": "module-governance",
+  "description": "Establish or maintain a business module's local agent instructions, domain-context links, and interface ownership when implementing a new module or changing its responsibilities. Reuse project-level rules and existing ECC workflows; ordinary bug fixes, styling, and read-only design discussions do not start module documentation setup.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/module-governance",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "engineering",
+    "code"
+  ],
+  "chars": 6231,
+  "tokens": 1558,
+  "sha256": "67e00c92ead9826fd5bc4186781ec867771c7bd4c704bd1639f0c7b7cd82e5ba",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 6659,
+      "sha256": "9cf89d924847c5241d53f858181612ee76e1e5c2d4ad16afda03d3f4c8080e98"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "multiline_front_matter"
+  ]
+}

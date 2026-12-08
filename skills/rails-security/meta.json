@@ -1,0 +1,40 @@
+{
+  "id": "rails-security",
+  "name": "rails-security",
+  "description": "Ruby on Rails security practices for Rails 7.1+ and 8.x apps. Covers production configuration, authentication, authorization, strong parameters, SQL injection, XSS and output escaping, CSRF, file uploads, API security, credentials, untrusted boundaries, and dependency scanning. Use when reviewing or writing Rails authentication, authorization, input handling, uploads, or deployment configuration.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/rails-security",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "backend",
+    "ruby",
+    "code"
+  ],
+  "chars": 15634,
+  "tokens": 3909,
+  "sha256": "b94cbb1168a1bd28183f7d0812b1cf0be27e3af41f1b84e43efcb46cd319c39f",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 16124,
+      "sha256": "44c8a160b0afc449a0c190411200c4b9cdb4c553c612e84a6a8913ce804782e9"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

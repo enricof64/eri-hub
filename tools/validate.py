@@ -52,7 +52,7 @@ AGENT_FILES = {"agent.json", "meta.json", "README.md", "NOTICE"}
 MAX_SKILL_CHARS = 20000
 MAX_ALWAYS_CHARS = 6000
 MAX_PRESET_BYTES = 64000
-MAX_INDEX_BYTES = 131072             # brain-assist SKILLS_IMPORT_MAX_BYTES default
+MAX_INDEX_BYTES = 1_000_000          # ERI fetches the index with web.fetch (MAX_BYTES 2 MB); the 128 KiB figure is the single-SKILL.md cap
 MAX_VERBATIM_BYTES = 10_000_000     # one verbatim skill folder, all files
 
 # (name, regex) — applied to every tracked text file except this one.

@@ -1,0 +1,72 @@
+{
+  "id": "tinystruct-patterns",
+  "name": "tinystruct-patterns",
+  "description": "Expert guidance for developing with the tinystruct Java framework. Use when working on the tinystruct codebase or any project built on tinystruct — including generating the bin/dispatcher and bin/dispatcher.cmd launcher scripts when a project lacks them, creating Application classes, @Action-mapped routes, unit tests, ActionRegistry, HTTP/CLI dual-mode handling, the built-in HTTP server, the event system, JSON with Builder/Builders, database persistence with AbstractData, POJO generation, Server-Sent Events (SSE), file uploads, and outbound HTTP networking.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/tinystruct-patterns",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "engineering",
+    "code"
+  ],
+  "chars": 30655,
+  "tokens": 7664,
+  "sha256": "3f6e192731d3192b09ad3c24d4d5c8850b8fa9f11a1fe9976d403603d5b8beb9",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 31395,
+      "sha256": "acd1f6712f8f81423a8e61d4f4e774dbc0963f8c2a91c7fce7db77a35d07152c"
+    },
+    {
+      "path": "references/architecture.md",
+      "bytes": 4283,
+      "sha256": "6821df0fe22bfed26071e0a8386b47b820de7ff916275d6e0fffde6dc649a43e"
+    },
+    {
+      "path": "references/data-handling.md",
+      "bytes": 1893,
+      "sha256": "4f14344808d3468228cb2f99215c6a340f25e3e34217147709c60f579742bdcf"
+    },
+    {
+      "path": "references/database.md",
+      "bytes": 7371,
+      "sha256": "f258537d4882cb7dd5094946f43780c698b9a2c6d5016fa915995cdc9fc8191d"
+    },
+    {
+      "path": "references/routing.md",
+      "bytes": 2477,
+      "sha256": "5accd76c48394eeb0b8f97733c1e928a58c0ee28080951c66979b35b0029cd24"
+    },
+    {
+      "path": "references/system-usage.md",
+      "bytes": 2881,
+      "sha256": "6ff5f0ffab18340a298712e93170ff2e3207785c6ec3eb65b3e7f84cae2f06bf"
+    },
+    {
+      "path": "references/testing.md",
+      "bytes": 1988,
+      "sha256": "a4c82b7b9b9877049dcba49b8dbfd88e2713e32ad90ac37f598f9be6b2b864f4"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "bundled_files",
+    "email"
+  ]
+}

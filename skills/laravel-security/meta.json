@@ -1,0 +1,42 @@
+{
+  "id": "laravel-security",
+  "name": "laravel-security",
+  "description": "Laravel security best practices — authentication, authorization, Eloquent safety, CSRF, XSS prevention, API security, and secure deployment configurations. Use when reviewing Laravel auth, Eloquent safety, CSRF, XSS, API security, or deployment configuration.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/laravel-security",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "backend",
+    "php",
+    "code"
+  ],
+  "chars": 26477,
+  "tokens": 6620,
+  "sha256": "3f49c8ee5df3ba8933aa36179e87b9ff5e82bbedab2a3e0cd398844c467f2337",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 26827,
+      "sha256": "1300ff41c52cef3f868f651427aa331971c48a53fe1492e0024d0ae0468d3198"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "private_address"
+  ]
+}

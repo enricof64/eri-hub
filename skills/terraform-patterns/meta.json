@@ -1,0 +1,41 @@
+{
+  "id": "terraform-patterns",
+  "name": "terraform-patterns",
+  "description": "Terraform and OpenTofu infrastructure-as-code patterns for project layout, remote state, modules, variables, secrets, safe plan/apply workflows, and CI. Use when writing or reviewing .tf files, structuring modules or environments, configuring backends and state locking, or debugging plan drift, state, and provider errors.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/terraform-patterns",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "devops",
+    "code"
+  ],
+  "chars": 17261,
+  "tokens": 4316,
+  "sha256": "edc443180339ed5da7c43f3040ffde7ef343ddb2e75157afd962de5b976d5c8d",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 17777,
+      "sha256": "9e0639e9b04f66b42dee3ff7255e1486727da8b915f1c350420bd425d62d16e2"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "private_address"
+  ]
+}

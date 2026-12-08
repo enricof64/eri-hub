@@ -1,0 +1,39 @@
+{
+  "id": "kubernetes-patterns",
+  "name": "kubernetes-patterns",
+  "description": "Kubernetes workload patterns, resource management, RBAC, probes, autoscaling, ConfigMap/Secret handling, and kubectl debugging for production-grade deployments. Use when writing or reviewing Kubernetes manifests, or debugging probes, RBAC, autoscaling, resource limits, or pods that keep getting evicted.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/kubernetes-patterns",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "devops",
+    "code"
+  ],
+  "chars": 22114,
+  "tokens": 5529,
+  "sha256": "ba924b2bfc19d31634f405e40b7a9d9a9f818c8f04c09a5c9d8a08f1289ac4c5",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 22589,
+      "sha256": "b8245dbbe3e9cf690c1f13e830feae700c5ff4fee207cfb190d1de14bc47cdd3"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

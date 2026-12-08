@@ -1,0 +1,52 @@
+{
+  "id": "database-migrations",
+  "name": "database-migrations",
+  "description": "Safe, reversible database migration patterns: forward-only production changes, expand-contract zero-downtime renames, concurrent indexes, batched backfills, and per-tool workflows for PostgreSQL, Prisma, Drizzle, Kysely, Django, and golang-migrate. Use when writing a schema or data migration, adding a column or index to a large table, planning a rollback, or preparing a zero-downtime deploy.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/database-migrations",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "data",
+    "database",
+    "code"
+  ],
+  "chars": 15744,
+  "tokens": 3936,
+  "sha256": "cb4adfe5d8664cb4cefecef271f560f8d917a16e4990c3c2a03a585d683a9b7e",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 16232,
+      "sha256": "34c3735e759063f8a0c5c36a4974af7baf99c05b206c761a4e42e9584f5fb34f"
+    },
+    {
+      "path": "examples/postgres-add-column.sql",
+      "bytes": 2186,
+      "sha256": "6a55d77daa0c1277fa301d6dfd0da36f794bf75cfdb0b1f3cd18f1773aeab1c9"
+    },
+    {
+      "path": "examples/postgres-column-rename.sql",
+      "bytes": 3191,
+      "sha256": "67c65e3c824eac86c011b9830c76e4ffdb034fc44ae1ac291927e0f3562c86c1"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "bundled_files"
+  ]
+}

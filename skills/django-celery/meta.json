@@ -1,0 +1,48 @@
+{
+  "id": "django-celery",
+  "name": "django-celery",
+  "description": "Django + Celery async task patterns — configuration, task design, beat scheduling, retries, canvas workflows, monitoring, and testing. Use when adding background jobs, scheduled tasks, or async processing to a Django app.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/django-celery",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "backend",
+    "python",
+    "code"
+  ],
+  "chars": 15947,
+  "tokens": 3987,
+  "sha256": "33b8a54ad5b0c04747e3d396796cc4f434d6a5372ca8ab36511cf7d5f4a8b513",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 16254,
+      "sha256": "b00e8009253354d340953ecc0d429b8375b9122ad6cba444910b681f0a283461"
+    },
+    {
+      "path": "references/reliability.md",
+      "bytes": 3991,
+      "sha256": "cfa8320c652be9287b699a7382a4f2b59761abb61609e45c506d34d03d4ac6b6"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "bundled_files",
+    "email"
+  ]
+}

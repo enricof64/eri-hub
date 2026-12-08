@@ -5,7 +5,10 @@
         "email"
       ],
       "paths": [
-        "skills/jetpack-compose-performance/references/animation.md"
+        "skills/jetpack-compose-performance/references/animation.md",
+        "skills/kotlin-testing/SKILL.md",
+        "skills/perl-testing/SKILL.md",
+        "skills/python-testing/SKILL.md"
       ]
     },
     {

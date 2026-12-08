@@ -1,0 +1,40 @@
+{
+  "id": "godot-testing",
+  "name": "godot-testing",
+  "description": "Testing Godot 4 GDScript projects - a zero-dependency headless check scene, gdUnit4 and GUT suites, scene-runner tests, signal assertions, and CI commands. Use when adding tests to a Godot project, setting up CI, or proving a change did not break the game.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/godot-testing",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "games",
+    "godot",
+    "code"
+  ],
+  "chars": 8549,
+  "tokens": 2138,
+  "sha256": "a044c4706265433eea34ab22d7472a82de4f7a582003e2c65a37ee12f4a45bde",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 8861,
+      "sha256": "fdb58a17378f873dcc860f12aae4f903bc7e6813a88944d6c256b0fb37af45fa"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

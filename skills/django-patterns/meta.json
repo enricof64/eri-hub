@@ -1,0 +1,40 @@
+{
+  "id": "django-patterns",
+  "name": "django-patterns",
+  "description": "Django architecture patterns, REST API design with DRF, ORM best practices, caching, signals, middleware, and production-grade Django apps. Use when building or reviewing Django apps, DRF APIs, ORM queries, or caching.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "catalog",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/django-patterns",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc",
+    "backend",
+    "python",
+    "code"
+  ],
+  "chars": 20624,
+  "tokens": 5156,
+  "sha256": "06ae7e7bccfb0ce4a1c2bf71c13efd5940ac32bb00869d66e8193bf39fb29b3f",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 21116,
+      "sha256": "14abe2b635054dff872c07d4993057e614b48ac718c0431f1299931be7d69516"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}
