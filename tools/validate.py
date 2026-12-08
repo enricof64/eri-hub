@@ -295,6 +295,8 @@ def check_forbidden() -> None:
         p = ROOT / rel
         if rel in FORBIDDEN_EXEMPT or p.suffix not in TEXT_SUFFIXES or not p.is_file():
             continue
+        if rel.startswith("audits/") or rel == "tools/audit_upstream.py":
+            continue   # security reports quote the offending upstream lines on purpose; the audit tool holds the patterns
         # upstream files of a verbatim skill are reported as `flags`, not refused;
         # the hub's own meta.json and NOTICE there are still checked
         if any(rel.startswith(x) for x in verbatim) and rel.rsplit("/", 1)[-1] not in ("meta.json", "NOTICE"):

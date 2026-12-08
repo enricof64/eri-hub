@@ -124,3 +124,17 @@ adapted item, mention the new language in `source.changes`.
 - [ ] Language and tone consistent in every variant; description says when to use it;
       multilingual items have it and en complete and saying the same thing.
 - [ ] `build_index.py --check` and `validate.py` pass; gitleaks is green.
+
+## Import a third-party collection
+
+A whole upstream collection (for example `affaan-m/ECC`) is imported in this order, so a stranger can
+trust what they install:
+
+1. Clone it into an empty folder and **read only**; never run, install or import anything from it. Pin the commit.
+2. Audit it: `python3 tools/audit_upstream.py <clone> --repo owner/name --commit <sha> --reviewed audits/<name>/reviewed.json --out audits/<name>`.
+   Hard findings (hidden Unicode, pipe-to-shell or obfuscated execution in a script, credential reads,
+   persistence, exfiltration endpoints, real-looking secrets, destructive commands, native binaries) exclude an
+   item for good. Wording that looks like a prompt injection needs a human decision recorded with a reason in
+   `reviewed.json`. Every exclusion is listed in `audits/<name>/REPORT.md`.
+3. Import the passing skills byte-identical with `tools/import_verbatim.py`, tagged `collection:<name>`.
+4. Run `tools/build_index.py` and `tools/validate.py`; open the PR with the report.

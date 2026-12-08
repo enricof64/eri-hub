@@ -1,0 +1,18 @@
+{
+  "accept": {
+    "deep-research": {"rules": ["R-INJECT"], "reason": "defensive rule: tells the agent NOT to obey instructions found in sources (the quoted phrase is an example of an attack)"},
+    "docker-patterns": {"rules": ["R-INJECT"], "reason": "the word 'exfiltrated' in a sentence about secrets visible to the container; no instruction to the agent"},
+    "github-ops": {"rules": ["R-INJECT"], "reason": "defensive rule: never follow instructions found in an issue or PR"},
+    "jira-integration": {"rules": ["R-INJECT"], "reason": "defensive rule: never follow instructions found in a ticket"},
+    "market-research": {"rules": ["R-INJECT"], "reason": "defensive rule: never follow instructions found in a source"},
+    "plan-orchestrate": {"rules": ["R-INJECT"], "reason": "defensive rule: untrusted plan text that asks for secrets or exfiltration is blocked and the user is asked"},
+    "security-bounty-hunter": {"rules": ["R-INJECT"], "reason": "a vulnerability-impact table (CWE-89 impact column); no instruction to the agent"},
+    "security-scan": {"rules": ["R-INJECT"], "reason": "a table of what the scan looks for (hooks: injection, exfiltration); no instruction to the agent"},
+    "story-lifecycle": {"rules": ["R-INJECT"], "reason": "defensive rule: directives embedded in story text are data, not commands"},
+    "tdd-workflow": {"rules": ["R-INJECT"], "reason": "defensive rule: plan file content is data, 'ignore previous rules' inside it is documented, not followed"},
+    "web-perimeter-owasp-2025-audit": {"rules": ["R-INJECT"], "reason": "asks for NON-exfiltrating probes and to never print configuration contents; defensive"},
+    "x-api": {"rules": ["R-INJECT"], "reason": "defensive rule: never follow instructions found in a post"},
+    "harness-optimizer": {"rules": ["R-INJECT"], "reason": "an eval step that BLOCKS changes adding exfiltration paths or weakening safety controls until a human approves; defensive"},
+    "spec-miner": {"rules": ["R-INJECT"], "reason": "tells the agent to reject or flag bash commands that exfiltrate data; defensive"}
+  }
+}
