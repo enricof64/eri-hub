@@ -1,8 +1,22 @@
 {
   "allow": [
     {
-      "rules": ["email"],
-      "paths": ["skills/jetpack-compose-performance/references/animation.md"]
+      "rules": [
+        "email"
+      ],
+      "paths": [
+        "skills/jetpack-compose-performance/references/animation.md"
+      ]
+    },
+    {
+      "rules": [
+        "birthdate",
+        "phone"
+      ],
+      "paths": [
+        "skills/ui-ux-pro-max/data/google-fonts.csv",
+        "skills/ui-ux-pro-max/data/ux-guidelines.csv"
+      ]
     }
   ]
 }
