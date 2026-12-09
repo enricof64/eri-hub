@@ -380,6 +380,13 @@
           }
         }
       }
+    },
+    "crews": {
+      "type": "array",
+      "description": "The crew templates (crews/<id>/crew.json, copied as they are).",
+      "items": {
+        "$ref": "crew.schema.json"
+      }
     }
   }
 }

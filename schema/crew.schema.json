@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/enricof64/eri-hub/schema/crew.schema.json",
+  "$id": "https://raw.githubusercontent.com/enricof64/eri-hub/main/schema/crew.schema.json",
   "title": "Crew template",
   "description": "A team of agents (a lead and up to 5 slots) that references Hub agents by id. Data only: no tool, no secret, no machine.",
   "type": "object",
@@ -136,6 +136,19 @@
       ],
       "default": "classic",
       "description": "Default level of every member, ERI Code's own levels. An installed crew starts at this level but a person confirms any automatic level once."
+    },
+    "origin": {
+      "enum": [
+        "eri",
+        "community"
+      ],
+      "default": "community",
+      "description": "Who made the template: ERI itself or a community contributor."
+    },
+    "validated": {
+      "type": "boolean",
+      "default": false,
+      "description": "True once the ERI maintainers reviewed the template (agents, roles, flow). `origin: eri` is always validated."
     }
   }
 }

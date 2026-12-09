@@ -146,7 +146,7 @@ trust what they install:
 `crews/<id>/crew.json` + `README.md` (schema: [`schema/crew.schema.json`](schema/crew.schema.json)). A crew is a lead plus
 1-5 slots and a flow (`pipeline`, `fanout`, `review_loop`). Slots reference **agents of this hub by id** (`agent_hub`), never
 inline instructions, and only `chat` slots are installable. Data only: no tool, no secret, nothing that touches money or a
-machine. Run `python3 tools/validate.py`. Crews are not in `index.json` yet (ERI reads them from the folder).
+machine. Run `python3 tools/validate.py`. `origin` is `eri` for our own templates and `community` for a contribution; `validated: true` is set by the maintainers after review (it is what ERI's gallery shows as «Validated»). `tools/build_index.py` copies every crew into the `crews` array of `index.json`, which is how ERI Brain lists them live.
 
 ## Add a roster (a set of modes)
 

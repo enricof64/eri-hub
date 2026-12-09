@@ -21378,6 +21378,55 @@
       "notice": "agents/vue-reviewer/NOTICE"
     }
   ],
+  "crews": [
+    {
+      "id": "coding",
+      "name": "Coding crew",
+      "description": "Plan, write and review a change.",
+      "lead": {
+        "id": "lead",
+        "kind": "chat",
+        "agent_hub": "crew-lead",
+        "role": "Single point of contact: turn the request into a short plan, assign it to the members, check their evidence and answer the person with what was done and what was not."
+      },
+      "slots": [
+        {
+          "id": "planner",
+          "kind": "chat",
+          "agent_hub": "planner",
+          "role": "Produce a short, ordered plan of the change: files, risks, tests. Do not write the code."
+        },
+        {
+          "id": "writer",
+          "kind": "coding",
+          "agent_hub": "coder",
+          "role": "Implement the plan in a worktree and run the checks. If reviewer notes are given, fix every one of them."
+        },
+        {
+          "id": "reviewer",
+          "kind": "chat",
+          "agent_hub": "code-reviewer",
+          "role": "Review the change against the plan. Start your answer with APPROVED if it is fine, otherwise with CHANGES: and a numbered list of what to fix.",
+          "consent": "classic"
+        }
+      ],
+      "flow": {
+        "type": "review_loop",
+        "steps": [
+          "planner",
+          "writer",
+          "reviewer"
+        ],
+        "max_rounds": 2
+      },
+      "autonomy": "classic",
+      "max_parallel": 2,
+      "version": 1,
+      "licence": "MIT",
+      "origin": "eri",
+      "validated": true
+    }
+  ],
   "more": [
     {
       "path": "index-ecc-commands.json",

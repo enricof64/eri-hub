@@ -41,5 +41,7 @@
   "autonomy": "classic",
   "max_parallel": 2,
   "version": 1,
-  "licence": "MIT"
+  "licence": "MIT",
+  "origin": "eri",
+  "validated": true
 }

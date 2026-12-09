@@ -449,7 +449,8 @@ def with_catalog(readme: str, block: str) -> str:
     return readme[: a + len(CATALOG_BEGIN)] + "\n\n" + block + "\n" + readme[b:]
 
 
-def index_files(skills: List[Dict[str, Any]], agents: List[Dict[str, Any]]) -> Dict[Path, str]:
+def index_files(skills: List[Dict[str, Any]], agents: List[Dict[str, Any]],
+                crews: List[Dict[str, Any]] = ()) -> Dict[Path, str]:
     """index.json plus one index file per split collection (see SPLIT_COLLECTIONS)."""
     main: List[Dict[str, Any]] = []
     parts: Dict[str, List[Dict[str, Any]]] = {}
@@ -459,6 +460,8 @@ def index_files(skills: List[Dict[str, Any]], agents: List[Dict[str, Any]]) -> D
     head = {"format": "second-brain-hub/index", "version": 1, "repo": REPO}
     out: Dict[Path, str] = {}
     top = dict(head, skills=main, agents=agents)
+    if crews:
+        top["crews"] = list(crews)           # the templates, whole: a few KB each, data only (schema/crew.schema.json)
     more = [{"path": f, "collection": tag.split(":", 1)[1], "skills": len(parts[f]), "agents": 0}
             for tag, f in SPLIT_COLLECTIONS.items() if f in parts]
     if more:
@@ -485,7 +488,9 @@ def build() -> Dict[Path, str]:
         agents.append(entry)
         if "notice" in entry:
             notices.append((entry["path"], (d / "NOTICE").read_text(encoding="utf-8").strip()))
-    out.update(index_files(skills, agents))
+    crews = [load(d / "crew.json") for d in sorted((ROOT / "crews").iterdir()) if (d / "crew.json").is_file()] \
+        if (ROOT / "crews").is_dir() else []
+    out.update(index_files(skills, agents, crews))
     parts = [HEADER]
     for path, text in notices:
         parts.append(f"{'=' * 78}\n{path}\n{'=' * 78}\n\n{text}\n")
