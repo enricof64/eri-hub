@@ -18566,6 +18566,56 @@
       "notice": "agents/cpp-reviewer/NOTICE"
     },
     {
+      "id": "crew-lead",
+      "name": "Project lead",
+      "emoji": "📋",
+      "description": "Coordinator of a crew: turns the request into a short plan, assigns work to the members, checks their evidence, and reports to you. Asks only when blocked.",
+      "languages": [
+        "en",
+        "it"
+      ],
+      "multilingual": true,
+      "version": "1",
+      "licence": "MIT",
+      "source": {
+        "kind": "original",
+        "note": "Written for the hub as the lead of the coding crew; vocabulary from the team-agent-orchestration and plan-orchestrate skills, no text copied."
+      },
+      "authors": [
+        "ERI Hub contributors"
+      ],
+      "tags": [
+        "crew",
+        "coordination",
+        "project-management"
+      ],
+      "sha256": "13aec521d4424acbf4c74250f30a83a21b4964c06ea9a932fd253833a8bcb21c",
+      "requires": {
+        "eri_tools": [
+          "ask_brain",
+          "ask_user"
+        ],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/crew-lead/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/crew-lead/agent.json",
+          "sha256": "13aec521d4424acbf4c74250f30a83a21b4964c06ea9a932fd253833a8bcb21c",
+          "name": "Project lead",
+          "description": "Coordinator of a crew: turns the request into a short plan, assigns work to the members, checks their evidence, and reports to you. Asks only when blocked."
+        },
+        "it": {
+          "path": "agents/crew-lead/i18n/it.json",
+          "sha256": "fdc13d5ce6558d928d564dfe2b1e11330145a1f24ad7a32fa4ea89a231883225",
+          "name": "Capo progetto",
+          "description": "Coordinatore di una crew: trasforma la richiesta in un piano breve, assegna il lavoro ai membri, verifica le loro prove e riferisce a te. Chiede solo se bloccato."
+        }
+      }
+    },
+    {
       "id": "csharp-reviewer",
       "name": "C# Reviewer",
       "emoji": "🔍",

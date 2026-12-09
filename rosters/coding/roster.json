@@ -1,7 +1,7 @@
 {
   "id": "coding",
   "name": "Coding roster",
-  "description": "Ten ready-made specialists for coding work, with where each one runs. ERI Code (or a crew) can hand a request to one by name, as modes.",
+  "description": "Eleven ready-made specialists for coding work, with where each one runs. ERI Code (or a crew) can hand a request to one by name, as modes.",
   "version": 1,
   "licence": "MIT",
   "members": [
@@ -64,6 +64,12 @@
       "mode": "docs",
       "runs_on": "code",
       "summary": "Brings the documentation in line with the code."
+    },
+    {
+      "agent_hub": "crew-lead",
+      "mode": "lead",
+      "runs_on": "chat",
+      "summary": "Coordinates a crew: plans, assigns, checks evidence, reports."
     }
   ]
 }

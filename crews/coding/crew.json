@@ -5,8 +5,8 @@
   "lead": {
     "id": "lead",
     "kind": "chat",
-    "agent_hub": "chief-of-staff",
-    "role": "Frame the goal for the team and, at the end, answer the person with what was done."
+    "agent_hub": "crew-lead",
+    "role": "Single point of contact: turn the request into a short plan, assign it to the members, check their evidence and answer the person with what was done and what was not."
   },
   "slots": [
     {

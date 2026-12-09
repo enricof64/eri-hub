@@ -1,6 +1,6 @@
 # Coding crew
 
-A lead and three chat slots: **planner** (`planner`), **writer** (`code-architect`) and **reviewer** (`code-reviewer`),
+A lead (`crew-lead`, the Project lead) and three slots: **planner** (`planner`), **writer** (`code-architect`) and **reviewer** (`code-reviewer`),
 run as a review loop (plan, write, review; at most two rounds, the reviewer says `APPROVED` or `CHANGES:`). The lead
 frames the work and answers.
 
