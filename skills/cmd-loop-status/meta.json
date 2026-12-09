@@ -1,0 +1,43 @@
+{
+  "id": "cmd-loop-status",
+  "name": "loop-status (ECC command)",
+  "description": "Inspect active loop state, progress, failure signals, and recommended intervention.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/loop-status.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "agents",
+    "code",
+    "needs:ecc-runtime",
+    "needs:claude-code",
+    "needs:shell"
+  ],
+  "chars": 2510,
+  "tokens": 628,
+  "sha256": "57edb86cebf0509f50c54f8f0456887e99c509b77473dc9a25f47d72cf054fcb",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 2617,
+      "sha256": "74ca3ff7a7249f5d0bc7f87cdec882ef1f682ebc6567653eac5bb7ebaeae8b2e"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

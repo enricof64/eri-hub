@@ -1,0 +1,43 @@
+{
+  "id": "cmd-plan-prd",
+  "name": "plan-prd (ECC command)",
+  "description": "Generate a lean, problem-first PRD and hand off to /plan for implementation planning.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/plan-prd.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "agents",
+    "code",
+    "planning",
+    "needs:claude-code",
+    "needs:shell"
+  ],
+  "chars": 5142,
+  "tokens": 1286,
+  "sha256": "f77dd0e0dcdf43fc07b74c8d76fc89121b4b1994a20b08ac72753c00277140aa",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 5380,
+      "sha256": "eef91fc48d8725238e4a23625156efa046e8ba51fb03e97b4162a2aa7cfb66be"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

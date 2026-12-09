@@ -1,0 +1,41 @@
+{
+  "id": "cmd-gan-build",
+  "name": "gan-build (ECC command)",
+  "description": "Run a generator/evaluator build loop for implementation tasks with bounded iterations and scoring.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/gan-build.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "build",
+    "needs:claude-code"
+  ],
+  "chars": 3113,
+  "tokens": 779,
+  "sha256": "b45f65268c3add7700a665565794705c393018f09e259f3683a075bd38ffff3d",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 3253,
+      "sha256": "b3c4b47a40cfcdf386b9bff327a7237ea405e97fdafdc8cd421075dfd35175ea"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

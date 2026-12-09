@@ -1,0 +1,41 @@
+{
+  "id": "cmd-ecc-guide",
+  "name": "ecc-guide (ECC command)",
+  "description": "Navigate ECC's current agents, skills, commands, hooks, install profiles, and docs from the live repository surface. This is the slash-command entrypoint for that navigation; the ecc-guide skill covers the same map for on-demand use in conversation.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/ecc-guide.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "agents",
+    "code",
+    "needs:claude-code"
+  ],
+  "chars": 2893,
+  "tokens": 724,
+  "sha256": "cc1d5596f974507bfdde04437e9ee23881ef9d6f4e2aa51645db9349ee305dd6",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 3166,
+      "sha256": "e96cf0365e21f2b54270de6564593c274867ded288b86cd8e8a708b44d12d83d"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

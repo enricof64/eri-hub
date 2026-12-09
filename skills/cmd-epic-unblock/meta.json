@@ -1,0 +1,41 @@
+{
+  "id": "cmd-epic-unblock",
+  "name": "epic-unblock (ECC command)",
+  "description": "Sweep blocked epic issues and reopen anything whose dependencies are closed.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/epic-unblock.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "planning",
+    "needs:shell"
+  ],
+  "chars": 393,
+  "tokens": 99,
+  "sha256": "18503105220d10561cb416fa692b25e657d870acecb1c48c96c3c04ee3085e17",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 493,
+      "sha256": "48c1868f03b6ceda7a923d98c76206a35eefa91774a61a0d9d4c18ea5713a4e7"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

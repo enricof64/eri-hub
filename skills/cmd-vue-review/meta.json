@@ -1,0 +1,45 @@
+{
+  "id": "cmd-vue-review",
+  "name": "vue-review (ECC command)",
+  "description": "Comprehensive Vue.js code review for Composition API correctness, reactivity, composable patterns, template security, accessibility, and Vue-specific performance. Invokes the vue-reviewer agent (and typescript-reviewer alongside on .vue/.ts changes).",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/vue-review.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "web",
+    "vue",
+    "javascript",
+    "code",
+    "review",
+    "needs:git",
+    "needs:shell"
+  ],
+  "chars": 5535,
+  "tokens": 1384,
+  "sha256": "71094aa39343908096de3eadd50db33fe443845dbab6ae1bff6b81bed8079573",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 5813,
+      "sha256": "bd9fe40b1fc015a8d39a7db5e955ccd54f57eafb6e9db367a195dcd037b3c67a"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

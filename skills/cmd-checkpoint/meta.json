@@ -1,0 +1,42 @@
+{
+  "id": "cmd-checkpoint",
+  "name": "checkpoint (ECC command)",
+  "description": "Create, verify, or list workflow checkpoints after running verification checks.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/checkpoint.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "sessions",
+    "needs:claude-code",
+    "needs:shell"
+  ],
+  "chars": 1519,
+  "tokens": 380,
+  "sha256": "195dedbfbc1e6ecf20ee8435be3c80690860cf739636fc167b0de4fa0bfe1ccb",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 1622,
+      "sha256": "92926e49d18f18d52244f14d5f0962e69b2fc9c65dcf3b5775b1649a2aa494be"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

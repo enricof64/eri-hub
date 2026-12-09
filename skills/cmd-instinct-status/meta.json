@@ -1,0 +1,43 @@
+{
+  "id": "cmd-instinct-status",
+  "name": "instinct-status",
+  "description": "Show learned instincts (project + global) with confidence",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/instinct-status.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "learning",
+    "needs:ecc-runtime",
+    "needs:claude-code",
+    "needs:shell"
+  ],
+  "chars": 3096,
+  "tokens": 774,
+  "sha256": "da5c96b7f4ea8c21d779799f88b4b3e88aa89c635225abee2e42053ac8515700",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 3263,
+      "sha256": "7a99d6cf83c7a31f473fdda8a9be84d21ceb97ac51ba8802a7c768c7a2213c11"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

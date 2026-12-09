@@ -1,0 +1,43 @@
+{
+  "id": "cmd-code-review",
+  "name": "code-review (ECC command)",
+  "description": "Code review — local uncommitted changes or GitHub PR (pass PR number/URL for PR mode). Use for a step-by-step PRP-style checklist review; for a multi-agent pass use /review-pr, and for the adversarially-verified Workflow pass use /orch-review.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/code-review.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "review",
+    "needs:claude-code",
+    "needs:git",
+    "needs:shell"
+  ],
+  "chars": 7957,
+  "tokens": 1990,
+  "sha256": "93b7e9eb2856e13f6bb015b9204e65d945334bd82516e41e25b6bf792428b19d",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 8339,
+      "sha256": "498f466567103f5466098a6e3b69b2794e380b76645440292667285801a70858"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

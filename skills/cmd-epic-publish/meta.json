@@ -1,0 +1,41 @@
+{
+  "id": "cmd-epic-publish",
+  "name": "epic-publish (ECC command)",
+  "description": "Publish a validated epic update back to the issue and local cache.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/epic-publish.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "planning",
+    "needs:shell"
+  ],
+  "chars": 394,
+  "tokens": 99,
+  "sha256": "be3a4dc63d78e59bd7081532b6e52a66e9a9bb347149d08a1da8b26d0d9f44a6",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 484,
+      "sha256": "d13da877f7e0a4a632a7bbc2acf5e9fb1e28ad1d6b554f2c7cd7dd3198ce4cd4"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

@@ -1,0 +1,42 @@
+{
+  "id": "cmd-prp-commit",
+  "name": "prp-commit (ECC command)",
+  "description": "Quick commit with natural language file targeting — describe what to commit in plain English",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/prp-commit.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "planning",
+    "needs:git",
+    "needs:shell"
+  ],
+  "chars": 2843,
+  "tokens": 711,
+  "sha256": "26404fa7fec4f099342a665310e0720ab22db707c4788fd005cd877c09299127",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 3057,
+      "sha256": "b0714d5d50c87b645a47d31192ce13c216a3717d9a0f95b6cce21f9157e5a0be"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

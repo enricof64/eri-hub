@@ -1,0 +1,42 @@
+{
+  "id": "cmd-prp-plan",
+  "name": "prp-plan (ECC command)",
+  "description": "Create comprehensive feature implementation plan with codebase analysis and pattern extraction",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/prp-plan.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "planning",
+    "needs:claude-code",
+    "needs:shell"
+  ],
+  "chars": 13415,
+  "tokens": 3354,
+  "sha256": "989f1a4cd76b1cfd91fb40e77768cc69d97c434c781b6b7d7503fec7317dc15b",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 13917,
+      "sha256": "d7dfc27704dac9b98b8755e1324de141503565bbb39e236422307e8046af5acb"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "cmd-feature-dev",
+  "name": "feature-dev (ECC command)",
+  "description": "Guided feature development with codebase understanding and architecture focus",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/feature-dev.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "planning"
+  ],
+  "chars": 1181,
+  "tokens": 296,
+  "sha256": "750d7185e589d8f89d4314745ccf4b99bcb3051372a269788f7614c89f234c0f",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 1282,
+      "sha256": "b446c316f680a1ab709f2eabff15d5e88b57396f4581ea8b0f9260d04bd4be34"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

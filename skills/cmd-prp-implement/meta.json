@@ -1,0 +1,43 @@
+{
+  "id": "cmd-prp-implement",
+  "name": "prp-implement (ECC command)",
+  "description": "Execute an implementation plan with rigorous validation loops",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/prp-implement.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "planning",
+    "needs:claude-code",
+    "needs:git",
+    "needs:shell"
+  ],
+  "chars": 8775,
+  "tokens": 2194,
+  "sha256": "ab4500f13724cb820ce9a3cefe631a70ef74f336f5d5e7a612db077f7aaacb7c",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 8949,
+      "sha256": "c7b2715c7068a2457ad9d5da9bb9da51ad0a8f4ed2596806ff02825c5927590b"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

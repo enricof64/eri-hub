@@ -1,0 +1,45 @@
+{
+  "id": "cmd-multi-execute",
+  "name": "multi-execute (ECC command)",
+  "description": "Execute a multi-model implementation plan while preserving Claude as the only filesystem writer.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/multi-execute.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "planning",
+    "needs:ccg-workflow",
+    "needs:claude-code",
+    "needs:git",
+    "needs:shell",
+    "needs:mcp"
+  ],
+  "chars": 10871,
+  "tokens": 2718,
+  "sha256": "e83443fe932c4884cfcd2bfe2441590ae0732f6ed2a8c98690e071a4755e0d57",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 11013,
+      "sha256": "26bd2791fea77376866199dfe61fab3014a23563a507ac41cbdaa0a5b3ab02b4"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

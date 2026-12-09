@@ -1,0 +1,43 @@
+{
+  "id": "cmd-rust-build",
+  "name": "rust-build (ECC command)",
+  "description": "Fix Rust build errors, borrow checker issues, and dependency problems incrementally. Invokes the rust-build-resolver agent for minimal, surgical fixes.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/rust-build.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "backend",
+    "rust",
+    "code",
+    "build",
+    "needs:shell"
+  ],
+  "chars": 4397,
+  "tokens": 1100,
+  "sha256": "ae6ddcd334f3bc3c23de74a8aa4cecc23a2b3d8cfe4aafac4b3eba65878628cd",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 4578,
+      "sha256": "94f2eba2a0ea2d4178583ba86808cf7117d7e0bcf76dd3729f840cebcda01560"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

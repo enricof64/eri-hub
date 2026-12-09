@@ -1,0 +1,41 @@
+{
+  "id": "cmd-build-fix",
+  "name": "build-fix (ECC command)",
+  "description": "Detect the project build system and incrementally fix build/type errors with minimal safe changes.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/build-fix.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "build",
+    "needs:shell"
+  ],
+  "chars": 2291,
+  "tokens": 573,
+  "sha256": "981f2f87e649a4048902d6fd3da0838aed576c5ae8052526383319a425e09351",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 2423,
+      "sha256": "2620e3b8733d227205b0d48c3ac0b68db026c6bb97a3049bf927917d7eb51189"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

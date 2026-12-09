@@ -1,0 +1,43 @@
+{
+  "id": "cmd-evolve",
+  "name": "evolve",
+  "description": "Analyze instincts and suggest or generate evolved structures",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/evolve.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "learning",
+    "needs:ecc-runtime",
+    "needs:claude-code",
+    "needs:shell"
+  ],
+  "chars": 4398,
+  "tokens": 1100,
+  "sha256": "e005f4a478d693747b75e04a8f569be25917a5c33d39b6b5b23a59297ba659b1",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 4521,
+      "sha256": "c8f94e2d2517539fd3e3cf05edb5a7187a887d76f2c936798e93e546f8b30ebb"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

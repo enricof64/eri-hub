@@ -1,0 +1,45 @@
+{
+  "id": "cmd-go-test",
+  "name": "go-test (ECC command)",
+  "description": "Enforce TDD workflow for Go. Write table-driven tests first, then implement. Verify 80%+ coverage with go test -cover.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/go-test.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "backend",
+    "go",
+    "code",
+    "testing",
+    "needs:shell"
+  ],
+  "chars": 5479,
+  "tokens": 1370,
+  "sha256": "43f12eedc4b9abc23b4c721d910262ae6586faf119bbddfc7d6aee33f0bf8133",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 5635,
+      "sha256": "4e091753684305224b5b8f5f497cb66f14383530659a95b9d327f3c8b3b2c0e3"
+    }
+  ],
+  "has_scripts": false,
+  "flags": [
+    "email"
+  ]
+}

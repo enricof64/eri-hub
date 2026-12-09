@@ -1,0 +1,41 @@
+{
+  "id": "cmd-epic-validate",
+  "name": "epic-validate (ECC command)",
+  "description": "Validate epic readiness, dependencies, and coordination policy.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/epic-validate.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "planning",
+    "needs:shell"
+  ],
+  "chars": 417,
+  "tokens": 105,
+  "sha256": "6f46fce74460d8845c95615452e4a99d9d32f6022b08dedd6e0a748640f48679",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 504,
+      "sha256": "894516dd4de62c6c28254c841f11a6ae461869cb8e78c4eff984fb108c2d92ad"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

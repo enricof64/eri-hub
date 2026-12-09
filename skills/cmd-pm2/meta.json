@@ -1,0 +1,41 @@
+{
+  "id": "cmd-pm2",
+  "name": "pm2 (ECC command)",
+  "description": "Analyze a project and generate PM2 service commands for detected frontend, backend, or database services.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/pm2.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "needs:claude-code",
+    "needs:shell"
+  ],
+  "chars": 6569,
+  "tokens": 1643,
+  "sha256": "788b9170fd7aefb751079a6e37f2e4c8196ba545883a4de0327469de2152b2bf",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 6804,
+      "sha256": "daef0378434ae10f9c329d67854eb9750732dfe52d83e0c28fba30fcbda2323e"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

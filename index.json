@@ -21224,5 +21224,13 @@
       },
       "notice": "agents/vue-reviewer/NOTICE"
     }
+  ],
+  "more": [
+    {
+      "path": "index-ecc-commands.json",
+      "collection": "ecc-commands",
+      "skills": 99,
+      "agents": 0
+    }
   ]
 }

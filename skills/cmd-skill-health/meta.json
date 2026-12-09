@@ -1,0 +1,43 @@
+{
+  "id": "cmd-skill-health",
+  "name": "skill-health",
+  "description": "Show skill portfolio health dashboard with charts and analytics. Use for the quantitative usage/success-rate dashboard; for a qualitative compliance or quality audit use the skill-stocktake skill.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/skill-health.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "agents",
+    "code",
+    "learning",
+    "needs:ecc-runtime",
+    "needs:shell"
+  ],
+  "chars": 6206,
+  "tokens": 1552,
+  "sha256": "1b04d5be8fdd30dbc951bb7d311f4ea940456c5a3a5a4d6390e5a10937d4f42e",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 6467,
+      "sha256": "e64f12b3e922df96ccad1c90fa24d6cc68f5bd7f08d49973d573d5f80dc6e825"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

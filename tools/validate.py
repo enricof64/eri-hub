@@ -52,7 +52,7 @@ AGENT_FILES = {"agent.json", "meta.json", "README.md", "NOTICE"}
 MAX_SKILL_CHARS = 20000
 MAX_ALWAYS_CHARS = 6000
 MAX_PRESET_BYTES = 64000
-MAX_INDEX_BYTES = 1_000_000          # ERI fetches the index with web.fetch (MAX_BYTES 2 MB); the 128 KiB figure is the single-SKILL.md cap
+MAX_INDEX_BYTES = 1_000_000          # per index FILE; ERI reads up to SKILLS_HUB_INDEX_MAX_BYTES (1.9 MB) and web.fetch stops at 2 MB
 MAX_VERBATIM_BYTES = 10_000_000     # one verbatim skill folder, all files
 
 # (name, regex) — applied to every tracked text file except this one.
@@ -333,6 +333,15 @@ def check_readme_catalog() -> None:
         err("README.md", "catalog is stale: run python3 tools/build_index.py")
 
 
+def check_index_file(v, name: str, idx) -> None:
+    check_schema(v["index"], idx, name)
+    size = (ROOT / name).stat().st_size
+    if size > MAX_INDEX_BYTES:
+        err(name, f"{size} bytes: over {MAX_INDEX_BYTES}. ERI reads an index up to SKILLS_HUB_INDEX_MAX_BYTES "
+                  "(default 1.9 MB); the hub keeps every index file well under it: split a collection into its own "
+                  "file (SPLIT_COLLECTIONS in tools/build_index.py) and keep per-file data in meta.json")
+
+
 def main() -> int:
     v = validators()
     for d in sorted((ROOT / "skills").iterdir()) if (ROOT / "skills").is_dir() else []:
@@ -343,11 +352,17 @@ def main() -> int:
             check_agent(d, v)
     idx = load(ROOT / "index.json")
     if idx is not None:
-        check_schema(v["index"], idx, "index.json")
-        size = (ROOT / "index.json").stat().st_size
-        if size > MAX_INDEX_BYTES:
-            err("index.json", f"{size} bytes: ERI refuses an index over {MAX_INDEX_BYTES} "
-                              "(SKILLS_IMPORT_MAX_BYTES); keep per-file data in meta.json")
+        check_index_file(v, "index.json", idx)
+        for m in idx.get("more") or []:
+            part = load(ROOT / m.get("path", "")) if (ROOT / m.get("path", "")).is_file() else None
+            if part is None:
+                err("index.json", f"`more` lists {m.get('path')!r} but there is no such index file")
+                continue
+            check_index_file(v, m["path"], part)
+            if (len(part.get("skills") or []), len(part.get("agents") or [])) != (m.get("skills"), m.get("agents")):
+                err("index.json", f"`more` counts for {m['path']} differ from the file")
+            if part.get("more"):
+                err(m["path"], "a part index cannot list further parts")
     check_readme_catalog()
     check_forbidden()
     if errors:

@@ -1,0 +1,39 @@
+{
+  "id": "cmd-update-codemaps",
+  "name": "update-codemaps (ECC command)",
+  "description": "Scan project structure and generate token-lean architecture codemaps.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/update-codemaps.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code"
+  ],
+  "chars": 2379,
+  "tokens": 595,
+  "sha256": "a78a4dc9d2972f257533b80432e83d215da724c89166b66f25903c802266d80b",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 2488,
+      "sha256": "dee7709ae4044862fd947e17048f8af170145b70ac53dfe01caa672a903853ea"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

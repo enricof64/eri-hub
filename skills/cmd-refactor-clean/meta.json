@@ -1,0 +1,41 @@
+{
+  "id": "cmd-refactor-clean",
+  "name": "refactor-clean (ECC command)",
+  "description": "Safely identify and remove dead code with verification after each change.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/refactor-clean.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "needs:git",
+    "needs:shell"
+  ],
+  "chars": 2660,
+  "tokens": 665,
+  "sha256": "908fd13f6d22e350b30a7a72baa5302297692df21d23a7dfec4c49463adf95e3",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 2901,
+      "sha256": "be911e404a89e79cc878e20ba28b0feeacc2350db8710624622d88a453bf13db"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

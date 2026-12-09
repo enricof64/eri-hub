@@ -1,0 +1,45 @@
+{
+  "id": "cmd-react-review",
+  "name": "react-review (ECC command)",
+  "description": "Comprehensive React/JSX code review for hook correctness, render performance, server/client component boundaries, accessibility, and React-specific security. Invokes the react-reviewer agent (and typescript-reviewer alongside on TSX/JSX changes).",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/react-review.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "web",
+    "react",
+    "javascript",
+    "code",
+    "review",
+    "needs:git",
+    "needs:shell"
+  ],
+  "chars": 5546,
+  "tokens": 1387,
+  "sha256": "d3b4579c9e94922794e8dbe19a5a4afba29890ae98d8edb036a79e30a7dc8ddb",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 5820,
+      "sha256": "e2a41010af97104e3f6819b7a6ddc381b529c8b6a0cac46e8cfc13578dc51cde"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

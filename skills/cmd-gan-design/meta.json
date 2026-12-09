@@ -1,0 +1,39 @@
+{
+  "id": "cmd-gan-design",
+  "name": "gan-design (ECC command)",
+  "description": "Run a generator/evaluator design loop for frontend or visual work with bounded iterations and scoring.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/gan-design.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code"
+  ],
+  "chars": 1660,
+  "tokens": 415,
+  "sha256": "a1f38576684328fcfcc5a911f28fbd6877429818f123a9a43b2880a33e9e555d",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 1796,
+      "sha256": "0f0d80a171d4637b1cd38998f5f260cdc445473b7b81a170f50b8491103f9723"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

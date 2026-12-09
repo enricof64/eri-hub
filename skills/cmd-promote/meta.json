@@ -1,0 +1,43 @@
+{
+  "id": "cmd-promote",
+  "name": "promote",
+  "description": "Promote project-scoped instincts to global scope",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/promote.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "learning",
+    "needs:ecc-runtime",
+    "needs:claude-code",
+    "needs:shell"
+  ],
+  "chars": 1163,
+  "tokens": 291,
+  "sha256": "670b6cdf33585630a7e07e70ad2c7c35d81f1d26f3f4ae47feb0a6d5b0e2fcbb",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 1263,
+      "sha256": "8d2faf47b1322c24a1dfa221b2f5e85b9e766fcd1d460c157c472246a3b86846"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

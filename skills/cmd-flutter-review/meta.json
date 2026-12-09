@@ -1,0 +1,45 @@
+{
+  "id": "cmd-flutter-review",
+  "name": "flutter-review (ECC command)",
+  "description": "Review Flutter/Dart code for idiomatic patterns, widget best practices, state management, performance, accessibility, and security. Invokes the flutter-reviewer agent.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/flutter-review.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "mobile",
+    "dart",
+    "flutter",
+    "code",
+    "review",
+    "needs:git",
+    "needs:shell"
+  ],
+  "chars": 3742,
+  "tokens": 936,
+  "sha256": "995d7c196c679fc5035da95fb812baf5dbefc9fbee9311a20d3a4f43aa18a39c",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 3955,
+      "sha256": "631142330e5884cd0dae2d404d183b0dda4c5f6b1752a21e7d1e70b0be6d2e28"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

@@ -1,0 +1,43 @@
+{
+  "id": "cmd-projects",
+  "name": "projects",
+  "description": "List known projects and their instinct statistics",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/projects.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "planning",
+    "needs:ecc-runtime",
+    "needs:claude-code",
+    "needs:shell"
+  ],
+  "chars": 751,
+  "tokens": 188,
+  "sha256": "d14ead53fe46fafc14ff6777b96ddcae734f24d39c94c1d98471b891e8544161",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 853,
+      "sha256": "dc939242028d24119b985e6ad4fee3d6c8185f6bd19c716535384149bc9876f3"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

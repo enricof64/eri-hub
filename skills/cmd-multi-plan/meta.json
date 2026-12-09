@@ -1,0 +1,44 @@
+{
+  "id": "cmd-multi-plan",
+  "name": "multi-plan (ECC command)",
+  "description": "Create a multi-model (Codex + Antigravity) implementation plan without modifying production code. Requires the external ccg-workflow runtime, not part of the base ECC install (see Prerequisite below). Use when the user explicitly wants dual-model plan drafts; for a single-model plan with no extra runtime use /plan.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/multi-plan.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "planning",
+    "needs:ccg-workflow",
+    "needs:claude-code",
+    "needs:shell",
+    "needs:mcp"
+  ],
+  "chars": 9674,
+  "tokens": 2419,
+  "sha256": "e099dbbd280814a5b3e06721bfa9c7d56fc956161453fec84ded0c4981833514",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 10030,
+      "sha256": "127dac50706cf2b04e8819811655b97ef108a514fd74c2db7199f9c67b740119"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

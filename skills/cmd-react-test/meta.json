@@ -1,0 +1,44 @@
+{
+  "id": "cmd-react-test",
+  "name": "react-test (ECC command)",
+  "description": "Enforce TDD workflow for React. Write React Testing Library tests first (behavior-focused, accessibility-first), then implement components. Detects Vitest or Jest and verifies coverage targets.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/react-test.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "web",
+    "react",
+    "javascript",
+    "code",
+    "testing",
+    "needs:shell"
+  ],
+  "chars": 7091,
+  "tokens": 1773,
+  "sha256": "901a3ecf0d643bf0b0c969deb457cf998c1b93041fa1158168d48ac942802f5a",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 7335,
+      "sha256": "1c87ad417400006ad380bccc7c17b1f1fe71148f99f4a3015c0b6a7d5baf4edc"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

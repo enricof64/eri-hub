@@ -1,0 +1,40 @@
+{
+  "id": "cmd-aside",
+  "name": "aside (ECC command)",
+  "description": "Answer a quick side question without interrupting or losing context from the current task. Resume work automatically after answering.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/aside.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "sessions"
+  ],
+  "chars": 5759,
+  "tokens": 1440,
+  "sha256": "7e1a48e7fca0011613f3d36d2153f13faf4f666fee110992a9e315263b75247a",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 5946,
+      "sha256": "828d2739fce0b0d1cce5b5c69b277c445f21c853547e23b317d7fb0cb63ed800"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

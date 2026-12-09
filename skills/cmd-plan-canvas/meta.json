@@ -1,0 +1,42 @@
+{
+  "id": "cmd-plan-canvas",
+  "name": "plan-canvas (ECC command)",
+  "description": "Open a plan or HTML artifact in the browser Plan Canvas for annotate-and-approve review. This is a thin slash-command entrypoint over the plan-canvas skill, which covers the full workflow and rules.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/plan-canvas.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "agents",
+    "code",
+    "planning",
+    "needs:claude-code"
+  ],
+  "chars": 1506,
+  "tokens": 377,
+  "sha256": "c5fed6a525ca022889ca8ede056e4843c0c7c567e6b14a2e555ccabf2a807fdb",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 1810,
+      "sha256": "7c5869ed155e88a1bf78f760b983d958e913f2594752bd9c5f78134e32eaf1df"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

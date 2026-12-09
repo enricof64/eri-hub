@@ -1,0 +1,42 @@
+{
+  "id": "cmd-project-init",
+  "name": "project-init (ECC command)",
+  "description": "Detect a project's stack and produce a dry-run ECC onboarding plan using the repository's install manifests and stack mappings. Use to onboard ECC into a target project via a reviewable dry-run plan; for general feature discovery and navigation use the ecc-guide skill or /ecc-guide command instead.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/project-init.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "planning",
+    "needs:claude-code",
+    "needs:shell"
+  ],
+  "chars": 3923,
+  "tokens": 981,
+  "sha256": "a0b531b1f06cd7cc2c1d469c48dee4fa94974a7c0de86ce1dd62876ff001dd00",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 4246,
+      "sha256": "8e5638640704fedb6271a764036ab4f57bac11f5947a5241492e6b427092e674"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cmd-epic-claim",
+  "name": "epic-claim (ECC command)",
+  "description": "Claim an epic issue, stamp coordination state, and sync local ownership.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/epic-claim.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "planning",
+    "needs:shell"
+  ],
+  "chars": 512,
+  "tokens": 128,
+  "sha256": "c8765f0ae98b48e84208aa4db1fcc2ef41661c014698cd5fdb9510dab2a848b7",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 608,
+      "sha256": "fab151e31f5ed680cff1e171c65870ab18dbdd481fe5b94378dc57f98b0eb6ab"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

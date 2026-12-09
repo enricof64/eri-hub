@@ -1,0 +1,41 @@
+{
+  "id": "cmd-test-coverage",
+  "name": "test-coverage (ECC command)",
+  "description": "Analyze coverage, identify gaps, and generate missing tests toward the target threshold.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/test-coverage.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "testing",
+    "code",
+    "needs:shell"
+  ],
+  "chars": 2492,
+  "tokens": 623,
+  "sha256": "78bd0bac883dd873c58c1c5a16f9929e0034e90b45181b994023bf1cb1588864",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 2742,
+      "sha256": "f492c2dac27b98118cf965ae3071e044d7292ae9299e661bb01e2e6109d20711"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

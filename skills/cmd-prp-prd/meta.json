@@ -1,0 +1,41 @@
+{
+  "id": "cmd-prp-prd",
+  "name": "prp-prd (ECC command)",
+  "description": "Interactive PRD generator - problem-first, hypothesis-driven product spec with back-and-forth questioning",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/prp-prd.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "planning",
+    "needs:claude-code"
+  ],
+  "chars": 12185,
+  "tokens": 3047,
+  "sha256": "7879a89af304d60783ca0ef084585b68dad9f57f10765fb2bcee083d0efa0666",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 14093,
+      "sha256": "ccd0082c4df1395a272d735765a593891736c48a0bcfbf2f296f84eca5b8509b"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

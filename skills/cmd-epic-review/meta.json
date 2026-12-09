@@ -1,0 +1,41 @@
+{
+  "id": "cmd-epic-review",
+  "name": "epic-review (ECC command)",
+  "description": "Mark epic review requested, approved, or changes requested.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/epic-review.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "review",
+    "needs:shell"
+  ],
+  "chars": 436,
+  "tokens": 109,
+  "sha256": "b3bf2f77ea393f290d615bc66677be9591e4e0519cd9b820089320503d1998c8",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 519,
+      "sha256": "4c9ce11bb8d7375f6d2128e0883071ccbf4162df8ed445e565706983f6c17b42"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

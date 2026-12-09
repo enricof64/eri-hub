@@ -1,0 +1,42 @@
+{
+  "id": "cmd-cost-report",
+  "name": "cost-report (ECC command)",
+  "description": "Generate a local Claude Code cost report from the ECC cost-tracker metrics log. Use for a terminal summary or CSV export of tracked spend; the cost-tracking skill covers the same metrics log for on-demand cost/budget questions asked in conversation.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/cost-report.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "agents",
+    "code",
+    "needs:claude-code",
+    "needs:shell"
+  ],
+  "chars": 3792,
+  "tokens": 948,
+  "sha256": "ce84c8e65e2dd38a5282cfde4018b4432aa936a81ccbf6d07efa17175da08a87",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 4088,
+      "sha256": "c882e0e11372c5ac67e0b72ffa573c64363125504db53bc4025728cc1bdcd912"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

@@ -1,0 +1,43 @@
+{
+  "id": "cmd-prp-pr",
+  "name": "prp-pr (ECC command)",
+  "description": "Alias of /pr for the PRP workflow series. Use when creating a pull request mid-PRP workflow; otherwise use /pr.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/prp-pr.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "planning",
+    "needs:claude-code",
+    "needs:git",
+    "needs:shell"
+  ],
+  "chars": 4527,
+  "tokens": 1132,
+  "sha256": "1849a487109832c6bfb977cabdd05ef72050c65158d8e2f9e77b6e55c832c0b9",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 4747,
+      "sha256": "84dd61ed251511c4f2e83a3a5657698dd1f534edf388540ea07e79cd0a4170d4"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

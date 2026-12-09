@@ -1,0 +1,42 @@
+{
+  "id": "cmd-hookify-configure",
+  "name": "hookify-configure (ECC command)",
+  "description": "Enable or disable hookify rules interactively",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/hookify-configure.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "security",
+    "code",
+    "hooks",
+    "needs:claude-code"
+  ],
+  "chars": 321,
+  "tokens": 81,
+  "sha256": "6d77f5bbeaeda8a9b093fecb3bcfcf082f53e1f030895cf9b7f9148e66f02404",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 390,
+      "sha256": "a059c23f885d36e3597daa03b7bf77cbb79a2a87e5856ca4bede4eb3b816082a"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

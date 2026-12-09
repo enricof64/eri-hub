@@ -1,0 +1,43 @@
+{
+  "id": "cmd-orch-review",
+  "name": "orch-review (ECC command)",
+  "description": "Run the orch-review native Workflow over a diff (local changes or a GitHub PR) and report blocking vs advisory findings. Surface for the orch-review workflow. Use for a native-Workflow, adversarially-verified multi-dimension review with fan-out and dedup; for the step-by-step checklist pass use /code-review, and for the multi-agent pass use /review-pr.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/orch-review.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "agents",
+    "code",
+    "review",
+    "needs:git",
+    "needs:shell"
+  ],
+  "chars": 4082,
+  "tokens": 1021,
+  "sha256": "525bb9b2a1a9492e071b252b6f3030b741e8095612cc686e412ccd7ebb56777a",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 4560,
+      "sha256": "31b3f1bbd92fe47f093b9e87302c3aedffcf7fcb149a90f01b1ea585e9bdf990"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

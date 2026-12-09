@@ -1,0 +1,44 @@
+{
+  "id": "cmd-python-review",
+  "name": "python-review (ECC command)",
+  "description": "Comprehensive Python code review for PEP 8 compliance, type hints, security, and Pythonic idioms. Invokes the python-reviewer agent.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/python-review.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "backend",
+    "python",
+    "code",
+    "review",
+    "needs:git",
+    "needs:shell"
+  ],
+  "chars": 6495,
+  "tokens": 1624,
+  "sha256": "a50cc276b630807eef1ec0310abff182eef056e5a5bd326dce0597aa4a4abb2d",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 6657,
+      "sha256": "7982b50c59cad83941400a436c1d1001d73fe9bdba6cb84a3ac7c6d43f394c99"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

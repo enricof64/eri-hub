@@ -1,0 +1,42 @@
+{
+  "id": "cmd-quality-gate",
+  "name": "quality-gate (ECC command)",
+  "description": "Run the ECC formatter quality gate for a single file and report remediation steps.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/quality-gate.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "testing",
+    "code",
+    "needs:claude-code",
+    "needs:shell"
+  ],
+  "chars": 1803,
+  "tokens": 451,
+  "sha256": "b775b986780b253bc9c30c2f03c2716cfb5d5f382eb55471da9a9c28290dffe6",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 1909,
+      "sha256": "a3ed90f43a1cfc2cf9b85163ed22ddb6102c10f7ad4d02b76b4e2545e3330298"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

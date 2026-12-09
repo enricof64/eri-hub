@@ -1,0 +1,43 @@
+{
+  "id": "cmd-go-build",
+  "name": "go-build (ECC command)",
+  "description": "Fix Go build errors, go vet warnings, and linter issues incrementally. Invokes the go-build-resolver agent for minimal, surgical fixes.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/go-build.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "backend",
+    "go",
+    "code",
+    "build",
+    "needs:shell"
+  ],
+  "chars": 3633,
+  "tokens": 909,
+  "sha256": "ae3f74afb1d0c0c3a8a64fd08b7cf901e29527976c2bb47f752021e17c8bd15d",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 3792,
+      "sha256": "916659397d2e01f9bf211fca43a8a2f79eb73d6382fccd516b240b5d0e5f37a0"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

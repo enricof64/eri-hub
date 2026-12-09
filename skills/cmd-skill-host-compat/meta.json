@@ -1,0 +1,43 @@
+{
+  "id": "cmd-skill-host-compat",
+  "name": "skill-host-compat",
+  "description": "Lint ECC skills for Codex/Cursor-safe frontmatter and Claude-only substitutions before a skill PR.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/skill-host-compat.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "agents",
+    "code",
+    "learning",
+    "needs:ecc-runtime",
+    "needs:shell"
+  ],
+  "chars": 3928,
+  "tokens": 982,
+  "sha256": "b8902160745854178d0cc2a6739a8b76660668f0d5e0dd851d086bd46bb60ccd",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 4088,
+      "sha256": "817b39d16d42840dc28ec5725aa01d88b37574d2cb2afdb4d0e28db78823fd37"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

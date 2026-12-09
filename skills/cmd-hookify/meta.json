@@ -1,0 +1,42 @@
+{
+  "id": "cmd-hookify",
+  "name": "hookify (ECC command)",
+  "description": "Create hooks to prevent unwanted behaviors from conversation analysis or explicit instructions. Use to generate a new hook rule file from conversation analysis or a described behavior; the hookify-rules skill covers hookify rule syntax and patterns for authoring or editing rules directly.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/hookify.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "security",
+    "code",
+    "hooks",
+    "needs:claude-code"
+  ],
+  "chars": 1241,
+  "tokens": 311,
+  "sha256": "1a3175365376a811795a1beb2e051955c31beaf1d35e920d26175c694f3e3e4d",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 1554,
+      "sha256": "1e2297e2b80d9473a9af1b4999b9a67366e2337b16ba5022b88bf17ab7ca5130"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

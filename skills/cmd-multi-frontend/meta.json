@@ -1,0 +1,45 @@
+{
+  "id": "cmd-multi-frontend",
+  "name": "multi-frontend (ECC command)",
+  "description": "Run a frontend-focused multi-model workflow for components, layouts, animation, and UI polish.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/multi-frontend.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "planning",
+    "needs:ccg-workflow",
+    "needs:claude-code",
+    "needs:git",
+    "needs:shell",
+    "needs:mcp"
+  ],
+  "chars": 5522,
+  "tokens": 1381,
+  "sha256": "2a534398250e6f016c18979bfb6b3939e686fdee4a5883e065705da84eb8ec5f",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 5676,
+      "sha256": "6bd7aa24a69de287762f4b1b9bbb7e5b9267e5de565d4dd058979f9ff2bba068"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

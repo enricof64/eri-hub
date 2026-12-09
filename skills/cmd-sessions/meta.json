@@ -1,0 +1,44 @@
+{
+  "id": "cmd-sessions",
+  "name": "sessions (ECC command)",
+  "description": "Manage Claude Code session history, aliases, and session metadata.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/sessions.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "sessions",
+    "needs:ecc-runtime",
+    "needs:claude-code",
+    "needs:git",
+    "needs:shell"
+  ],
+  "chars": 18246,
+  "tokens": 4562,
+  "sha256": "b11b2ff1bbc2ebc7eff57a3d09d11456a139832c5f08be3c724fd04c385993fb",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 18644,
+      "sha256": "c605840846665ee89ce7c8897f458eab546c526e3f0a0523d766deb0a014ac60"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

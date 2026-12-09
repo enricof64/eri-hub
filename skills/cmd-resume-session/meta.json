@@ -1,0 +1,41 @@
+{
+  "id": "cmd-resume-session",
+  "name": "resume-session (ECC command)",
+  "description": "Load the most recent session file from ~/.claude/session-data/ and resume work with full context from where the last session ended.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/resume-session.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "sessions",
+    "needs:claude-code"
+  ],
+  "chars": 7536,
+  "tokens": 1884,
+  "sha256": "8bf583f2a37add22ceb886a94ab9e442b446f8ed2367751c4bb3cb2d3e23182e",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 8105,
+      "sha256": "b09bcb22feb10adbba50accd5dd97d09b60897aa94d05c6c12b6e579cb69cbac"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

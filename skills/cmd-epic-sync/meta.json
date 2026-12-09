@@ -1,0 +1,41 @@
+{
+  "id": "cmd-epic-sync",
+  "name": "epic-sync (ECC command)",
+  "description": "Sync epic issue bodies, labels, and local coordination snapshots from GitHub.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/epic-sync.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "planning",
+    "needs:shell"
+  ],
+  "chars": 416,
+  "tokens": 104,
+  "sha256": "9ee3e1562209a36745ebf71d31cc6ab583c0f877a2efce1439353c3301cad3b6",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 517,
+      "sha256": "b191bedc4bfafb8a03818042dbc87ed175930e27a042c112c219912626dceb79"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

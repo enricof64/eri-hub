@@ -1,0 +1,41 @@
+{
+  "id": "cmd-auto-update",
+  "name": "auto-update (ECC command)",
+  "description": "Pull the latest ECC repo changes and reinstall the current managed targets.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/auto-update.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "needs:ecc-runtime",
+    "needs:shell"
+  ],
+  "chars": 2420,
+  "tokens": 605,
+  "sha256": "9d82d0f91e7a7b1f5f838ec1f12637513055e45ba4ace37ec245da0b5bbcc710",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 2550,
+      "sha256": "62d0ba8ffb66b721b2246420239a0932a7edc38ab143651d06a49c7e989fb443"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

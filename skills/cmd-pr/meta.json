@@ -1,0 +1,42 @@
+{
+  "id": "cmd-pr",
+  "name": "pr (ECC command)",
+  "description": "Create a GitHub PR from current branch with unpushed commits — discovers templates, analyzes changes, pushes",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/pr.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "needs:claude-code",
+    "needs:git",
+    "needs:shell"
+  ],
+  "chars": 4603,
+  "tokens": 1151,
+  "sha256": "5eebd6fc546362ce8daf52a91ab4aaa53be15c586beeb70673e5a1473ae8dfef",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 4826,
+      "sha256": "52405eef320c18004d2bbd3b803ffdf944a146fcec90cbc376c00397cfa27530"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

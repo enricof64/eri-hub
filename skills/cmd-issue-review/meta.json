@@ -1,0 +1,43 @@
+{
+  "id": "cmd-issue-review",
+  "name": "issue-review (ECC command)",
+  "description": "Review a GitHub issue the way /code-review reviews a PR — verify the report against the codebase, find duplicates and prior fixes, score completeness, assign severity, and draft a reply. Posting is opt-in. Pass an issue number, URL, or owner/repo#N.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/issue-review.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "agents",
+    "code",
+    "review",
+    "needs:claude-code",
+    "needs:git"
+  ],
+  "chars": 2981,
+  "tokens": 746,
+  "sha256": "8de84c19055dd80a1b326f66c7df0bfb0ced1bf46b2475c63aa8b6860a2ba3da",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 3337,
+      "sha256": "a58cbffadb3fad1948ff3e0845824c12ff9e3d16cb5ca868d32390262b22adb4"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

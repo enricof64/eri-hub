@@ -1,0 +1,41 @@
+{
+  "id": "cmd-orch-fix-defect",
+  "name": "orch-fix-defect (ECC command)",
+  "description": "Orchestrate fixing a bug — reproduce it as a failing regression test, fix to green, review, gated commit. Wrapper for the orch-fix-defect skill.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/orch-fix-defect.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "agents",
+    "code",
+    "planning"
+  ],
+  "chars": 1098,
+  "tokens": 275,
+  "sha256": "55eda33703fee9382ef50a445806ef68014e3df76d925274fb552a224d0c366d",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 1272,
+      "sha256": "9f1269a9103f49425fa24303b82846a170093e2ddf32d95b4dc12b14690652a0"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

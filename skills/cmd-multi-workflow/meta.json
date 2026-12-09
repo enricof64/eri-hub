@@ -1,0 +1,44 @@
+{
+  "id": "cmd-multi-workflow",
+  "name": "multi-workflow (ECC command)",
+  "description": "Run a full multi-model development workflow with research, planning, execution, optimization, and review.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/multi-workflow.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "planning",
+    "needs:ccg-workflow",
+    "needs:claude-code",
+    "needs:shell",
+    "needs:mcp"
+  ],
+  "chars": 7854,
+  "tokens": 1964,
+  "sha256": "8bd9e6f49459f6a90437ef35f00a9324ee7a9d611b6d1a87eabd318cecd18307",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 8027,
+      "sha256": "d2e3978fcd9f16ec9825ee02269ac0617d6fb1eb7962aecbaffd1c07108133bb"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

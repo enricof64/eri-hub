@@ -1,0 +1,40 @@
+{
+  "id": "cmd-token-card",
+  "name": "token-card (ECC command)",
+  "description": "Render a token-usage stat card from local agent session logs and commit it to the repo. Invokes the token-card skill.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/token-card.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "agents",
+    "code"
+  ],
+  "chars": 920,
+  "tokens": 230,
+  "sha256": "d4469112bb5947c789a1b0d3191497665fbc8406dfeaceb8b4597755e2ff9752",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 1133,
+      "sha256": "cad2f65d77a286cf499a5102f2d573fd8cc24ef5c29e44a8e66f8ae2ce45e12c"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

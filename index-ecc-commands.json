@@ -1,0 +1,4900 @@
+{
+  "format": "second-brain-hub/index",
+  "version": 1,
+  "repo": "enricof64/eri-hub",
+  "skills": [
+    {
+      "id": "cmd-aside",
+      "name": "aside (ECC command)",
+      "description": "Answer a quick side question without interrupting or losing context from the current task. Resume work automatically after answering.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/aside.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "sessions"
+      ],
+      "chars": 5759,
+      "tokens": 1440,
+      "sha256": "7e1a48e7fca0011613f3d36d2153f13faf4f666fee110992a9e315263b75247a",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 5946
+      },
+      "meta": "skills/cmd-aside/meta.json",
+      "path": "skills/cmd-aside/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-aside/SKILL.md",
+          "sha256": "7e1a48e7fca0011613f3d36d2153f13faf4f666fee110992a9e315263b75247a",
+          "name": "",
+          "description": "Answer a quick side question without interrupting or losing context from the current task. Resume work automatically after answering."
+        }
+      },
+      "notice": "skills/cmd-aside/NOTICE"
+    },
+    {
+      "id": "cmd-astra-review",
+      "name": "astra-review (ECC command)",
+      "description": "Send Claude-written code to GPT-6-Astra (ChatGPT, via Codex CLI) for an independent cross-provider review, then fix what it finds.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/astra-review.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "review",
+        "needs:ecc-runtime",
+        "needs:claude-code",
+        "needs:git",
+        "needs:shell",
+        "needs:mcp"
+      ],
+      "chars": 8809,
+      "tokens": 2203,
+      "sha256": "06a04bfa66bccada4c4748e54346934b7573ef8bf142c260e28f14dcbc86cae3",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 9103
+      },
+      "meta": "skills/cmd-astra-review/meta.json",
+      "path": "skills/cmd-astra-review/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-astra-review/SKILL.md",
+          "sha256": "06a04bfa66bccada4c4748e54346934b7573ef8bf142c260e28f14dcbc86cae3",
+          "name": "",
+          "description": "Send Claude-written code to GPT-6-Astra (ChatGPT, via Codex CLI) for an independent cross-provider review, then fix what it finds."
+        }
+      },
+      "notice": "skills/cmd-astra-review/NOTICE"
+    },
+    {
+      "id": "cmd-auto-update",
+      "name": "auto-update (ECC command)",
+      "description": "Pull the latest ECC repo changes and reinstall the current managed targets.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/auto-update.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "needs:ecc-runtime",
+        "needs:shell"
+      ],
+      "chars": 2420,
+      "tokens": 605,
+      "sha256": "9d82d0f91e7a7b1f5f838ec1f12637513055e45ba4ace37ec245da0b5bbcc710",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 2550
+      },
+      "meta": "skills/cmd-auto-update/meta.json",
+      "path": "skills/cmd-auto-update/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-auto-update/SKILL.md",
+          "sha256": "9d82d0f91e7a7b1f5f838ec1f12637513055e45ba4ace37ec245da0b5bbcc710",
+          "name": "",
+          "description": "Pull the latest ECC repo changes and reinstall the current managed targets."
+        }
+      },
+      "notice": "skills/cmd-auto-update/NOTICE"
+    },
+    {
+      "id": "cmd-build-fix",
+      "name": "build-fix (ECC command)",
+      "description": "Detect the project build system and incrementally fix build/type errors with minimal safe changes.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/build-fix.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "build",
+        "needs:shell"
+      ],
+      "chars": 2291,
+      "tokens": 573,
+      "sha256": "981f2f87e649a4048902d6fd3da0838aed576c5ae8052526383319a425e09351",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 2423
+      },
+      "meta": "skills/cmd-build-fix/meta.json",
+      "path": "skills/cmd-build-fix/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-build-fix/SKILL.md",
+          "sha256": "981f2f87e649a4048902d6fd3da0838aed576c5ae8052526383319a425e09351",
+          "name": "",
+          "description": "Detect the project build system and incrementally fix build/type errors with minimal safe changes."
+        }
+      },
+      "notice": "skills/cmd-build-fix/NOTICE"
+    },
+    {
+      "id": "cmd-checkpoint",
+      "name": "checkpoint (ECC command)",
+      "description": "Create, verify, or list workflow checkpoints after running verification checks.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/checkpoint.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "sessions",
+        "needs:claude-code",
+        "needs:shell"
+      ],
+      "chars": 1519,
+      "tokens": 380,
+      "sha256": "195dedbfbc1e6ecf20ee8435be3c80690860cf739636fc167b0de4fa0bfe1ccb",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 1622
+      },
+      "meta": "skills/cmd-checkpoint/meta.json",
+      "path": "skills/cmd-checkpoint/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-checkpoint/SKILL.md",
+          "sha256": "195dedbfbc1e6ecf20ee8435be3c80690860cf739636fc167b0de4fa0bfe1ccb",
+          "name": "",
+          "description": "Create, verify, or list workflow checkpoints after running verification checks."
+        }
+      },
+      "notice": "skills/cmd-checkpoint/NOTICE"
+    },
+    {
+      "id": "cmd-code-review",
+      "name": "code-review (ECC command)",
+      "description": "Code review — local uncommitted changes or GitHub PR (pass PR number/URL for PR mode). Use for a step-by-step PRP-style checklist review; for a multi-agent pass use /review-pr, and for the adversarially-verified Workflow pass use /orch-review.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/code-review.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "review",
+        "needs:claude-code",
+        "needs:git",
+        "needs:shell"
+      ],
+      "chars": 7957,
+      "tokens": 1990,
+      "sha256": "93b7e9eb2856e13f6bb015b9204e65d945334bd82516e41e25b6bf792428b19d",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 8339
+      },
+      "meta": "skills/cmd-code-review/meta.json",
+      "path": "skills/cmd-code-review/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-code-review/SKILL.md",
+          "sha256": "93b7e9eb2856e13f6bb015b9204e65d945334bd82516e41e25b6bf792428b19d",
+          "name": "",
+          "description": "Code review — local uncommitted changes or GitHub PR (pass PR number/URL for PR mode). Use for a step-by-step PRP-style checklist review; for a multi-agent pass use /review-pr, and for the adversarially-verified Workflow pass use /orch-review."
+        }
+      },
+      "notice": "skills/cmd-code-review/NOTICE"
+    },
+    {
+      "id": "cmd-cost-report",
+      "name": "cost-report (ECC command)",
+      "description": "Generate a local Claude Code cost report from the ECC cost-tracker metrics log. Use for a terminal summary or CSV export of tracked spend; the cost-tracking skill covers the same metrics log for on-demand cost/budget questions asked in conversation.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/cost-report.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "agents",
+        "code",
+        "needs:claude-code",
+        "needs:shell"
+      ],
+      "chars": 3792,
+      "tokens": 948,
+      "sha256": "ce84c8e65e2dd38a5282cfde4018b4432aa936a81ccbf6d07efa17175da08a87",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 4088
+      },
+      "meta": "skills/cmd-cost-report/meta.json",
+      "path": "skills/cmd-cost-report/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-cost-report/SKILL.md",
+          "sha256": "ce84c8e65e2dd38a5282cfde4018b4432aa936a81ccbf6d07efa17175da08a87",
+          "name": "",
+          "description": "Generate a local Claude Code cost report from the ECC cost-tracker metrics log. Use for a terminal summary or CSV export of tracked spend; the cost-tracking skill covers the same metrics log for on-demand cost/budget questions asked in conversation."
+        }
+      },
+      "notice": "skills/cmd-cost-report/NOTICE"
+    },
+    {
+      "id": "cmd-cpp-build",
+      "name": "cpp-build (ECC command)",
+      "description": "Fix C++ build errors, CMake issues, and linker problems incrementally. Invokes the cpp-build-resolver agent for minimal, surgical fixes.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/cpp-build.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "backend",
+        "cpp",
+        "code",
+        "build",
+        "needs:shell"
+      ],
+      "chars": 3870,
+      "tokens": 968,
+      "sha256": "6efa12a759cd8e13c0a220913b4fc95ca8170b7a2d88a8f591c71bdd1af9633e",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 4030
+      },
+      "meta": "skills/cmd-cpp-build/meta.json",
+      "path": "skills/cmd-cpp-build/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-cpp-build/SKILL.md",
+          "sha256": "6efa12a759cd8e13c0a220913b4fc95ca8170b7a2d88a8f591c71bdd1af9633e",
+          "name": "",
+          "description": "Fix C++ build errors, CMake issues, and linker problems incrementally. Invokes the cpp-build-resolver agent for minimal, surgical fixes."
+        }
+      },
+      "notice": "skills/cmd-cpp-build/NOTICE"
+    },
+    {
+      "id": "cmd-cpp-review",
+      "name": "cpp-review (ECC command)",
+      "description": "Comprehensive C++ code review for memory safety, modern C++ idioms, concurrency, and security. Invokes the cpp-reviewer agent.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/cpp-review.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "backend",
+        "cpp",
+        "code",
+        "review",
+        "needs:git",
+        "needs:shell"
+      ],
+      "chars": 3302,
+      "tokens": 826,
+      "sha256": "1d196f3f876a74a264d6bbc520138da9a7c40a01ad584c758da3e08fbc9c9312",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 3456
+      },
+      "meta": "skills/cmd-cpp-review/meta.json",
+      "path": "skills/cmd-cpp-review/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-cpp-review/SKILL.md",
+          "sha256": "1d196f3f876a74a264d6bbc520138da9a7c40a01ad584c758da3e08fbc9c9312",
+          "name": "",
+          "description": "Comprehensive C++ code review for memory safety, modern C++ idioms, concurrency, and security. Invokes the cpp-reviewer agent."
+        }
+      },
+      "notice": "skills/cmd-cpp-review/NOTICE"
+    },
+    {
+      "id": "cmd-cpp-test",
+      "name": "cpp-test (ECC command)",
+      "description": "Enforce TDD workflow for C++. Write GoogleTest tests first, then implement. Verify coverage with gcov/lcov.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/cpp-test.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "backend",
+        "cpp",
+        "code",
+        "testing",
+        "needs:shell"
+      ],
+      "chars": 5735,
+      "tokens": 1434,
+      "sha256": "87c20c177288061048d118dbd81bae16f7755d4ad96316b06bcd82984913df1e",
+      "has_scripts": false,
+      "flags": [
+        "email"
+      ],
+      "bundle": {
+        "files": 1,
+        "bytes": 5880
+      },
+      "meta": "skills/cmd-cpp-test/meta.json",
+      "path": "skills/cmd-cpp-test/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-cpp-test/SKILL.md",
+          "sha256": "87c20c177288061048d118dbd81bae16f7755d4ad96316b06bcd82984913df1e",
+          "name": "",
+          "description": "Enforce TDD workflow for C++. Write GoogleTest tests first, then implement. Verify coverage with gcov/lcov."
+        }
+      },
+      "notice": "skills/cmd-cpp-test/NOTICE"
+    },
+    {
+      "id": "cmd-ecc-guide",
+      "name": "ecc-guide (ECC command)",
+      "description": "Navigate ECC's current agents, skills, commands, hooks, install profiles, and docs from the live repository surface. This is the slash-command entrypoint for that navigation; the ecc-guide skill covers the same map for on-demand use in conversation.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/ecc-guide.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "agents",
+        "code",
+        "needs:claude-code"
+      ],
+      "chars": 2893,
+      "tokens": 724,
+      "sha256": "cc1d5596f974507bfdde04437e9ee23881ef9d6f4e2aa51645db9349ee305dd6",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 3166
+      },
+      "meta": "skills/cmd-ecc-guide/meta.json",
+      "path": "skills/cmd-ecc-guide/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-ecc-guide/SKILL.md",
+          "sha256": "cc1d5596f974507bfdde04437e9ee23881ef9d6f4e2aa51645db9349ee305dd6",
+          "name": "",
+          "description": "Navigate ECC's current agents, skills, commands, hooks, install profiles, and docs from the live repository surface. This is the slash-command entrypoint for that navigation; the ecc-guide skill covers the same map for on-demand use in conversation."
+        }
+      },
+      "notice": "skills/cmd-ecc-guide/NOTICE"
+    },
+    {
+      "id": "cmd-epic-claim",
+      "name": "epic-claim (ECC command)",
+      "description": "Claim an epic issue, stamp coordination state, and sync local ownership.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/epic-claim.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "planning",
+        "needs:shell"
+      ],
+      "chars": 512,
+      "tokens": 128,
+      "sha256": "c8765f0ae98b48e84208aa4db1fcc2ef41661c014698cd5fdb9510dab2a848b7",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 608
+      },
+      "meta": "skills/cmd-epic-claim/meta.json",
+      "path": "skills/cmd-epic-claim/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-epic-claim/SKILL.md",
+          "sha256": "c8765f0ae98b48e84208aa4db1fcc2ef41661c014698cd5fdb9510dab2a848b7",
+          "name": "",
+          "description": "Claim an epic issue, stamp coordination state, and sync local ownership."
+        }
+      },
+      "notice": "skills/cmd-epic-claim/NOTICE"
+    },
+    {
+      "id": "cmd-epic-decompose",
+      "name": "epic-decompose (ECC command)",
+      "description": "Break an epic into task children without creating task branches.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/epic-decompose.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "planning",
+        "needs:shell"
+      ],
+      "chars": 440,
+      "tokens": 110,
+      "sha256": "0ec6a99110d3056afdb38885f993d6bd01779f7341f9562c039c5ae3041418b1",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 528
+      },
+      "meta": "skills/cmd-epic-decompose/meta.json",
+      "path": "skills/cmd-epic-decompose/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-epic-decompose/SKILL.md",
+          "sha256": "0ec6a99110d3056afdb38885f993d6bd01779f7341f9562c039c5ae3041418b1",
+          "name": "",
+          "description": "Break an epic into task children without creating task branches."
+        }
+      },
+      "notice": "skills/cmd-epic-decompose/NOTICE"
+    },
+    {
+      "id": "cmd-epic-publish",
+      "name": "epic-publish (ECC command)",
+      "description": "Publish a validated epic update back to the issue and local cache.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/epic-publish.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "planning",
+        "needs:shell"
+      ],
+      "chars": 394,
+      "tokens": 99,
+      "sha256": "be3a4dc63d78e59bd7081532b6e52a66e9a9bb347149d08a1da8b26d0d9f44a6",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 484
+      },
+      "meta": "skills/cmd-epic-publish/meta.json",
+      "path": "skills/cmd-epic-publish/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-epic-publish/SKILL.md",
+          "sha256": "be3a4dc63d78e59bd7081532b6e52a66e9a9bb347149d08a1da8b26d0d9f44a6",
+          "name": "",
+          "description": "Publish a validated epic update back to the issue and local cache."
+        }
+      },
+      "notice": "skills/cmd-epic-publish/NOTICE"
+    },
+    {
+      "id": "cmd-epic-review",
+      "name": "epic-review (ECC command)",
+      "description": "Mark epic review requested, approved, or changes requested.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/epic-review.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "review",
+        "needs:shell"
+      ],
+      "chars": 436,
+      "tokens": 109,
+      "sha256": "b3bf2f77ea393f290d615bc66677be9591e4e0519cd9b820089320503d1998c8",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 519
+      },
+      "meta": "skills/cmd-epic-review/meta.json",
+      "path": "skills/cmd-epic-review/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-epic-review/SKILL.md",
+          "sha256": "b3bf2f77ea393f290d615bc66677be9591e4e0519cd9b820089320503d1998c8",
+          "name": "",
+          "description": "Mark epic review requested, approved, or changes requested."
+        }
+      },
+      "notice": "skills/cmd-epic-review/NOTICE"
+    },
+    {
+      "id": "cmd-epic-sync",
+      "name": "epic-sync (ECC command)",
+      "description": "Sync epic issue bodies, labels, and local coordination snapshots from GitHub.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/epic-sync.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "planning",
+        "needs:shell"
+      ],
+      "chars": 416,
+      "tokens": 104,
+      "sha256": "9ee3e1562209a36745ebf71d31cc6ab583c0f877a2efce1439353c3301cad3b6",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 517
+      },
+      "meta": "skills/cmd-epic-sync/meta.json",
+      "path": "skills/cmd-epic-sync/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-epic-sync/SKILL.md",
+          "sha256": "9ee3e1562209a36745ebf71d31cc6ab583c0f877a2efce1439353c3301cad3b6",
+          "name": "",
+          "description": "Sync epic issue bodies, labels, and local coordination snapshots from GitHub."
+        }
+      },
+      "notice": "skills/cmd-epic-sync/NOTICE"
+    },
+    {
+      "id": "cmd-epic-unblock",
+      "name": "epic-unblock (ECC command)",
+      "description": "Sweep blocked epic issues and reopen anything whose dependencies are closed.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/epic-unblock.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "planning",
+        "needs:shell"
+      ],
+      "chars": 393,
+      "tokens": 99,
+      "sha256": "18503105220d10561cb416fa692b25e657d870acecb1c48c96c3c04ee3085e17",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 493
+      },
+      "meta": "skills/cmd-epic-unblock/meta.json",
+      "path": "skills/cmd-epic-unblock/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-epic-unblock/SKILL.md",
+          "sha256": "18503105220d10561cb416fa692b25e657d870acecb1c48c96c3c04ee3085e17",
+          "name": "",
+          "description": "Sweep blocked epic issues and reopen anything whose dependencies are closed."
+        }
+      },
+      "notice": "skills/cmd-epic-unblock/NOTICE"
+    },
+    {
+      "id": "cmd-epic-validate",
+      "name": "epic-validate (ECC command)",
+      "description": "Validate epic readiness, dependencies, and coordination policy.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/epic-validate.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "planning",
+        "needs:shell"
+      ],
+      "chars": 417,
+      "tokens": 105,
+      "sha256": "6f46fce74460d8845c95615452e4a99d9d32f6022b08dedd6e0a748640f48679",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 504
+      },
+      "meta": "skills/cmd-epic-validate/meta.json",
+      "path": "skills/cmd-epic-validate/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-epic-validate/SKILL.md",
+          "sha256": "6f46fce74460d8845c95615452e4a99d9d32f6022b08dedd6e0a748640f48679",
+          "name": "",
+          "description": "Validate epic readiness, dependencies, and coordination policy."
+        }
+      },
+      "notice": "skills/cmd-epic-validate/NOTICE"
+    },
+    {
+      "id": "cmd-evolve",
+      "name": "evolve",
+      "description": "Analyze instincts and suggest or generate evolved structures",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/evolve.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "learning",
+        "needs:ecc-runtime",
+        "needs:claude-code",
+        "needs:shell"
+      ],
+      "chars": 4398,
+      "tokens": 1100,
+      "sha256": "e005f4a478d693747b75e04a8f569be25917a5c33d39b6b5b23a59297ba659b1",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 4521
+      },
+      "meta": "skills/cmd-evolve/meta.json",
+      "path": "skills/cmd-evolve/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-evolve/SKILL.md",
+          "sha256": "e005f4a478d693747b75e04a8f569be25917a5c33d39b6b5b23a59297ba659b1",
+          "name": "evolve",
+          "description": "Analyze instincts and suggest or generate evolved structures"
+        }
+      },
+      "notice": "skills/cmd-evolve/NOTICE"
+    },
+    {
+      "id": "cmd-fastapi-review",
+      "name": "fastapi-review (ECC command)",
+      "description": "Review a FastAPI application for architecture, async correctness, dependency injection, Pydantic schemas, security, performance, and testability.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/fastapi-review.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "backend",
+        "python",
+        "code",
+        "review"
+      ],
+      "chars": 838,
+      "tokens": 210,
+      "sha256": "d4ee2f2d109eabcfb85356dea3bb56c82ce09a60248ef469a57b56ddd00489e5",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 1007
+      },
+      "meta": "skills/cmd-fastapi-review/meta.json",
+      "path": "skills/cmd-fastapi-review/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-fastapi-review/SKILL.md",
+          "sha256": "d4ee2f2d109eabcfb85356dea3bb56c82ce09a60248ef469a57b56ddd00489e5",
+          "name": "",
+          "description": "Review a FastAPI application for architecture, async correctness, dependency injection, Pydantic schemas, security, performance, and testability."
+        }
+      },
+      "notice": "skills/cmd-fastapi-review/NOTICE"
+    },
+    {
+      "id": "cmd-feature-dev",
+      "name": "feature-dev (ECC command)",
+      "description": "Guided feature development with codebase understanding and architecture focus",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/feature-dev.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "planning"
+      ],
+      "chars": 1181,
+      "tokens": 296,
+      "sha256": "750d7185e589d8f89d4314745ccf4b99bcb3051372a269788f7614c89f234c0f",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 1282
+      },
+      "meta": "skills/cmd-feature-dev/meta.json",
+      "path": "skills/cmd-feature-dev/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-feature-dev/SKILL.md",
+          "sha256": "750d7185e589d8f89d4314745ccf4b99bcb3051372a269788f7614c89f234c0f",
+          "name": "",
+          "description": "Guided feature development with codebase understanding and architecture focus"
+        }
+      },
+      "notice": "skills/cmd-feature-dev/NOTICE"
+    },
+    {
+      "id": "cmd-flutter-build",
+      "name": "flutter-build (ECC command)",
+      "description": "Fix Dart analyzer errors and Flutter build failures incrementally. Invokes the dart-build-resolver agent for minimal, surgical fixes.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/flutter-build.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "mobile",
+        "dart",
+        "flutter",
+        "code",
+        "build",
+        "needs:shell"
+      ],
+      "chars": 3896,
+      "tokens": 974,
+      "sha256": "09eed16f77eac5307e02a908d48bdda89406c575f6fa8d33733f024a3032d40e",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 4085
+      },
+      "meta": "skills/cmd-flutter-build/meta.json",
+      "path": "skills/cmd-flutter-build/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-flutter-build/SKILL.md",
+          "sha256": "09eed16f77eac5307e02a908d48bdda89406c575f6fa8d33733f024a3032d40e",
+          "name": "",
+          "description": "Fix Dart analyzer errors and Flutter build failures incrementally. Invokes the dart-build-resolver agent for minimal, surgical fixes."
+        }
+      },
+      "notice": "skills/cmd-flutter-build/NOTICE"
+    },
+    {
+      "id": "cmd-flutter-review",
+      "name": "flutter-review (ECC command)",
+      "description": "Review Flutter/Dart code for idiomatic patterns, widget best practices, state management, performance, accessibility, and security. Invokes the flutter-reviewer agent.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/flutter-review.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "mobile",
+        "dart",
+        "flutter",
+        "code",
+        "review",
+        "needs:git",
+        "needs:shell"
+      ],
+      "chars": 3742,
+      "tokens": 936,
+      "sha256": "995d7c196c679fc5035da95fb812baf5dbefc9fbee9311a20d3a4f43aa18a39c",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 3955
+      },
+      "meta": "skills/cmd-flutter-review/meta.json",
+      "path": "skills/cmd-flutter-review/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-flutter-review/SKILL.md",
+          "sha256": "995d7c196c679fc5035da95fb812baf5dbefc9fbee9311a20d3a4f43aa18a39c",
+          "name": "",
+          "description": "Review Flutter/Dart code for idiomatic patterns, widget best practices, state management, performance, accessibility, and security. Invokes the flutter-reviewer agent."
+        }
+      },
+      "notice": "skills/cmd-flutter-review/NOTICE"
+    },
+    {
+      "id": "cmd-flutter-test",
+      "name": "flutter-test (ECC command)",
+      "description": "Run Flutter/Dart tests, report failures, and incrementally fix test issues. Covers unit, widget, golden, and integration tests.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/flutter-test.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "mobile",
+        "dart",
+        "flutter",
+        "code",
+        "testing",
+        "needs:shell"
+      ],
+      "chars": 3678,
+      "tokens": 920,
+      "sha256": "65f960d18d481d2e3240f4846ab57b1474ee3d7626e41171f86dcc5c027eb177",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 3839
+      },
+      "meta": "skills/cmd-flutter-test/meta.json",
+      "path": "skills/cmd-flutter-test/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-flutter-test/SKILL.md",
+          "sha256": "65f960d18d481d2e3240f4846ab57b1474ee3d7626e41171f86dcc5c027eb177",
+          "name": "",
+          "description": "Run Flutter/Dart tests, report failures, and incrementally fix test issues. Covers unit, widget, golden, and integration tests."
+        }
+      },
+      "notice": "skills/cmd-flutter-test/NOTICE"
+    },
+    {
+      "id": "cmd-gan-build",
+      "name": "gan-build (ECC command)",
+      "description": "Run a generator/evaluator build loop for implementation tasks with bounded iterations and scoring.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/gan-build.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "build",
+        "needs:claude-code"
+      ],
+      "chars": 3113,
+      "tokens": 779,
+      "sha256": "b45f65268c3add7700a665565794705c393018f09e259f3683a075bd38ffff3d",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 3253
+      },
+      "meta": "skills/cmd-gan-build/meta.json",
+      "path": "skills/cmd-gan-build/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-gan-build/SKILL.md",
+          "sha256": "b45f65268c3add7700a665565794705c393018f09e259f3683a075bd38ffff3d",
+          "name": "",
+          "description": "Run a generator/evaluator build loop for implementation tasks with bounded iterations and scoring."
+        }
+      },
+      "notice": "skills/cmd-gan-build/NOTICE"
+    },
+    {
+      "id": "cmd-gan-design",
+      "name": "gan-design (ECC command)",
+      "description": "Run a generator/evaluator design loop for frontend or visual work with bounded iterations and scoring.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/gan-design.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code"
+      ],
+      "chars": 1660,
+      "tokens": 415,
+      "sha256": "a1f38576684328fcfcc5a911f28fbd6877429818f123a9a43b2880a33e9e555d",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 1796
+      },
+      "meta": "skills/cmd-gan-design/meta.json",
+      "path": "skills/cmd-gan-design/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-gan-design/SKILL.md",
+          "sha256": "a1f38576684328fcfcc5a911f28fbd6877429818f123a9a43b2880a33e9e555d",
+          "name": "",
+          "description": "Run a generator/evaluator design loop for frontend or visual work with bounded iterations and scoring."
+        }
+      },
+      "notice": "skills/cmd-gan-design/NOTICE"
+    },
+    {
+      "id": "cmd-go-build",
+      "name": "go-build (ECC command)",
+      "description": "Fix Go build errors, go vet warnings, and linter issues incrementally. Invokes the go-build-resolver agent for minimal, surgical fixes.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/go-build.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "backend",
+        "go",
+        "code",
+        "build",
+        "needs:shell"
+      ],
+      "chars": 3633,
+      "tokens": 909,
+      "sha256": "ae3f74afb1d0c0c3a8a64fd08b7cf901e29527976c2bb47f752021e17c8bd15d",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 3792
+      },
+      "meta": "skills/cmd-go-build/meta.json",
+      "path": "skills/cmd-go-build/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-go-build/SKILL.md",
+          "sha256": "ae3f74afb1d0c0c3a8a64fd08b7cf901e29527976c2bb47f752021e17c8bd15d",
+          "name": "",
+          "description": "Fix Go build errors, go vet warnings, and linter issues incrementally. Invokes the go-build-resolver agent for minimal, surgical fixes."
+        }
+      },
+      "notice": "skills/cmd-go-build/NOTICE"
+    },
+    {
+      "id": "cmd-go-review",
+      "name": "go-review (ECC command)",
+      "description": "Comprehensive Go code review for idiomatic patterns, concurrency safety, error handling, and security. Invokes the go-reviewer agent.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/go-review.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "backend",
+        "go",
+        "code",
+        "review",
+        "needs:git",
+        "needs:shell"
+      ],
+      "chars": 3275,
+      "tokens": 819,
+      "sha256": "771915e193bc46fc072c0ab9a9ab58098fc5c9381363ada40c9e871e69219052",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 3436
+      },
+      "meta": "skills/cmd-go-review/meta.json",
+      "path": "skills/cmd-go-review/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-go-review/SKILL.md",
+          "sha256": "771915e193bc46fc072c0ab9a9ab58098fc5c9381363ada40c9e871e69219052",
+          "name": "",
+          "description": "Comprehensive Go code review for idiomatic patterns, concurrency safety, error handling, and security. Invokes the go-reviewer agent."
+        }
+      },
+      "notice": "skills/cmd-go-review/NOTICE"
+    },
+    {
+      "id": "cmd-go-test",
+      "name": "go-test (ECC command)",
+      "description": "Enforce TDD workflow for Go. Write table-driven tests first, then implement. Verify 80%+ coverage with go test -cover.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/go-test.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "backend",
+        "go",
+        "code",
+        "testing",
+        "needs:shell"
+      ],
+      "chars": 5479,
+      "tokens": 1370,
+      "sha256": "43f12eedc4b9abc23b4c721d910262ae6586faf119bbddfc7d6aee33f0bf8133",
+      "has_scripts": false,
+      "flags": [
+        "email"
+      ],
+      "bundle": {
+        "files": 1,
+        "bytes": 5635
+      },
+      "meta": "skills/cmd-go-test/meta.json",
+      "path": "skills/cmd-go-test/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-go-test/SKILL.md",
+          "sha256": "43f12eedc4b9abc23b4c721d910262ae6586faf119bbddfc7d6aee33f0bf8133",
+          "name": "",
+          "description": "Enforce TDD workflow for Go. Write table-driven tests first, then implement. Verify 80%+ coverage with go test -cover."
+        }
+      },
+      "notice": "skills/cmd-go-test/NOTICE"
+    },
+    {
+      "id": "cmd-gradle-build",
+      "name": "gradle-build (ECC command)",
+      "description": "Fix Gradle build errors for Android and KMP projects",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/gradle-build.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "build",
+        "needs:shell"
+      ],
+      "chars": 2464,
+      "tokens": 616,
+      "sha256": "30c1a8e1542e84dace4b9d8b445e5cad9694da33f27cf32724919eff6ea77e2f",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 2550
+      },
+      "meta": "skills/cmd-gradle-build/meta.json",
+      "path": "skills/cmd-gradle-build/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-gradle-build/SKILL.md",
+          "sha256": "30c1a8e1542e84dace4b9d8b445e5cad9694da33f27cf32724919eff6ea77e2f",
+          "name": "",
+          "description": "Fix Gradle build errors for Android and KMP projects"
+        }
+      },
+      "notice": "skills/cmd-gradle-build/NOTICE"
+    },
+    {
+      "id": "cmd-harness-audit",
+      "name": "harness-audit (ECC command)",
+      "description": "Run a deterministic repository harness audit and return a prioritized scorecard. Use for a deterministic overall repo-readiness scorecard; for a security-specific audit use the security-scan command.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/harness-audit.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "needs:claude-code",
+        "needs:shell"
+      ],
+      "chars": 2947,
+      "tokens": 737,
+      "sha256": "810fbd97691e3c9ed9843f7c3e74bfa77edbbadd7ce6e990b325a531b1e84b45",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 3170
+      },
+      "meta": "skills/cmd-harness-audit/meta.json",
+      "path": "skills/cmd-harness-audit/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-harness-audit/SKILL.md",
+          "sha256": "810fbd97691e3c9ed9843f7c3e74bfa77edbbadd7ce6e990b325a531b1e84b45",
+          "name": "",
+          "description": "Run a deterministic repository harness audit and return a prioritized scorecard. Use for a deterministic overall repo-readiness scorecard; for a security-specific audit use the security-scan command."
+        }
+      },
+      "notice": "skills/cmd-harness-audit/NOTICE"
+    },
+    {
+      "id": "cmd-hookify",
+      "name": "hookify (ECC command)",
+      "description": "Create hooks to prevent unwanted behaviors from conversation analysis or explicit instructions. Use to generate a new hook rule file from conversation analysis or a described behavior; the hookify-rules skill covers hookify rule syntax and patterns for authoring or editing rules directly.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/hookify.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "security",
+        "code",
+        "hooks",
+        "needs:claude-code"
+      ],
+      "chars": 1241,
+      "tokens": 311,
+      "sha256": "1a3175365376a811795a1beb2e051955c31beaf1d35e920d26175c694f3e3e4d",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 1554
+      },
+      "meta": "skills/cmd-hookify/meta.json",
+      "path": "skills/cmd-hookify/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-hookify/SKILL.md",
+          "sha256": "1a3175365376a811795a1beb2e051955c31beaf1d35e920d26175c694f3e3e4d",
+          "name": "",
+          "description": "Create hooks to prevent unwanted behaviors from conversation analysis or explicit instructions. Use to generate a new hook rule file from conversation analysis or a described behavior; the hookify-rules skill covers hookify rule syntax and patterns for authoring or editing rules directly."
+        }
+      },
+      "notice": "skills/cmd-hookify/NOTICE"
+    },
+    {
+      "id": "cmd-hookify-configure",
+      "name": "hookify-configure (ECC command)",
+      "description": "Enable or disable hookify rules interactively",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/hookify-configure.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "security",
+        "code",
+        "hooks",
+        "needs:claude-code"
+      ],
+      "chars": 321,
+      "tokens": 81,
+      "sha256": "6d77f5bbeaeda8a9b093fecb3bcfcf082f53e1f030895cf9b7f9148e66f02404",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 390
+      },
+      "meta": "skills/cmd-hookify-configure/meta.json",
+      "path": "skills/cmd-hookify-configure/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-hookify-configure/SKILL.md",
+          "sha256": "6d77f5bbeaeda8a9b093fecb3bcfcf082f53e1f030895cf9b7f9148e66f02404",
+          "name": "",
+          "description": "Enable or disable hookify rules interactively"
+        }
+      },
+      "notice": "skills/cmd-hookify-configure/NOTICE"
+    },
+    {
+      "id": "cmd-hookify-help",
+      "name": "hookify-help (ECC command)",
+      "description": "Get help with the hookify system",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/hookify-help.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "security",
+        "code",
+        "hooks",
+        "needs:claude-code"
+      ],
+      "chars": 1943,
+      "tokens": 486,
+      "sha256": "168a19b4f1ea01ba3656efb1be9e18a170d09e7441baa1b821838a7e75af07b3",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 1999
+      },
+      "meta": "skills/cmd-hookify-help/meta.json",
+      "path": "skills/cmd-hookify-help/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-hookify-help/SKILL.md",
+          "sha256": "168a19b4f1ea01ba3656efb1be9e18a170d09e7441baa1b821838a7e75af07b3",
+          "name": "",
+          "description": "Get help with the hookify system"
+        }
+      },
+      "notice": "skills/cmd-hookify-help/NOTICE"
+    },
+    {
+      "id": "cmd-hookify-list",
+      "name": "hookify-list (ECC command)",
+      "description": "List all configured hookify rules",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/hookify-list.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "security",
+        "code",
+        "hooks",
+        "needs:claude-code"
+      ],
+      "chars": 427,
+      "tokens": 107,
+      "sha256": "73d315854b0339f6958d24a02e932ee107c72ce41d88b972dc25741e5160699b",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 484
+      },
+      "meta": "skills/cmd-hookify-list/meta.json",
+      "path": "skills/cmd-hookify-list/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-hookify-list/SKILL.md",
+          "sha256": "73d315854b0339f6958d24a02e932ee107c72ce41d88b972dc25741e5160699b",
+          "name": "",
+          "description": "List all configured hookify rules"
+        }
+      },
+      "notice": "skills/cmd-hookify-list/NOTICE"
+    },
+    {
+      "id": "cmd-instinct-export",
+      "name": "instinct-export",
+      "description": "Export instincts from project/global scope to a file",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/instinct-export.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "learning"
+      ],
+      "chars": 1521,
+      "tokens": 381,
+      "sha256": "28a8fa6176515e2eb8d5afd538b178f2c08946af4093eedc1f734e067f692287",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 1645
+      },
+      "meta": "skills/cmd-instinct-export/meta.json",
+      "path": "skills/cmd-instinct-export/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-instinct-export/SKILL.md",
+          "sha256": "28a8fa6176515e2eb8d5afd538b178f2c08946af4093eedc1f734e067f692287",
+          "name": "instinct-export",
+          "description": "Export instincts from project/global scope to a file"
+        }
+      },
+      "notice": "skills/cmd-instinct-export/NOTICE"
+    },
+    {
+      "id": "cmd-instinct-import",
+      "name": "instinct-import",
+      "description": "Import instincts from file or URL into project/global scope",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/instinct-import.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "learning",
+        "needs:ecc-runtime",
+        "needs:claude-code",
+        "needs:shell"
+      ],
+      "chars": 2710,
+      "tokens": 678,
+      "sha256": "8156124dd771d7f5d5afaf60dbc35bbce4f0f1f1758f65a1ae20b27fcb7ef229",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 2839
+      },
+      "meta": "skills/cmd-instinct-import/meta.json",
+      "path": "skills/cmd-instinct-import/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-instinct-import/SKILL.md",
+          "sha256": "8156124dd771d7f5d5afaf60dbc35bbce4f0f1f1758f65a1ae20b27fcb7ef229",
+          "name": "instinct-import",
+          "description": "Import instincts from file or URL into project/global scope"
+        }
+      },
+      "notice": "skills/cmd-instinct-import/NOTICE"
+    },
+    {
+      "id": "cmd-instinct-status",
+      "name": "instinct-status",
+      "description": "Show learned instincts (project + global) with confidence",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/instinct-status.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "learning",
+        "needs:ecc-runtime",
+        "needs:claude-code",
+        "needs:shell"
+      ],
+      "chars": 3096,
+      "tokens": 774,
+      "sha256": "da5c96b7f4ea8c21d779799f88b4b3e88aa89c635225abee2e42053ac8515700",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 3263
+      },
+      "meta": "skills/cmd-instinct-status/meta.json",
+      "path": "skills/cmd-instinct-status/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-instinct-status/SKILL.md",
+          "sha256": "da5c96b7f4ea8c21d779799f88b4b3e88aa89c635225abee2e42053ac8515700",
+          "name": "instinct-status",
+          "description": "Show learned instincts (project + global) with confidence"
+        }
+      },
+      "notice": "skills/cmd-instinct-status/NOTICE"
+    },
+    {
+      "id": "cmd-issue-review",
+      "name": "issue-review (ECC command)",
+      "description": "Review a GitHub issue the way /code-review reviews a PR — verify the report against the codebase, find duplicates and prior fixes, score completeness, assign severity, and draft a reply. Posting is opt-in. Pass an issue number, URL, or owner/repo#N.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/issue-review.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "agents",
+        "code",
+        "review",
+        "needs:claude-code",
+        "needs:git"
+      ],
+      "chars": 2981,
+      "tokens": 746,
+      "sha256": "8de84c19055dd80a1b326f66c7df0bfb0ced1bf46b2475c63aa8b6860a2ba3da",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 3337
+      },
+      "meta": "skills/cmd-issue-review/meta.json",
+      "path": "skills/cmd-issue-review/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-issue-review/SKILL.md",
+          "sha256": "8de84c19055dd80a1b326f66c7df0bfb0ced1bf46b2475c63aa8b6860a2ba3da",
+          "name": "",
+          "description": "Review a GitHub issue the way /code-review reviews a PR — verify the report against the codebase, find duplicates and prior fixes, score completeness, assign severity, and draft a reply. Posting is opt-in. Pass an issue number, URL, or owner/repo#N."
+        }
+      },
+      "notice": "skills/cmd-issue-review/NOTICE"
+    },
+    {
+      "id": "cmd-jira",
+      "name": "jira (ECC command)",
+      "description": "Retrieve a Jira ticket, analyze requirements, update status, or add comments. Uses the jira-integration skill and MCP or REST API.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/jira.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "agents",
+        "code",
+        "needs:shell",
+        "needs:mcp"
+      ],
+      "chars": 2895,
+      "tokens": 724,
+      "sha256": "34139b2e63ae1ba47dc2372eea7821db207d8b86543bf16e2fb09fe8dff9408a",
+      "has_scripts": false,
+      "flags": [
+        "email"
+      ],
+      "bundle": {
+        "files": 1,
+        "bytes": 3069
+      },
+      "meta": "skills/cmd-jira/meta.json",
+      "path": "skills/cmd-jira/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-jira/SKILL.md",
+          "sha256": "34139b2e63ae1ba47dc2372eea7821db207d8b86543bf16e2fb09fe8dff9408a",
+          "name": "",
+          "description": "Retrieve a Jira ticket, analyze requirements, update status, or add comments. Uses the jira-integration skill and MCP or REST API."
+        }
+      },
+      "notice": "skills/cmd-jira/NOTICE"
+    },
+    {
+      "id": "cmd-kotlin-build",
+      "name": "kotlin-build (ECC command)",
+      "description": "Fix Kotlin/Gradle build errors, compiler warnings, and dependency issues incrementally. Invokes the kotlin-build-resolver agent for minimal, surgical fixes.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/kotlin-build.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "mobile",
+        "kotlin",
+        "android",
+        "code",
+        "build",
+        "needs:shell"
+      ],
+      "chars": 4171,
+      "tokens": 1043,
+      "sha256": "b2f27efc04a915d949abae770388eac87aae74f37c81f30e91dcef48feb30026",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 4351
+      },
+      "meta": "skills/cmd-kotlin-build/meta.json",
+      "path": "skills/cmd-kotlin-build/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-kotlin-build/SKILL.md",
+          "sha256": "b2f27efc04a915d949abae770388eac87aae74f37c81f30e91dcef48feb30026",
+          "name": "",
+          "description": "Fix Kotlin/Gradle build errors, compiler warnings, and dependency issues incrementally. Invokes the kotlin-build-resolver agent for minimal, surgical fixes."
+        }
+      },
+      "notice": "skills/cmd-kotlin-build/NOTICE"
+    },
+    {
+      "id": "cmd-kotlin-review",
+      "name": "kotlin-review (ECC command)",
+      "description": "Comprehensive Kotlin code review for idiomatic patterns, null safety, coroutine safety, and security. Invokes the kotlin-reviewer agent.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/kotlin-review.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "mobile",
+        "kotlin",
+        "android",
+        "code",
+        "review",
+        "needs:git",
+        "needs:shell"
+      ],
+      "chars": 3464,
+      "tokens": 866,
+      "sha256": "7bbecc6138b83111d57e9e7ca07b9b2af794d8c23e9aac0b6c5cfb58e3415cbb",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 3628
+      },
+      "meta": "skills/cmd-kotlin-review/meta.json",
+      "path": "skills/cmd-kotlin-review/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-kotlin-review/SKILL.md",
+          "sha256": "7bbecc6138b83111d57e9e7ca07b9b2af794d8c23e9aac0b6c5cfb58e3415cbb",
+          "name": "",
+          "description": "Comprehensive Kotlin code review for idiomatic patterns, null safety, coroutine safety, and security. Invokes the kotlin-reviewer agent."
+        }
+      },
+      "notice": "skills/cmd-kotlin-review/NOTICE"
+    },
+    {
+      "id": "cmd-kotlin-test",
+      "name": "kotlin-test (ECC command)",
+      "description": "Enforce TDD workflow for Kotlin. Write Kotest tests first, then implement. Verify 80%+ coverage with Kover.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/kotlin-test.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "mobile",
+        "kotlin",
+        "android",
+        "code",
+        "testing",
+        "needs:shell"
+      ],
+      "chars": 7472,
+      "tokens": 1868,
+      "sha256": "b2333a2559ad7c61761cf66749273fefc74b400f5980a514709795308dbbecc5",
+      "has_scripts": false,
+      "flags": [
+        "email"
+      ],
+      "bundle": {
+        "files": 1,
+        "bytes": 7609
+      },
+      "meta": "skills/cmd-kotlin-test/meta.json",
+      "path": "skills/cmd-kotlin-test/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-kotlin-test/SKILL.md",
+          "sha256": "b2333a2559ad7c61761cf66749273fefc74b400f5980a514709795308dbbecc5",
+          "name": "",
+          "description": "Enforce TDD workflow for Kotlin. Write Kotest tests first, then implement. Verify 80%+ coverage with Kover."
+        }
+      },
+      "notice": "skills/cmd-kotlin-test/NOTICE"
+    },
+    {
+      "id": "cmd-learn",
+      "name": "learn (ECC command)",
+      "description": "Extract reusable patterns from the current session and save them as candidate skills or guidance. Use to review a session on demand and persist an approved skill file; continuous-learning-v2 is a separate, configurable Stop/PreToolUse/PostToolUse hook-observation and instinct-evolution system (background observer disabled by default) and is not an automatic equivalent of this command.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/learn.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "learning",
+        "needs:claude-code"
+      ],
+      "chars": 3396,
+      "tokens": 849,
+      "sha256": "2e2488f4add391a60c30ddba2d67aaaae568783370f0962345da1a6dda2c714c",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 3809
+      },
+      "meta": "skills/cmd-learn/meta.json",
+      "path": "skills/cmd-learn/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-learn/SKILL.md",
+          "sha256": "2e2488f4add391a60c30ddba2d67aaaae568783370f0962345da1a6dda2c714c",
+          "name": "",
+          "description": "Extract reusable patterns from the current session and save them as candidate skills or guidance. Use to review a session on demand and persist an approved skill file; continuous-learning-v2 is a separate, configurable Stop/PreToolUse/PostToolUse hook-observation and instinct-evolution system (background observer disabled by default) and is not an automatic equivalent of this command."
+        }
+      },
+      "notice": "skills/cmd-learn/NOTICE"
+    },
+    {
+      "id": "cmd-learn-eval",
+      "name": "learn-eval (ECC command)",
+      "description": "Extract reusable patterns from the session, self-evaluate quality before saving, and determine the right save location (Global vs Project).",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/learn-eval.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "learning",
+        "needs:claude-code"
+      ],
+      "chars": 7248,
+      "tokens": 1812,
+      "sha256": "54b9897a875eef24b4b3afdf3765c1982f9a9f937360d06755b5990db222b3e7",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 7439
+      },
+      "meta": "skills/cmd-learn-eval/meta.json",
+      "path": "skills/cmd-learn-eval/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-learn-eval/SKILL.md",
+          "sha256": "54b9897a875eef24b4b3afdf3765c1982f9a9f937360d06755b5990db222b3e7",
+          "name": "",
+          "description": "Extract reusable patterns from the session, self-evaluate quality before saving, and determine the right save location (Global vs Project)."
+        }
+      },
+      "notice": "skills/cmd-learn-eval/NOTICE"
+    },
+    {
+      "id": "cmd-loop-start",
+      "name": "loop-start (ECC command)",
+      "description": "Prepare a managed autonomous loop pattern with safety defaults and explicit stop conditions, then print the commands to launch and monitor it. Use to set up sequential, continuous-pr, rfc-dag, or infinite loop patterns with safety gates before starting one; the continuous-agent-loop skill covers the same pattern selection and quality-gate guidance for in-conversation use (supersedes the deprecated autonomous-loops skill).",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/loop-start.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "agents",
+        "code",
+        "needs:claude-code"
+      ],
+      "chars": 883,
+      "tokens": 221,
+      "sha256": "711c81cf509f1b1e763dd3f0c573c430c2040bda819f93950525634ed57a6805",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 1332
+      },
+      "meta": "skills/cmd-loop-start/meta.json",
+      "path": "skills/cmd-loop-start/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-loop-start/SKILL.md",
+          "sha256": "711c81cf509f1b1e763dd3f0c573c430c2040bda819f93950525634ed57a6805",
+          "name": "",
+          "description": "Prepare a managed autonomous loop pattern with safety defaults and explicit stop conditions, then print the commands to launch and monitor it. Use to set up sequential, continuous-pr, rfc-dag, or infinite loop patterns with safety gates before starting one; the continuous-agent-loop skill covers the same pattern selection and quality-gate guidance for in-conversation use (supersedes the deprecated autonomous-loops skill)."
+        }
+      },
+      "notice": "skills/cmd-loop-start/NOTICE"
+    },
+    {
+      "id": "cmd-loop-status",
+      "name": "loop-status (ECC command)",
+      "description": "Inspect active loop state, progress, failure signals, and recommended intervention.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/loop-status.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "agents",
+        "code",
+        "needs:ecc-runtime",
+        "needs:claude-code",
+        "needs:shell"
+      ],
+      "chars": 2510,
+      "tokens": 628,
+      "sha256": "57edb86cebf0509f50c54f8f0456887e99c509b77473dc9a25f47d72cf054fcb",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 2617
+      },
+      "meta": "skills/cmd-loop-status/meta.json",
+      "path": "skills/cmd-loop-status/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-loop-status/SKILL.md",
+          "sha256": "57edb86cebf0509f50c54f8f0456887e99c509b77473dc9a25f47d72cf054fcb",
+          "name": "",
+          "description": "Inspect active loop state, progress, failure signals, and recommended intervention."
+        }
+      },
+      "notice": "skills/cmd-loop-status/NOTICE"
+    },
+    {
+      "id": "cmd-marketing-campaign",
+      "name": "marketing-campaign (ECC command)",
+      "description": "Plan and execute a full marketing campaign. Accepts a product brief and returns positioning, landing page copy, email sequence, social posts, ad variants, video scripts, and a content calendar. Can also review existing copy for conversion quality. This is the slash-command entrypoint that delegates to the marketing-agent; prefer the marketing-campaign skill for the same end-to-end workflow in conversation.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/marketing-campaign.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "marketing",
+        "needs:claude-code"
+      ],
+      "chars": 3479,
+      "tokens": 870,
+      "sha256": "e4c774baf1c6c4117967ff2def74c64b4d71544565206ca69e1c168124aa92b7",
+      "has_scripts": false,
+      "flags": [
+        "declares_tools"
+      ],
+      "bundle": {
+        "files": 1,
+        "bytes": 4064
+      },
+      "meta": "skills/cmd-marketing-campaign/meta.json",
+      "path": "skills/cmd-marketing-campaign/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-marketing-campaign/SKILL.md",
+          "sha256": "e4c774baf1c6c4117967ff2def74c64b4d71544565206ca69e1c168124aa92b7",
+          "name": "",
+          "description": "Plan and execute a full marketing campaign. Accepts a product brief and returns positioning, landing page copy, email sequence, social posts, ad variants, video scripts, and a content calendar. Can also review existing copy for conversion quality. This is the slash-command entrypoint that delegates to the marketing-agent; prefer the marketing-campaign skill for the same end-to-end workflow in conversation."
+        }
+      },
+      "notice": "skills/cmd-marketing-campaign/NOTICE"
+    },
+    {
+      "id": "cmd-model-route",
+      "name": "model-route (ECC command)",
+      "description": "Recommend the best model tier for the current task based on complexity, risk, and budget.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/model-route.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code"
+      ],
+      "chars": 584,
+      "tokens": 146,
+      "sha256": "76dd7a4460ff28c702e68bee10f84552b926b6d24b45c4c821fb639137cdb80f",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 697
+      },
+      "meta": "skills/cmd-model-route/meta.json",
+      "path": "skills/cmd-model-route/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-model-route/SKILL.md",
+          "sha256": "76dd7a4460ff28c702e68bee10f84552b926b6d24b45c4c821fb639137cdb80f",
+          "name": "",
+          "description": "Recommend the best model tier for the current task based on complexity, risk, and budget."
+        }
+      },
+      "notice": "skills/cmd-model-route/NOTICE"
+    },
+    {
+      "id": "cmd-multi-backend",
+      "name": "multi-backend (ECC command)",
+      "description": "Run a backend-focused multi-model workflow for APIs, algorithms, data, and business logic.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/multi-backend.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "planning",
+        "needs:ccg-workflow",
+        "needs:claude-code",
+        "needs:git",
+        "needs:shell",
+        "needs:mcp"
+      ],
+      "chars": 5418,
+      "tokens": 1355,
+      "sha256": "20b0eb60dcf6bcc38cfb0882d3fb166c3b0f1012b3f13fdfdbeb5574d3b7b7f4",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 5568
+      },
+      "meta": "skills/cmd-multi-backend/meta.json",
+      "path": "skills/cmd-multi-backend/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-multi-backend/SKILL.md",
+          "sha256": "20b0eb60dcf6bcc38cfb0882d3fb166c3b0f1012b3f13fdfdbeb5574d3b7b7f4",
+          "name": "",
+          "description": "Run a backend-focused multi-model workflow for APIs, algorithms, data, and business logic."
+        }
+      },
+      "notice": "skills/cmd-multi-backend/NOTICE"
+    },
+    {
+      "id": "cmd-multi-execute",
+      "name": "multi-execute (ECC command)",
+      "description": "Execute a multi-model implementation plan while preserving Claude as the only filesystem writer.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/multi-execute.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "planning",
+        "needs:ccg-workflow",
+        "needs:claude-code",
+        "needs:git",
+        "needs:shell",
+        "needs:mcp"
+      ],
+      "chars": 10871,
+      "tokens": 2718,
+      "sha256": "e83443fe932c4884cfcd2bfe2441590ae0732f6ed2a8c98690e071a4755e0d57",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 11013
+      },
+      "meta": "skills/cmd-multi-execute/meta.json",
+      "path": "skills/cmd-multi-execute/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-multi-execute/SKILL.md",
+          "sha256": "e83443fe932c4884cfcd2bfe2441590ae0732f6ed2a8c98690e071a4755e0d57",
+          "name": "",
+          "description": "Execute a multi-model implementation plan while preserving Claude as the only filesystem writer."
+        }
+      },
+      "notice": "skills/cmd-multi-execute/NOTICE"
+    },
+    {
+      "id": "cmd-multi-frontend",
+      "name": "multi-frontend (ECC command)",
+      "description": "Run a frontend-focused multi-model workflow for components, layouts, animation, and UI polish.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/multi-frontend.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "planning",
+        "needs:ccg-workflow",
+        "needs:claude-code",
+        "needs:git",
+        "needs:shell",
+        "needs:mcp"
+      ],
+      "chars": 5522,
+      "tokens": 1381,
+      "sha256": "2a534398250e6f016c18979bfb6b3939e686fdee4a5883e065705da84eb8ec5f",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 5676
+      },
+      "meta": "skills/cmd-multi-frontend/meta.json",
+      "path": "skills/cmd-multi-frontend/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-multi-frontend/SKILL.md",
+          "sha256": "2a534398250e6f016c18979bfb6b3939e686fdee4a5883e065705da84eb8ec5f",
+          "name": "",
+          "description": "Run a frontend-focused multi-model workflow for components, layouts, animation, and UI polish."
+        }
+      },
+      "notice": "skills/cmd-multi-frontend/NOTICE"
+    },
+    {
+      "id": "cmd-multi-plan",
+      "name": "multi-plan (ECC command)",
+      "description": "Create a multi-model (Codex + Antigravity) implementation plan without modifying production code. Requires the external ccg-workflow runtime, not part of the base ECC install (see Prerequisite below). Use when the user explicitly wants dual-model plan drafts; for a single-model plan with no extra runtime use /plan.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/multi-plan.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "planning",
+        "needs:ccg-workflow",
+        "needs:claude-code",
+        "needs:shell",
+        "needs:mcp"
+      ],
+      "chars": 9674,
+      "tokens": 2419,
+      "sha256": "e099dbbd280814a5b3e06721bfa9c7d56fc956161453fec84ded0c4981833514",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 10030
+      },
+      "meta": "skills/cmd-multi-plan/meta.json",
+      "path": "skills/cmd-multi-plan/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-multi-plan/SKILL.md",
+          "sha256": "e099dbbd280814a5b3e06721bfa9c7d56fc956161453fec84ded0c4981833514",
+          "name": "",
+          "description": "Create a multi-model (Codex + Antigravity) implementation plan without modifying production code. Requires the external ccg-workflow runtime, not part of the base ECC install (see Prerequisite below). Use when the user explicitly wants dual-model plan drafts; for a single-model plan with no extra runtime use /plan."
+        }
+      },
+      "notice": "skills/cmd-multi-plan/NOTICE"
+    },
+    {
+      "id": "cmd-multi-workflow",
+      "name": "multi-workflow (ECC command)",
+      "description": "Run a full multi-model development workflow with research, planning, execution, optimization, and review.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/multi-workflow.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "planning",
+        "needs:ccg-workflow",
+        "needs:claude-code",
+        "needs:shell",
+        "needs:mcp"
+      ],
+      "chars": 7854,
+      "tokens": 1964,
+      "sha256": "8bd9e6f49459f6a90437ef35f00a9324ee7a9d611b6d1a87eabd318cecd18307",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 8027
+      },
+      "meta": "skills/cmd-multi-workflow/meta.json",
+      "path": "skills/cmd-multi-workflow/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-multi-workflow/SKILL.md",
+          "sha256": "8bd9e6f49459f6a90437ef35f00a9324ee7a9d611b6d1a87eabd318cecd18307",
+          "name": "",
+          "description": "Run a full multi-model development workflow with research, planning, execution, optimization, and review."
+        }
+      },
+      "notice": "skills/cmd-multi-workflow/NOTICE"
+    },
+    {
+      "id": "cmd-orch-add-feature",
+      "name": "orch-add-feature (ECC command)",
+      "description": "Orchestrate building a brand-new feature end to end — research, plan, TDD, review, gated commit. Wrapper that kicks off the orch-add-feature skill.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/orch-add-feature.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "agents",
+        "code",
+        "planning"
+      ],
+      "chars": 984,
+      "tokens": 246,
+      "sha256": "66d0b06d7fe462dc1cf6a25b40b840f43019af575f490295abeff178dea15859",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 1173
+      },
+      "meta": "skills/cmd-orch-add-feature/meta.json",
+      "path": "skills/cmd-orch-add-feature/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-orch-add-feature/SKILL.md",
+          "sha256": "66d0b06d7fe462dc1cf6a25b40b840f43019af575f490295abeff178dea15859",
+          "name": "",
+          "description": "Orchestrate building a brand-new feature end to end — research, plan, TDD, review, gated commit. Wrapper that kicks off the orch-add-feature skill."
+        }
+      },
+      "notice": "skills/cmd-orch-add-feature/NOTICE"
+    },
+    {
+      "id": "cmd-orch-build-mvp",
+      "name": "orch-build-mvp (ECC command)",
+      "description": "Orchestrate bootstrapping a working MVP from a design/spec doc — ingest, slice, scaffold, TDD, review, gated commit (reuses the GAN harness). Wrapper for the orch-build-mvp skill.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/orch-build-mvp.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "agents",
+        "code",
+        "planning"
+      ],
+      "chars": 1098,
+      "tokens": 275,
+      "sha256": "5bf9ce047a22523b3972a507c1f2c9817112ab03e586bcccd617976bfe8a2a1d",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 1309
+      },
+      "meta": "skills/cmd-orch-build-mvp/meta.json",
+      "path": "skills/cmd-orch-build-mvp/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-orch-build-mvp/SKILL.md",
+          "sha256": "5bf9ce047a22523b3972a507c1f2c9817112ab03e586bcccd617976bfe8a2a1d",
+          "name": "",
+          "description": "Orchestrate bootstrapping a working MVP from a design/spec doc — ingest, slice, scaffold, TDD, review, gated commit (reuses the GAN harness). Wrapper for the orch-build-mvp skill."
+        }
+      },
+      "notice": "skills/cmd-orch-build-mvp/NOTICE"
+    },
+    {
+      "id": "cmd-orch-change-feature",
+      "name": "orch-change-feature (ECC command)",
+      "description": "Orchestrate altering an existing, working feature to new desired behavior — update tests to the new spec, change impl, review, gated commit. Wrapper for the orch-change-feature skill.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/orch-change-feature.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "agents",
+        "code",
+        "planning"
+      ],
+      "chars": 1173,
+      "tokens": 294,
+      "sha256": "42a3e4e114e46bb076d3d1bef01bcef20a1d0bcf3626d889064c26caa4321074",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 1388
+      },
+      "meta": "skills/cmd-orch-change-feature/meta.json",
+      "path": "skills/cmd-orch-change-feature/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-orch-change-feature/SKILL.md",
+          "sha256": "42a3e4e114e46bb076d3d1bef01bcef20a1d0bcf3626d889064c26caa4321074",
+          "name": "",
+          "description": "Orchestrate altering an existing, working feature to new desired behavior — update tests to the new spec, change impl, review, gated commit. Wrapper for the orch-change-feature skill."
+        }
+      },
+      "notice": "skills/cmd-orch-change-feature/NOTICE"
+    },
+    {
+      "id": "cmd-orch-fix-defect",
+      "name": "orch-fix-defect (ECC command)",
+      "description": "Orchestrate fixing a bug — reproduce it as a failing regression test, fix to green, review, gated commit. Wrapper for the orch-fix-defect skill.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/orch-fix-defect.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "agents",
+        "code",
+        "planning"
+      ],
+      "chars": 1098,
+      "tokens": 275,
+      "sha256": "55eda33703fee9382ef50a445806ef68014e3df76d925274fb552a224d0c366d",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 1272
+      },
+      "meta": "skills/cmd-orch-fix-defect/meta.json",
+      "path": "skills/cmd-orch-fix-defect/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-orch-fix-defect/SKILL.md",
+          "sha256": "55eda33703fee9382ef50a445806ef68014e3df76d925274fb552a224d0c366d",
+          "name": "",
+          "description": "Orchestrate fixing a bug — reproduce it as a failing regression test, fix to green, review, gated commit. Wrapper for the orch-fix-defect skill."
+        }
+      },
+      "notice": "skills/cmd-orch-fix-defect/NOTICE"
+    },
+    {
+      "id": "cmd-orch-refine-code",
+      "name": "orch-refine-code (ECC command)",
+      "description": "Orchestrate a behavior-preserving refactor — confirm tests green, restructure without changing behavior, keep green, review, gated commit. Wrapper for the orch-refine-code skill.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/orch-refine-code.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "agents",
+        "code",
+        "planning"
+      ],
+      "chars": 1265,
+      "tokens": 317,
+      "sha256": "3906cf582bbf1db8d1f8790324ff23aa152c80272640c6056f4dc3545f15a55b",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 1477
+      },
+      "meta": "skills/cmd-orch-refine-code/meta.json",
+      "path": "skills/cmd-orch-refine-code/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-orch-refine-code/SKILL.md",
+          "sha256": "3906cf582bbf1db8d1f8790324ff23aa152c80272640c6056f4dc3545f15a55b",
+          "name": "",
+          "description": "Orchestrate a behavior-preserving refactor — confirm tests green, restructure without changing behavior, keep green, review, gated commit. Wrapper for the orch-refine-code skill."
+        }
+      },
+      "notice": "skills/cmd-orch-refine-code/NOTICE"
+    },
+    {
+      "id": "cmd-orch-review",
+      "name": "orch-review (ECC command)",
+      "description": "Run the orch-review native Workflow over a diff (local changes or a GitHub PR) and report blocking vs advisory findings. Surface for the orch-review workflow. Use for a native-Workflow, adversarially-verified multi-dimension review with fan-out and dedup; for the step-by-step checklist pass use /code-review, and for the multi-agent pass use /review-pr.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/orch-review.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "agents",
+        "code",
+        "review",
+        "needs:git",
+        "needs:shell"
+      ],
+      "chars": 4082,
+      "tokens": 1021,
+      "sha256": "525bb9b2a1a9492e071b252b6f3030b741e8095612cc686e412ccd7ebb56777a",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 4560
+      },
+      "meta": "skills/cmd-orch-review/meta.json",
+      "path": "skills/cmd-orch-review/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-orch-review/SKILL.md",
+          "sha256": "525bb9b2a1a9492e071b252b6f3030b741e8095612cc686e412ccd7ebb56777a",
+          "name": "",
+          "description": "Run the orch-review native Workflow over a diff (local changes or a GitHub PR) and report blocking vs advisory findings. Surface for the orch-review workflow. Use for a native-Workflow, adversarially-verified multi-dimension review with fan-out and dedup; for the step-by-step checklist pass use /code-review, and for the multi-agent pass use /review-pr."
+        }
+      },
+      "notice": "skills/cmd-orch-review/NOTICE"
+    },
+    {
+      "id": "cmd-plan",
+      "name": "plan (ECC command)",
+      "description": "Restate requirements, assess risks, and create step-by-step implementation plan. WAIT for user CONFIRM before touching any code. Use for a single-model inline or PRD-driven implementation plan; for a dual-model (Codex/Antigravity) plan use /multi-plan, and for visual annotate-and-approve review of the resulting plan use /plan-canvas.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/plan.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "planning",
+        "needs:claude-code",
+        "needs:shell"
+      ],
+      "chars": 7349,
+      "tokens": 1838,
+      "sha256": "812eab0fb529f4785246685a30ad1ec6a504265768ab58a392691d9027e44db8",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 7766
+      },
+      "meta": "skills/cmd-plan/meta.json",
+      "path": "skills/cmd-plan/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-plan/SKILL.md",
+          "sha256": "812eab0fb529f4785246685a30ad1ec6a504265768ab58a392691d9027e44db8",
+          "name": "",
+          "description": "Restate requirements, assess risks, and create step-by-step implementation plan. WAIT for user CONFIRM before touching any code. Use for a single-model inline or PRD-driven implementation plan; for a dual-model (Codex/Antigravity) plan use /multi-plan, and for visual annotate-and-approve review of the resulting plan use /plan-canvas."
+        }
+      },
+      "notice": "skills/cmd-plan/NOTICE"
+    },
+    {
+      "id": "cmd-plan-canvas",
+      "name": "plan-canvas (ECC command)",
+      "description": "Open a plan or HTML artifact in the browser Plan Canvas for annotate-and-approve review. This is a thin slash-command entrypoint over the plan-canvas skill, which covers the full workflow and rules.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/plan-canvas.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "agents",
+        "code",
+        "planning",
+        "needs:claude-code"
+      ],
+      "chars": 1506,
+      "tokens": 377,
+      "sha256": "c5fed6a525ca022889ca8ede056e4843c0c7c567e6b14a2e555ccabf2a807fdb",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 1810
+      },
+      "meta": "skills/cmd-plan-canvas/meta.json",
+      "path": "skills/cmd-plan-canvas/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-plan-canvas/SKILL.md",
+          "sha256": "c5fed6a525ca022889ca8ede056e4843c0c7c567e6b14a2e555ccabf2a807fdb",
+          "name": "",
+          "description": "Open a plan or HTML artifact in the browser Plan Canvas for annotate-and-approve review. This is a thin slash-command entrypoint over the plan-canvas skill, which covers the full workflow and rules."
+        }
+      },
+      "notice": "skills/cmd-plan-canvas/NOTICE"
+    },
+    {
+      "id": "cmd-plan-prd",
+      "name": "plan-prd (ECC command)",
+      "description": "Generate a lean, problem-first PRD and hand off to /plan for implementation planning.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/plan-prd.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "agents",
+        "code",
+        "planning",
+        "needs:claude-code",
+        "needs:shell"
+      ],
+      "chars": 5142,
+      "tokens": 1286,
+      "sha256": "f77dd0e0dcdf43fc07b74c8d76fc89121b4b1994a20b08ac72753c00277140aa",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 5380
+      },
+      "meta": "skills/cmd-plan-prd/meta.json",
+      "path": "skills/cmd-plan-prd/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-plan-prd/SKILL.md",
+          "sha256": "f77dd0e0dcdf43fc07b74c8d76fc89121b4b1994a20b08ac72753c00277140aa",
+          "name": "",
+          "description": "Generate a lean, problem-first PRD and hand off to /plan for implementation planning."
+        }
+      },
+      "notice": "skills/cmd-plan-prd/NOTICE"
+    },
+    {
+      "id": "cmd-pm2",
+      "name": "pm2 (ECC command)",
+      "description": "Analyze a project and generate PM2 service commands for detected frontend, backend, or database services.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/pm2.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "needs:claude-code",
+        "needs:shell"
+      ],
+      "chars": 6569,
+      "tokens": 1643,
+      "sha256": "788b9170fd7aefb751079a6e37f2e4c8196ba545883a4de0327469de2152b2bf",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 6804
+      },
+      "meta": "skills/cmd-pm2/meta.json",
+      "path": "skills/cmd-pm2/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-pm2/SKILL.md",
+          "sha256": "788b9170fd7aefb751079a6e37f2e4c8196ba545883a4de0327469de2152b2bf",
+          "name": "",
+          "description": "Analyze a project and generate PM2 service commands for detected frontend, backend, or database services."
+        }
+      },
+      "notice": "skills/cmd-pm2/NOTICE"
+    },
+    {
+      "id": "cmd-pr",
+      "name": "pr (ECC command)",
+      "description": "Create a GitHub PR from current branch with unpushed commits — discovers templates, analyzes changes, pushes",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/pr.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "needs:claude-code",
+        "needs:git",
+        "needs:shell"
+      ],
+      "chars": 4603,
+      "tokens": 1151,
+      "sha256": "5eebd6fc546362ce8daf52a91ab4aaa53be15c586beeb70673e5a1473ae8dfef",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 4826
+      },
+      "meta": "skills/cmd-pr/meta.json",
+      "path": "skills/cmd-pr/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-pr/SKILL.md",
+          "sha256": "5eebd6fc546362ce8daf52a91ab4aaa53be15c586beeb70673e5a1473ae8dfef",
+          "name": "",
+          "description": "Create a GitHub PR from current branch with unpushed commits — discovers templates, analyzes changes, pushes"
+        }
+      },
+      "notice": "skills/cmd-pr/NOTICE"
+    },
+    {
+      "id": "cmd-project-init",
+      "name": "project-init (ECC command)",
+      "description": "Detect a project's stack and produce a dry-run ECC onboarding plan using the repository's install manifests and stack mappings. Use to onboard ECC into a target project via a reviewable dry-run plan; for general feature discovery and navigation use the ecc-guide skill or /ecc-guide command instead.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/project-init.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "planning",
+        "needs:claude-code",
+        "needs:shell"
+      ],
+      "chars": 3923,
+      "tokens": 981,
+      "sha256": "a0b531b1f06cd7cc2c1d469c48dee4fa94974a7c0de86ce1dd62876ff001dd00",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 4246
+      },
+      "meta": "skills/cmd-project-init/meta.json",
+      "path": "skills/cmd-project-init/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-project-init/SKILL.md",
+          "sha256": "a0b531b1f06cd7cc2c1d469c48dee4fa94974a7c0de86ce1dd62876ff001dd00",
+          "name": "",
+          "description": "Detect a project's stack and produce a dry-run ECC onboarding plan using the repository's install manifests and stack mappings. Use to onboard ECC into a target project via a reviewable dry-run plan; for general feature discovery and navigation use the ecc-guide skill or /ecc-guide command instead."
+        }
+      },
+      "notice": "skills/cmd-project-init/NOTICE"
+    },
+    {
+      "id": "cmd-projects",
+      "name": "projects",
+      "description": "List known projects and their instinct statistics",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/projects.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "planning",
+        "needs:ecc-runtime",
+        "needs:claude-code",
+        "needs:shell"
+      ],
+      "chars": 751,
+      "tokens": 188,
+      "sha256": "d14ead53fe46fafc14ff6777b96ddcae734f24d39c94c1d98471b891e8544161",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 853
+      },
+      "meta": "skills/cmd-projects/meta.json",
+      "path": "skills/cmd-projects/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-projects/SKILL.md",
+          "sha256": "d14ead53fe46fafc14ff6777b96ddcae734f24d39c94c1d98471b891e8544161",
+          "name": "projects",
+          "description": "List known projects and their instinct statistics"
+        }
+      },
+      "notice": "skills/cmd-projects/NOTICE"
+    },
+    {
+      "id": "cmd-promote",
+      "name": "promote",
+      "description": "Promote project-scoped instincts to global scope",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/promote.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "learning",
+        "needs:ecc-runtime",
+        "needs:claude-code",
+        "needs:shell"
+      ],
+      "chars": 1163,
+      "tokens": 291,
+      "sha256": "670b6cdf33585630a7e07e70ad2c7c35d81f1d26f3f4ae47feb0a6d5b0e2fcbb",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 1263
+      },
+      "meta": "skills/cmd-promote/meta.json",
+      "path": "skills/cmd-promote/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-promote/SKILL.md",
+          "sha256": "670b6cdf33585630a7e07e70ad2c7c35d81f1d26f3f4ae47feb0a6d5b0e2fcbb",
+          "name": "promote",
+          "description": "Promote project-scoped instincts to global scope"
+        }
+      },
+      "notice": "skills/cmd-promote/NOTICE"
+    },
+    {
+      "id": "cmd-prp-commit",
+      "name": "prp-commit (ECC command)",
+      "description": "Quick commit with natural language file targeting — describe what to commit in plain English",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/prp-commit.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "planning",
+        "needs:git",
+        "needs:shell"
+      ],
+      "chars": 2843,
+      "tokens": 711,
+      "sha256": "26404fa7fec4f099342a665310e0720ab22db707c4788fd005cd877c09299127",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 3057
+      },
+      "meta": "skills/cmd-prp-commit/meta.json",
+      "path": "skills/cmd-prp-commit/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-prp-commit/SKILL.md",
+          "sha256": "26404fa7fec4f099342a665310e0720ab22db707c4788fd005cd877c09299127",
+          "name": "",
+          "description": "Quick commit with natural language file targeting — describe what to commit in plain English"
+        }
+      },
+      "notice": "skills/cmd-prp-commit/NOTICE"
+    },
+    {
+      "id": "cmd-prp-implement",
+      "name": "prp-implement (ECC command)",
+      "description": "Execute an implementation plan with rigorous validation loops",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/prp-implement.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "planning",
+        "needs:claude-code",
+        "needs:git",
+        "needs:shell"
+      ],
+      "chars": 8775,
+      "tokens": 2194,
+      "sha256": "ab4500f13724cb820ce9a3cefe631a70ef74f336f5d5e7a612db077f7aaacb7c",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 8949
+      },
+      "meta": "skills/cmd-prp-implement/meta.json",
+      "path": "skills/cmd-prp-implement/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-prp-implement/SKILL.md",
+          "sha256": "ab4500f13724cb820ce9a3cefe631a70ef74f336f5d5e7a612db077f7aaacb7c",
+          "name": "",
+          "description": "Execute an implementation plan with rigorous validation loops"
+        }
+      },
+      "notice": "skills/cmd-prp-implement/NOTICE"
+    },
+    {
+      "id": "cmd-prp-plan",
+      "name": "prp-plan (ECC command)",
+      "description": "Create comprehensive feature implementation plan with codebase analysis and pattern extraction",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/prp-plan.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "planning",
+        "needs:claude-code",
+        "needs:shell"
+      ],
+      "chars": 13415,
+      "tokens": 3354,
+      "sha256": "989f1a4cd76b1cfd91fb40e77768cc69d97c434c781b6b7d7503fec7317dc15b",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 13917
+      },
+      "meta": "skills/cmd-prp-plan/meta.json",
+      "path": "skills/cmd-prp-plan/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-prp-plan/SKILL.md",
+          "sha256": "989f1a4cd76b1cfd91fb40e77768cc69d97c434c781b6b7d7503fec7317dc15b",
+          "name": "",
+          "description": "Create comprehensive feature implementation plan with codebase analysis and pattern extraction"
+        }
+      },
+      "notice": "skills/cmd-prp-plan/NOTICE"
+    },
+    {
+      "id": "cmd-prp-pr",
+      "name": "prp-pr (ECC command)",
+      "description": "Alias of /pr for the PRP workflow series. Use when creating a pull request mid-PRP workflow; otherwise use /pr.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/prp-pr.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "planning",
+        "needs:claude-code",
+        "needs:git",
+        "needs:shell"
+      ],
+      "chars": 4527,
+      "tokens": 1132,
+      "sha256": "1849a487109832c6bfb977cabdd05ef72050c65158d8e2f9e77b6e55c832c0b9",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 4747
+      },
+      "meta": "skills/cmd-prp-pr/meta.json",
+      "path": "skills/cmd-prp-pr/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-prp-pr/SKILL.md",
+          "sha256": "1849a487109832c6bfb977cabdd05ef72050c65158d8e2f9e77b6e55c832c0b9",
+          "name": "",
+          "description": "Alias of /pr for the PRP workflow series. Use when creating a pull request mid-PRP workflow; otherwise use /pr."
+        }
+      },
+      "notice": "skills/cmd-prp-pr/NOTICE"
+    },
+    {
+      "id": "cmd-prp-prd",
+      "name": "prp-prd (ECC command)",
+      "description": "Interactive PRD generator - problem-first, hypothesis-driven product spec with back-and-forth questioning",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/prp-prd.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "planning",
+        "needs:claude-code"
+      ],
+      "chars": 12185,
+      "tokens": 3047,
+      "sha256": "7879a89af304d60783ca0ef084585b68dad9f57f10765fb2bcee083d0efa0666",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 14093
+      },
+      "meta": "skills/cmd-prp-prd/meta.json",
+      "path": "skills/cmd-prp-prd/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-prp-prd/SKILL.md",
+          "sha256": "7879a89af304d60783ca0ef084585b68dad9f57f10765fb2bcee083d0efa0666",
+          "name": "",
+          "description": "Interactive PRD generator - problem-first, hypothesis-driven product spec with back-and-forth questioning"
+        }
+      },
+      "notice": "skills/cmd-prp-prd/NOTICE"
+    },
+    {
+      "id": "cmd-prune",
+      "name": "prune",
+      "description": "Delete pending instincts older than 30 days that were never promoted. Thin CLI wrapper for continuous-learning-v2's instinct-cli.py prune command; use to clean up stale pending instincts that were never reviewed or promoted.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/prune.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "learning",
+        "needs:ecc-runtime",
+        "needs:claude-code",
+        "needs:shell"
+      ],
+      "chars": 633,
+      "tokens": 159,
+      "sha256": "3a130894966ec96f51151ba7aab82bc65936704e6f724264f15e7ac78dd8ff21",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 907
+      },
+      "meta": "skills/cmd-prune/meta.json",
+      "path": "skills/cmd-prune/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-prune/SKILL.md",
+          "sha256": "3a130894966ec96f51151ba7aab82bc65936704e6f724264f15e7ac78dd8ff21",
+          "name": "prune",
+          "description": "Delete pending instincts older than 30 days that were never promoted. Thin CLI wrapper for continuous-learning-v2's instinct-cli.py prune command; use to clean up stale pending instincts that were never reviewed or promoted."
+        }
+      },
+      "notice": "skills/cmd-prune/NOTICE"
+    },
+    {
+      "id": "cmd-python-review",
+      "name": "python-review (ECC command)",
+      "description": "Comprehensive Python code review for PEP 8 compliance, type hints, security, and Pythonic idioms. Invokes the python-reviewer agent.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/python-review.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "backend",
+        "python",
+        "code",
+        "review",
+        "needs:git",
+        "needs:shell"
+      ],
+      "chars": 6495,
+      "tokens": 1624,
+      "sha256": "a50cc276b630807eef1ec0310abff182eef056e5a5bd326dce0597aa4a4abb2d",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 6657
+      },
+      "meta": "skills/cmd-python-review/meta.json",
+      "path": "skills/cmd-python-review/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-python-review/SKILL.md",
+          "sha256": "a50cc276b630807eef1ec0310abff182eef056e5a5bd326dce0597aa4a4abb2d",
+          "name": "",
+          "description": "Comprehensive Python code review for PEP 8 compliance, type hints, security, and Pythonic idioms. Invokes the python-reviewer agent."
+        }
+      },
+      "notice": "skills/cmd-python-review/NOTICE"
+    },
+    {
+      "id": "cmd-quality-gate",
+      "name": "quality-gate (ECC command)",
+      "description": "Run the ECC formatter quality gate for a single file and report remediation steps.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/quality-gate.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "testing",
+        "code",
+        "needs:claude-code",
+        "needs:shell"
+      ],
+      "chars": 1803,
+      "tokens": 451,
+      "sha256": "b775b986780b253bc9c30c2f03c2716cfb5d5f382eb55471da9a9c28290dffe6",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 1909
+      },
+      "meta": "skills/cmd-quality-gate/meta.json",
+      "path": "skills/cmd-quality-gate/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-quality-gate/SKILL.md",
+          "sha256": "b775b986780b253bc9c30c2f03c2716cfb5d5f382eb55471da9a9c28290dffe6",
+          "name": "",
+          "description": "Run the ECC formatter quality gate for a single file and report remediation steps."
+        }
+      },
+      "notice": "skills/cmd-quality-gate/NOTICE"
+    },
+    {
+      "id": "cmd-react-build",
+      "name": "react-build (ECC command)",
+      "description": "Fix React build failures (Vite, webpack, Next.js, CRA, Parcel, esbuild, Bun) incrementally — JSX/TSX compile errors, hydration mismatches, server/client component boundary failures, missing types. Invokes the react-build-resolver agent for minimal, surgical fixes.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/react-build.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "web",
+        "react",
+        "javascript",
+        "code",
+        "build",
+        "needs:shell"
+      ],
+      "chars": 5138,
+      "tokens": 1285,
+      "sha256": "13495f325361a6b4b0a585ec6bbe2ef4bb3bd49fd3a5d473f56f04b21a28016d",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 5454
+      },
+      "meta": "skills/cmd-react-build/meta.json",
+      "path": "skills/cmd-react-build/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-react-build/SKILL.md",
+          "sha256": "13495f325361a6b4b0a585ec6bbe2ef4bb3bd49fd3a5d473f56f04b21a28016d",
+          "name": "",
+          "description": "Fix React build failures (Vite, webpack, Next.js, CRA, Parcel, esbuild, Bun) incrementally — JSX/TSX compile errors, hydration mismatches, server/client component boundary failures, missing types. Invokes the react-build-resolver agent for minimal, surgical fixes."
+        }
+      },
+      "notice": "skills/cmd-react-build/NOTICE"
+    },
+    {
+      "id": "cmd-react-review",
+      "name": "react-review (ECC command)",
+      "description": "Comprehensive React/JSX code review for hook correctness, render performance, server/client component boundaries, accessibility, and React-specific security. Invokes the react-reviewer agent (and typescript-reviewer alongside on TSX/JSX changes).",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/react-review.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "web",
+        "react",
+        "javascript",
+        "code",
+        "review",
+        "needs:git",
+        "needs:shell"
+      ],
+      "chars": 5546,
+      "tokens": 1387,
+      "sha256": "d3b4579c9e94922794e8dbe19a5a4afba29890ae98d8edb036a79e30a7dc8ddb",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 5820
+      },
+      "meta": "skills/cmd-react-review/meta.json",
+      "path": "skills/cmd-react-review/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-react-review/SKILL.md",
+          "sha256": "d3b4579c9e94922794e8dbe19a5a4afba29890ae98d8edb036a79e30a7dc8ddb",
+          "name": "",
+          "description": "Comprehensive React/JSX code review for hook correctness, render performance, server/client component boundaries, accessibility, and React-specific security. Invokes the react-reviewer agent (and typescript-reviewer alongside on TSX/JSX changes)."
+        }
+      },
+      "notice": "skills/cmd-react-review/NOTICE"
+    },
+    {
+      "id": "cmd-react-test",
+      "name": "react-test (ECC command)",
+      "description": "Enforce TDD workflow for React. Write React Testing Library tests first (behavior-focused, accessibility-first), then implement components. Detects Vitest or Jest and verifies coverage targets.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/react-test.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "web",
+        "react",
+        "javascript",
+        "code",
+        "testing",
+        "needs:shell"
+      ],
+      "chars": 7091,
+      "tokens": 1773,
+      "sha256": "901a3ecf0d643bf0b0c969deb457cf998c1b93041fa1158168d48ac942802f5a",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 7335
+      },
+      "meta": "skills/cmd-react-test/meta.json",
+      "path": "skills/cmd-react-test/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-react-test/SKILL.md",
+          "sha256": "901a3ecf0d643bf0b0c969deb457cf998c1b93041fa1158168d48ac942802f5a",
+          "name": "",
+          "description": "Enforce TDD workflow for React. Write React Testing Library tests first (behavior-focused, accessibility-first), then implement components. Detects Vitest or Jest and verifies coverage targets."
+        }
+      },
+      "notice": "skills/cmd-react-test/NOTICE"
+    },
+    {
+      "id": "cmd-refactor-clean",
+      "name": "refactor-clean (ECC command)",
+      "description": "Safely identify and remove dead code with verification after each change.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/refactor-clean.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "needs:git",
+        "needs:shell"
+      ],
+      "chars": 2660,
+      "tokens": 665,
+      "sha256": "908fd13f6d22e350b30a7a72baa5302297692df21d23a7dfec4c49463adf95e3",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 2901
+      },
+      "meta": "skills/cmd-refactor-clean/meta.json",
+      "path": "skills/cmd-refactor-clean/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-refactor-clean/SKILL.md",
+          "sha256": "908fd13f6d22e350b30a7a72baa5302297692df21d23a7dfec4c49463adf95e3",
+          "name": "",
+          "description": "Safely identify and remove dead code with verification after each change."
+        }
+      },
+      "notice": "skills/cmd-refactor-clean/NOTICE"
+    },
+    {
+      "id": "cmd-resume-session",
+      "name": "resume-session (ECC command)",
+      "description": "Load the most recent session file from ~/.claude/session-data/ and resume work with full context from where the last session ended.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/resume-session.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "sessions",
+        "needs:claude-code"
+      ],
+      "chars": 7536,
+      "tokens": 1884,
+      "sha256": "8bf583f2a37add22ceb886a94ab9e442b446f8ed2367751c4bb3cb2d3e23182e",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 8105
+      },
+      "meta": "skills/cmd-resume-session/meta.json",
+      "path": "skills/cmd-resume-session/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-resume-session/SKILL.md",
+          "sha256": "8bf583f2a37add22ceb886a94ab9e442b446f8ed2367751c4bb3cb2d3e23182e",
+          "name": "",
+          "description": "Load the most recent session file from ~/.claude/session-data/ and resume work with full context from where the last session ended."
+        }
+      },
+      "notice": "skills/cmd-resume-session/NOTICE"
+    },
+    {
+      "id": "cmd-review-pr",
+      "name": "review-pr (ECC command)",
+      "description": "Comprehensive PR review using specialized agents (code-reviewer, comment-analyzer, pr-test-analyzer, silent-failure-hunter, type-design-analyzer, code-simplifier). Use for a multi-agent PR review pass; for the adversarially-verified Workflow pass use /orch-review, and for the standalone step-by-step checklist review use /code-review.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/review-pr.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "review",
+        "needs:git"
+      ],
+      "chars": 984,
+      "tokens": 246,
+      "sha256": "0cc30e3b32f2386140c50230e6cf35a7004f0e4335c8d13405228f2c8da2efbe",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 1343
+      },
+      "meta": "skills/cmd-review-pr/meta.json",
+      "path": "skills/cmd-review-pr/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-review-pr/SKILL.md",
+          "sha256": "0cc30e3b32f2386140c50230e6cf35a7004f0e4335c8d13405228f2c8da2efbe",
+          "name": "",
+          "description": "Comprehensive PR review using specialized agents (code-reviewer, comment-analyzer, pr-test-analyzer, silent-failure-hunter, type-design-analyzer, code-simplifier). Use for a multi-agent PR review pass; for the adversarially-verified Workflow pass use /orch-review, and for the standalone step-by-step checklist review use /code-review."
+        }
+      },
+      "notice": "skills/cmd-review-pr/NOTICE"
+    },
+    {
+      "id": "cmd-rust-build",
+      "name": "rust-build (ECC command)",
+      "description": "Fix Rust build errors, borrow checker issues, and dependency problems incrementally. Invokes the rust-build-resolver agent for minimal, surgical fixes.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/rust-build.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "backend",
+        "rust",
+        "code",
+        "build",
+        "needs:shell"
+      ],
+      "chars": 4397,
+      "tokens": 1100,
+      "sha256": "ae6ddcd334f3bc3c23de74a8aa4cecc23a2b3d8cfe4aafac4b3eba65878628cd",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 4578
+      },
+      "meta": "skills/cmd-rust-build/meta.json",
+      "path": "skills/cmd-rust-build/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-rust-build/SKILL.md",
+          "sha256": "ae6ddcd334f3bc3c23de74a8aa4cecc23a2b3d8cfe4aafac4b3eba65878628cd",
+          "name": "",
+          "description": "Fix Rust build errors, borrow checker issues, and dependency problems incrementally. Invokes the rust-build-resolver agent for minimal, surgical fixes."
+        }
+      },
+      "notice": "skills/cmd-rust-build/NOTICE"
+    },
+    {
+      "id": "cmd-rust-review",
+      "name": "rust-review (ECC command)",
+      "description": "Comprehensive Rust code review for ownership, lifetimes, error handling, unsafe usage, and idiomatic patterns. Invokes the rust-reviewer agent.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/rust-review.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "backend",
+        "rust",
+        "code",
+        "review",
+        "needs:git",
+        "needs:shell"
+      ],
+      "chars": 3729,
+      "tokens": 933,
+      "sha256": "5e4789170142c8f1c758dab736d55ebb433d124f66d7549c296aef8ba7cfb2d9",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 3898
+      },
+      "meta": "skills/cmd-rust-review/meta.json",
+      "path": "skills/cmd-rust-review/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-rust-review/SKILL.md",
+          "sha256": "5e4789170142c8f1c758dab736d55ebb433d124f66d7549c296aef8ba7cfb2d9",
+          "name": "",
+          "description": "Comprehensive Rust code review for ownership, lifetimes, error handling, unsafe usage, and idiomatic patterns. Invokes the rust-reviewer agent."
+        }
+      },
+      "notice": "skills/cmd-rust-review/NOTICE"
+    },
+    {
+      "id": "cmd-rust-test",
+      "name": "rust-test (ECC command)",
+      "description": "Enforce TDD workflow for Rust. Write tests first, then implement. Verify 80%+ coverage with cargo-llvm-cov.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/rust-test.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "backend",
+        "rust",
+        "code",
+        "testing",
+        "needs:shell"
+      ],
+      "chars": 6864,
+      "tokens": 1716,
+      "sha256": "c2fe9bbed336922343d1f8749547bf97fab6d3e47ee8a936dd6dc96ec4f937a1",
+      "has_scripts": false,
+      "flags": [
+        "email"
+      ],
+      "bundle": {
+        "files": 1,
+        "bytes": 7003
+      },
+      "meta": "skills/cmd-rust-test/meta.json",
+      "path": "skills/cmd-rust-test/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-rust-test/SKILL.md",
+          "sha256": "c2fe9bbed336922343d1f8749547bf97fab6d3e47ee8a936dd6dc96ec4f937a1",
+          "name": "",
+          "description": "Enforce TDD workflow for Rust. Write tests first, then implement. Verify 80%+ coverage with cargo-llvm-cov."
+        }
+      },
+      "notice": "skills/cmd-rust-test/NOTICE"
+    },
+    {
+      "id": "cmd-santa-loop",
+      "name": "santa-loop (ECC command)",
+      "description": "Adversarial dual-review convergence loop — two independent model reviewers must both approve before code ships. Use for the CLI-driven version of this loop; wraps the santa-method skill.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/santa-loop.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "agents",
+        "code",
+        "needs:ccg-workflow",
+        "needs:claude-code",
+        "needs:git",
+        "needs:shell"
+      ],
+      "chars": 8411,
+      "tokens": 2103,
+      "sha256": "4aa5acfca233e48f334eabf56e9a3d4069e9de846d8a1798b9ef2f652dccbeed",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 8647
+      },
+      "meta": "skills/cmd-santa-loop/meta.json",
+      "path": "skills/cmd-santa-loop/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-santa-loop/SKILL.md",
+          "sha256": "4aa5acfca233e48f334eabf56e9a3d4069e9de846d8a1798b9ef2f652dccbeed",
+          "name": "",
+          "description": "Adversarial dual-review convergence loop — two independent model reviewers must both approve before code ships. Use for the CLI-driven version of this loop; wraps the santa-method skill."
+        }
+      },
+      "notice": "skills/cmd-santa-loop/NOTICE"
+    },
+    {
+      "id": "cmd-save-session",
+      "name": "save-session (ECC command)",
+      "description": "Save current session state to a dated file in ~/.claude/session-data/ so work can be resumed in a future session with full context.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/save-session.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "sessions",
+        "needs:claude-code",
+        "needs:git",
+        "needs:shell"
+      ],
+      "chars": 9501,
+      "tokens": 2376,
+      "sha256": "f3bf141214b70802757e6836df8cd82141cbd89dda6a959f03d7e1fe7b65031a",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 9702
+      },
+      "meta": "skills/cmd-save-session/meta.json",
+      "path": "skills/cmd-save-session/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-save-session/SKILL.md",
+          "sha256": "f3bf141214b70802757e6836df8cd82141cbd89dda6a959f03d7e1fe7b65031a",
+          "name": "",
+          "description": "Save current session state to a dated file in ~/.claude/session-data/ so work can be resumed in a future session with full context."
+        }
+      },
+      "notice": "skills/cmd-save-session/NOTICE"
+    },
+    {
+      "id": "cmd-security-scan",
+      "name": "security-scan (ECC command)",
+      "description": "Run AgentShield against agent, hook, MCP, permission, and secret surfaces. This is the slash-command entrypoint for that audit; prefer the security-scan skill for the same AgentShield audit in conversation.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/security-scan.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "security",
+        "code",
+        "needs:ecc-runtime",
+        "needs:claude-code",
+        "needs:shell",
+        "needs:mcp"
+      ],
+      "chars": 2484,
+      "tokens": 621,
+      "sha256": "d91a83d15c243f4d488a09719c3cbeb1956d6a1e6d1a99a49592b1a84a7d76c1",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 2757
+      },
+      "meta": "skills/cmd-security-scan/meta.json",
+      "path": "skills/cmd-security-scan/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-security-scan/SKILL.md",
+          "sha256": "d91a83d15c243f4d488a09719c3cbeb1956d6a1e6d1a99a49592b1a84a7d76c1",
+          "name": "",
+          "description": "Run AgentShield against agent, hook, MCP, permission, and secret surfaces. This is the slash-command entrypoint for that audit; prefer the security-scan skill for the same AgentShield audit in conversation."
+        }
+      },
+      "notice": "skills/cmd-security-scan/NOTICE"
+    },
+    {
+      "id": "cmd-sessions",
+      "name": "sessions (ECC command)",
+      "description": "Manage Claude Code session history, aliases, and session metadata.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/sessions.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "sessions",
+        "needs:ecc-runtime",
+        "needs:claude-code",
+        "needs:git",
+        "needs:shell"
+      ],
+      "chars": 18246,
+      "tokens": 4562,
+      "sha256": "b11b2ff1bbc2ebc7eff57a3d09d11456a139832c5f08be3c724fd04c385993fb",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 18644
+      },
+      "meta": "skills/cmd-sessions/meta.json",
+      "path": "skills/cmd-sessions/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-sessions/SKILL.md",
+          "sha256": "b11b2ff1bbc2ebc7eff57a3d09d11456a139832c5f08be3c724fd04c385993fb",
+          "name": "",
+          "description": "Manage Claude Code session history, aliases, and session metadata."
+        }
+      },
+      "notice": "skills/cmd-sessions/NOTICE"
+    },
+    {
+      "id": "cmd-setup-pm",
+      "name": "setup-pm (ECC command)",
+      "description": "Configure your preferred package manager (npm/pnpm/yarn/bun)",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/setup-pm.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "needs:claude-code",
+        "needs:shell"
+      ],
+      "chars": 1506,
+      "tokens": 377,
+      "sha256": "70b3c24b756fe80fef880750710dbca836d31c169c415223e3cbd8bafa1a3c1d",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 1621
+      },
+      "meta": "skills/cmd-setup-pm/meta.json",
+      "path": "skills/cmd-setup-pm/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-setup-pm/SKILL.md",
+          "sha256": "70b3c24b756fe80fef880750710dbca836d31c169c415223e3cbd8bafa1a3c1d",
+          "name": "",
+          "description": "Configure your preferred package manager (npm/pnpm/yarn/bun)"
+        }
+      },
+      "notice": "skills/cmd-setup-pm/NOTICE"
+    },
+    {
+      "id": "cmd-skill-create",
+      "name": "skill-create",
+      "description": "Analyze local git history to extract coding patterns and generate SKILL.md files. Local version of the Skill Creator GitHub App. Use to generate new skills from local git history on demand; check the skill-scout skill first to avoid duplicating an existing local, marketplace, or GitHub skill.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/skill-create.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "agents",
+        "code",
+        "learning",
+        "needs:claude-code",
+        "needs:git",
+        "needs:shell"
+      ],
+      "chars": 6597,
+      "tokens": 1650,
+      "sha256": "7f96857a9890710c953b0f6d0b0e8ea689bd224290f8c74a8922649fa9820a9d",
+      "has_scripts": false,
+      "flags": [
+        "declares_tools"
+      ],
+      "bundle": {
+        "files": 1,
+        "bytes": 6992
+      },
+      "meta": "skills/cmd-skill-create/meta.json",
+      "path": "skills/cmd-skill-create/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-skill-create/SKILL.md",
+          "sha256": "7f96857a9890710c953b0f6d0b0e8ea689bd224290f8c74a8922649fa9820a9d",
+          "name": "skill-create",
+          "description": "Analyze local git history to extract coding patterns and generate SKILL.md files. Local version of the Skill Creator GitHub App. Use to generate new skills from local git history on demand; check the skill-scout skill first to avoid duplicating an existing local, marketplace, or GitHub skill."
+        }
+      },
+      "notice": "skills/cmd-skill-create/NOTICE"
+    },
+    {
+      "id": "cmd-skill-health",
+      "name": "skill-health",
+      "description": "Show skill portfolio health dashboard with charts and analytics. Use for the quantitative usage/success-rate dashboard; for a qualitative compliance or quality audit use the skill-stocktake skill.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/skill-health.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "agents",
+        "code",
+        "learning",
+        "needs:ecc-runtime",
+        "needs:shell"
+      ],
+      "chars": 6206,
+      "tokens": 1552,
+      "sha256": "1b04d5be8fdd30dbc951bb7d311f4ea940456c5a3a5a4d6390e5a10937d4f42e",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 6467
+      },
+      "meta": "skills/cmd-skill-health/meta.json",
+      "path": "skills/cmd-skill-health/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-skill-health/SKILL.md",
+          "sha256": "1b04d5be8fdd30dbc951bb7d311f4ea940456c5a3a5a4d6390e5a10937d4f42e",
+          "name": "skill-health",
+          "description": "Show skill portfolio health dashboard with charts and analytics. Use for the quantitative usage/success-rate dashboard; for a qualitative compliance or quality audit use the skill-stocktake skill."
+        }
+      },
+      "notice": "skills/cmd-skill-health/NOTICE"
+    },
+    {
+      "id": "cmd-skill-host-compat",
+      "name": "skill-host-compat",
+      "description": "Lint ECC skills for Codex/Cursor-safe frontmatter and Claude-only substitutions before a skill PR.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/skill-host-compat.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "agents",
+        "code",
+        "learning",
+        "needs:ecc-runtime",
+        "needs:shell"
+      ],
+      "chars": 3928,
+      "tokens": 982,
+      "sha256": "b8902160745854178d0cc2a6739a8b76660668f0d5e0dd851d086bd46bb60ccd",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 4088
+      },
+      "meta": "skills/cmd-skill-host-compat/meta.json",
+      "path": "skills/cmd-skill-host-compat/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-skill-host-compat/SKILL.md",
+          "sha256": "b8902160745854178d0cc2a6739a8b76660668f0d5e0dd851d086bd46bb60ccd",
+          "name": "skill-host-compat",
+          "description": "Lint ECC skills for Codex/Cursor-safe frontmatter and Claude-only substitutions before a skill PR."
+        }
+      },
+      "notice": "skills/cmd-skill-host-compat/NOTICE"
+    },
+    {
+      "id": "cmd-test-coverage",
+      "name": "test-coverage (ECC command)",
+      "description": "Analyze coverage, identify gaps, and generate missing tests toward the target threshold.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/test-coverage.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "testing",
+        "code",
+        "needs:shell"
+      ],
+      "chars": 2492,
+      "tokens": 623,
+      "sha256": "78bd0bac883dd873c58c1c5a16f9929e0034e90b45181b994023bf1cb1588864",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 2742
+      },
+      "meta": "skills/cmd-test-coverage/meta.json",
+      "path": "skills/cmd-test-coverage/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-test-coverage/SKILL.md",
+          "sha256": "78bd0bac883dd873c58c1c5a16f9929e0034e90b45181b994023bf1cb1588864",
+          "name": "",
+          "description": "Analyze coverage, identify gaps, and generate missing tests toward the target threshold."
+        }
+      },
+      "notice": "skills/cmd-test-coverage/NOTICE"
+    },
+    {
+      "id": "cmd-token-card",
+      "name": "token-card (ECC command)",
+      "description": "Render a token-usage stat card from local agent session logs and commit it to the repo. Invokes the token-card skill.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/token-card.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "agents",
+        "code"
+      ],
+      "chars": 920,
+      "tokens": 230,
+      "sha256": "d4469112bb5947c789a1b0d3191497665fbc8406dfeaceb8b4597755e2ff9752",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 1133
+      },
+      "meta": "skills/cmd-token-card/meta.json",
+      "path": "skills/cmd-token-card/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-token-card/SKILL.md",
+          "sha256": "d4469112bb5947c789a1b0d3191497665fbc8406dfeaceb8b4597755e2ff9752",
+          "name": "",
+          "description": "Render a token-usage stat card from local agent session logs and commit it to the repo. Invokes the token-card skill."
+        }
+      },
+      "notice": "skills/cmd-token-card/NOTICE"
+    },
+    {
+      "id": "cmd-ui-canvas",
+      "name": "ui-canvas (ECC command)",
+      "description": "Preview a UI component mockup in the browser UI Canvas where the user hand-edits it (move, resize, text, delete, restyle), tests it across viewports, chats with you, and clicks Save and Finish; you then build the exported design for real. Thin entrypoint over the ui-canvas skill.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/ui-canvas.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "design",
+        "needs:claude-code"
+      ],
+      "chars": 2297,
+      "tokens": 575,
+      "sha256": "669744df2684e2cafe9f9e3d02ddf9cc70a4d7df0d3b3a0219bc2222f41b6b93",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 2689
+      },
+      "meta": "skills/cmd-ui-canvas/meta.json",
+      "path": "skills/cmd-ui-canvas/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-ui-canvas/SKILL.md",
+          "sha256": "669744df2684e2cafe9f9e3d02ddf9cc70a4d7df0d3b3a0219bc2222f41b6b93",
+          "name": "",
+          "description": "Preview a UI component mockup in the browser UI Canvas where the user hand-edits it (move, resize, text, delete, restyle), tests it across viewports, chats with you, and clicks Save and Finish; you then build the exported design for real. Thin entrypoint over the ui-canvas skill."
+        }
+      },
+      "notice": "skills/cmd-ui-canvas/NOTICE"
+    },
+    {
+      "id": "cmd-update-codemaps",
+      "name": "update-codemaps (ECC command)",
+      "description": "Scan project structure and generate token-lean architecture codemaps.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/update-codemaps.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code"
+      ],
+      "chars": 2379,
+      "tokens": 595,
+      "sha256": "a78a4dc9d2972f257533b80432e83d215da724c89166b66f25903c802266d80b",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 2488
+      },
+      "meta": "skills/cmd-update-codemaps/meta.json",
+      "path": "skills/cmd-update-codemaps/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-update-codemaps/SKILL.md",
+          "sha256": "a78a4dc9d2972f257533b80432e83d215da724c89166b66f25903c802266d80b",
+          "name": "",
+          "description": "Scan project structure and generate token-lean architecture codemaps."
+        }
+      },
+      "notice": "skills/cmd-update-codemaps/NOTICE"
+    },
+    {
+      "id": "cmd-update-docs",
+      "name": "update-docs (ECC command)",
+      "description": "Sync documentation from source-of-truth files such as scripts, schemas, routes, and exports.",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/update-docs.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "code",
+        "needs:shell"
+      ],
+      "chars": 2885,
+      "tokens": 722,
+      "sha256": "3f5b3d5b5009aa1ef8f9e405a7eec219b3dddb9d9b89f6814186ee612f17c404",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 3121
+      },
+      "meta": "skills/cmd-update-docs/meta.json",
+      "path": "skills/cmd-update-docs/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-update-docs/SKILL.md",
+          "sha256": "3f5b3d5b5009aa1ef8f9e405a7eec219b3dddb9d9b89f6814186ee612f17c404",
+          "name": "",
+          "description": "Sync documentation from source-of-truth files such as scripts, schemas, routes, and exports."
+        }
+      },
+      "notice": "skills/cmd-update-docs/NOTICE"
+    },
+    {
+      "id": "cmd-vue-review",
+      "name": "vue-review (ECC command)",
+      "description": "Comprehensive Vue.js code review for Composition API correctness, reactivity, composable patterns, template security, accessibility, and Vue-specific performance. Invokes the vue-reviewer agent (and typescript-reviewer alongside on .vue/.ts changes).",
+      "languages": [
+        "en"
+      ],
+      "multilingual": false,
+      "mode": "on_request",
+      "version": "4adeee6",
+      "licence": "MIT",
+      "source": {
+        "kind": "verbatim",
+        "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/vue-review.md",
+        "upstream_licence": "MIT",
+        "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "authors": [
+        "ECC contributors (affaan-m/ECC)"
+      ],
+      "tags": [
+        "collection:ecc-commands",
+        "command",
+        "web",
+        "vue",
+        "javascript",
+        "code",
+        "review",
+        "needs:git",
+        "needs:shell"
+      ],
+      "chars": 5535,
+      "tokens": 1384,
+      "sha256": "71094aa39343908096de3eadd50db33fe443845dbab6ae1bff6b81bed8079573",
+      "has_scripts": false,
+      "flags": [],
+      "bundle": {
+        "files": 1,
+        "bytes": 5813
+      },
+      "meta": "skills/cmd-vue-review/meta.json",
+      "path": "skills/cmd-vue-review/SKILL.md",
+      "variants": {
+        "en": {
+          "path": "skills/cmd-vue-review/SKILL.md",
+          "sha256": "71094aa39343908096de3eadd50db33fe443845dbab6ae1bff6b81bed8079573",
+          "name": "",
+          "description": "Comprehensive Vue.js code review for Composition API correctness, reactivity, composable patterns, template security, accessibility, and Vue-specific performance. Invokes the vue-reviewer agent (and typescript-reviewer alongside on .vue/.ts changes)."
+        }
+      },
+      "notice": "skills/cmd-vue-review/NOTICE"
+    }
+  ],
+  "agents": []
+}

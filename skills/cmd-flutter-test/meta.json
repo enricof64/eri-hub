@@ -1,0 +1,44 @@
+{
+  "id": "cmd-flutter-test",
+  "name": "flutter-test (ECC command)",
+  "description": "Run Flutter/Dart tests, report failures, and incrementally fix test issues. Covers unit, widget, golden, and integration tests.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/flutter-test.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "mobile",
+    "dart",
+    "flutter",
+    "code",
+    "testing",
+    "needs:shell"
+  ],
+  "chars": 3678,
+  "tokens": 920,
+  "sha256": "65f960d18d481d2e3240f4846ab57b1474ee3d7626e41171f86dcc5c027eb177",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 3839,
+      "sha256": "22d547f9a255ddbbcebdcc90ca48a6865896f8cf00d39ed5d3e49504d716c363"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

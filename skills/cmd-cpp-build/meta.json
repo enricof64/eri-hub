@@ -1,0 +1,43 @@
+{
+  "id": "cmd-cpp-build",
+  "name": "cpp-build (ECC command)",
+  "description": "Fix C++ build errors, CMake issues, and linker problems incrementally. Invokes the cpp-build-resolver agent for minimal, surgical fixes.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/cpp-build.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "backend",
+    "cpp",
+    "code",
+    "build",
+    "needs:shell"
+  ],
+  "chars": 3870,
+  "tokens": 968,
+  "sha256": "6efa12a759cd8e13c0a220913b4fc95ca8170b7a2d88a8f591c71bdd1af9633e",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 4030,
+      "sha256": "0850ec6adad0e96d832ebf584c34788a8d98998a8e05743166c1c1e0057c23ef"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

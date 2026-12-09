@@ -1,0 +1,41 @@
+{
+  "id": "cmd-gradle-build",
+  "name": "gradle-build (ECC command)",
+  "description": "Fix Gradle build errors for Android and KMP projects",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/gradle-build.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "build",
+    "needs:shell"
+  ],
+  "chars": 2464,
+  "tokens": 616,
+  "sha256": "30c1a8e1542e84dace4b9d8b445e5cad9694da33f27cf32724919eff6ea77e2f",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 2550,
+      "sha256": "c2aa086148316326ae10ee97229d040a0b7a9b743c016bfad4032ce96bb097a9"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

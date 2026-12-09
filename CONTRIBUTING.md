@@ -43,7 +43,9 @@ button that does the export for you is planned in Second Brain.
 4. `NOTICE` — required for `adapted` and `verbatim` items: what the item is derived from, then the
    upstream copyright line and full licence text.
 5. Run `python3 tools/build_index.py` and `python3 tools/validate.py`, commit everything
-   (including the regenerated `meta.json`, `index.json` and `NOTICE`).
+   (including the regenerated `meta.json`, `index.json` and `NOTICE`). If a validator says an index file is too
+   big, give the new collection its own index: add its `collection:<name>` tag to `SPLIT_COLLECTIONS` in
+   `tools/build_index.py` (see «Split indexes» in the README).
 
 ## Adapt a third-party skill
 

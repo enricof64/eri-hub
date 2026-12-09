@@ -9,7 +9,7 @@ import is broad: every language, every domain. Nothing from ECC was run; everyth
 |---|---|---|---|
 | Skills | 328 | 327, byte-identical folders (`collection:ecc`) | 1: `osint-investigation` declares CC-BY-SA-4.0 (share-alike is not in the hub allow-list) |
 | Agents | 72 | 72, converted to presets | 0 |
-| Commands | 99 | 0 (see below) | not imported yet |
+| Commands | 99 | 99, byte-identical files stored as `on_request` skills `cmd-<name>` (`collection:ecc-commands`) | 0 |
 
 - **How it was checked:** `tools/audit_upstream.py` (reproducible, read-only). Hard rules exclude an item for good: hidden Unicode,
   pipe-to-shell or obfuscated execution in a script, credential-store reads, persistence (shell start-up files, cron, agent settings,
@@ -31,20 +31,32 @@ import is broad: every language, every domain. Nothing from ECC was run; everyth
 
 ## Things to know about scale
 
-- `index.json` is now about 900 KB (it was 109 KB). ERI fetches it with `web.fetch` (2 MB cap), so it works, but the validator's cap went
-  from 128 KiB to 1 MB (that figure was the single-`SKILL.md` limit) and only about 100 KB of headroom is left: the next collection needs
-  one index per collection (ERI already reads an index from any folder that has an `index.json` at its top).
+- `index.json` is about 900 KB (it was 109 KB). ERI fetches it with `web.fetch` (2 MB cap; `SKILLS_HUB_INDEX_MAX_BYTES`, default 1.9 MB), and
+  the validator's cap is 1 MB **per index file**. The commands were the first collection to get its own index file; any further big
+  collection does the same (`SPLIT_COLLECTIONS` in `tools/build_index.py`).
 - ERI's collection preview lists at most `SKILLS_COLLECTION_MAX` (default 200) skills and asks the person to filter by words or tags
   beyond that. With 381 skills the hub is browsed through the tags (`collection:ecc`, `python`, `healthcare`, `network`…). A follow-up on the
   ERI side (paging, or a per-collection index) would make this nicer. Not done here.
 
-## Slash commands (99): assessment, nothing invented
+## Slash commands (99): imported as `on_request` skills
 
-An ECC command is a Markdown prompt with a one-line `description` and sometimes `argument-hint`; two use `allowed-tools`. Many repeat what a
-skill already says (`/tdd`, `/code-review`), many are tied to Claude Code paths (`~/.claude/session-data/`). Options, cheapest first:
-1. Do not import them; the matching skills are already in the hub. (Recommended now.)
-2. Import the useful ones as `on_request` skills whose description says when to use them; no new kind, no schema change.
-3. A new item kind `command` (installed as an ERI slash command): needs an ERI feature first.
+An ECC command is a Markdown prompt with a one-line `description` and sometimes `argument-hint`; two use `allowed-tools`. Many repeat what
+a skill already says (`/tdd`, `/code-review`), many are tied to Claude Code paths (`~/.claude/session-data/`). ERI has no slash-command
+feature of its own, and the hub has no `command` kind, so the cheapest honest representation was used (option 2 of the earlier assessment):
+
+- Each command is the skill `cmd-<name>` (the prefix avoids clashes such as the existing `plan-canvas` skill). `skills/cmd-<name>/SKILL.md`
+  is the upstream `commands/<name>.md`, **byte for byte** (checked: 99 of 99), pinned to commit `4adeee6`; the hub adds only `meta.json`
+  and `NOTICE`. Recommended mode `on_request`; ERI offers it like any skill. No schema change, no new kind.
+- **Audit:** the same `tools/audit_upstream.py` run (it already read the 99 command files): 99 pass, 0 flagged, 0 excluded. The text
+  also contains instructions to run shell tools and, in a few, `node -e` snippets for the ECC plugin; the hub never runs any of it, and
+  in ERI such steps happen only where an agent has those tools and its approvals apply.
+- **What a command needs is a hint, not a promise:** upstream declares nothing, so `audits/ecc/import_commands.py` scans the text and writes
+  `needs:*` tags (`needs:ecc-runtime`, `needs:ccg-workflow`, `needs:claude-code`, `needs:git`, `needs:shell`, `needs:mcp`); the README lists
+  them in a *Needs* column. 13 want the ECC plugin or CLI, 6 want the external `ccg-workflow` runtime (they say so themselves), 47 name
+  Claude Code only paths or tools. Nothing was dropped for that: they are text, and the hint tells the person before installing.
+- **Index:** the 99 entries pushed `index.json` to 1.07 MB, so the commands got their own index file (`index-ecc-commands.json`, 169 KB)
+  and `index.json` (903 KB, unchanged apart from a `more` list) points at it. Old ERI servers ignore `more` and see exactly what they saw
+  before; ERI servers that follow `more` see the commands too (small ERI change, separate PR).
 
 ## Ideas worth taking: built-in ERI defaults vs hub-only
 

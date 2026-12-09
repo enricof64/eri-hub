@@ -1,0 +1,44 @@
+{
+  "id": "cmd-security-scan",
+  "name": "security-scan (ECC command)",
+  "description": "Run AgentShield against agent, hook, MCP, permission, and secret surfaces. This is the slash-command entrypoint for that audit; prefer the security-scan skill for the same AgentShield audit in conversation.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/security-scan.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "security",
+    "code",
+    "needs:ecc-runtime",
+    "needs:claude-code",
+    "needs:shell",
+    "needs:mcp"
+  ],
+  "chars": 2484,
+  "tokens": 621,
+  "sha256": "d91a83d15c243f4d488a09719c3cbeb1956d6a1e6d1a99a49592b1a84a7d76c1",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 2757,
+      "sha256": "7df73784c48da5b2f6eeae2aa104699fe0a0c7b207e7c6a2e0ba011fe1922d94"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

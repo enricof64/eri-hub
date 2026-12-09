@@ -1,0 +1,44 @@
+{
+  "id": "cmd-kotlin-build",
+  "name": "kotlin-build (ECC command)",
+  "description": "Fix Kotlin/Gradle build errors, compiler warnings, and dependency issues incrementally. Invokes the kotlin-build-resolver agent for minimal, surgical fixes.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/kotlin-build.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "mobile",
+    "kotlin",
+    "android",
+    "code",
+    "build",
+    "needs:shell"
+  ],
+  "chars": 4171,
+  "tokens": 1043,
+  "sha256": "b2f27efc04a915d949abae770388eac87aae74f37c81f30e91dcef48feb30026",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 4351,
+      "sha256": "2a5ea5ae245b5ab54d22cd2c539890fee4695ad0bb93b38898f15d4452044564"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

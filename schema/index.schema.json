@@ -347,6 +347,39 @@
           }
         }
       }
+    },
+    "more": {
+      "type": "array",
+      "maxItems": 16,
+      "description": "Further index files of this hub (same format, same repository root), one per split collection (tools/build_index.py SPLIT_COLLECTIONS). A reader that ignores this key sees the items this file lists; one that follows it adds the items of the parts.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "collection",
+          "skills",
+          "agents"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "pattern": "^index-[a-z0-9-]{1,40}\\.json$"
+          },
+          "collection": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]{0,30}$"
+          },
+          "skills": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "agents": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
     }
   }
 }

@@ -8,7 +8,10 @@ Computed, never hand-edited:
 - skills/<id>/meta.json: `chars`, `tokens`, `sha256` (of the SKILL.md body);
 - agents/<id>/meta.json: `sha256` (of the agent.json bytes);
 - index.json (format "second-brain-hub/index", version 1), with one
-  `variants` entry per language (path, sha256, name, description);
+  `variants` entry per language (path, sha256, name, description). A collection listed in SPLIT_COLLECTIONS
+  has its own index file (index-<name>.json, the same format); index.json then carries a `more` list pointing
+  at it. A reader that does not know `more` sees exactly the items index.json lists (nothing breaks), one
+  that does merges the parts. Each file stays under the validator's size cap;
 - NOTICE (the hub's notice + every item's NOTICE, in index order);
 - the catalog block of README.md (between the `catalog:begin` / `catalog:end`
   markers): counts, collections, every skill and agent preset. Edit the text
@@ -33,6 +36,13 @@ from typing import Any, Dict, List, Tuple
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = "enricof64/eri-hub"
+# Collections that get their own index file (tag -> file at the repository root). index.json lists them
+# under `more`. Add a collection here when index.json would outgrow the size cap (tools/validate.py).
+SPLIT_COLLECTIONS = {"collection:ecc-commands": "index-ecc-commands.json"}
+COMMAND_TAG = "command"          # an imported slash command (a skill whose id starts with cmd-)
+NEEDS_TEXT = {"needs:ecc-runtime": "ECC plugin or CLI", "needs:ccg-workflow": "ccg-workflow runtime",
+              "needs:claude-code": "Claude Code paths or tools", "needs:git": "git or gh",
+              "needs:shell": "shell tools", "needs:mcp": "an MCP server"}
 _FM = re.compile(r"\A\ufeff?---[ \t]*\r?\n(.*?)\r?\n---[ \t]*(?:\r?\n|\Z)", re.S)
 
 
@@ -331,7 +341,15 @@ def _kinds(entries: List[Dict[str, Any]]) -> str:
     return " / ".join(k)
 
 
-def catalog_block(skills: List[Dict[str, Any]], agents: List[Dict[str, Any]]) -> str:
+def _needs(e: Dict[str, Any]) -> str:
+    n = [NEEDS_TEXT[t] for t in e.get("tags", []) if t in NEEDS_TEXT]
+    return ", ".join(n) if n else "nothing (plain text)"
+
+
+def catalog_block(items: List[Dict[str, Any]], agents: List[Dict[str, Any]]) -> str:
+    cmds = [e for e in items if COMMAND_TAG in e.get("tags", [])]
+    skills = [e for e in items if COMMAND_TAG not in e.get("tags", [])]
+
     def groups(items):
         g: Dict[str, List[Dict[str, Any]]] = {}
         for e in items:
@@ -342,13 +360,14 @@ def catalog_block(skills: List[Dict[str, Any]], agents: List[Dict[str, Any]]) ->
     def link(o: str) -> str:
         return "ERI originals" if o == "ERI" else f"[{o}](https://github.com/{o})"
 
-    lic = sorted({e["licence"] for e in skills + agents})
+    lic = sorted({e["licence"] for e in items + agents})
     modes: Dict[str, int] = {}
     for e in skills:
         modes[e["mode"]] = modes.get(e["mode"], 0) + 1
     L: List[str] = []
-    L.append(f"**{len(skills)} skills and {len(agents)} agent presets**, all under permissive licences "
-             f"({', '.join(lic)}). Skill modes: " + ", ".join(f"{n} `{m}`" for m, n in sorted(modes.items())) + ".")
+    L.append(f"**{len(skills)} skills, {len(cmds)} slash-command prompts and {len(agents)} agent presets**, all under "
+             f"permissive licences ({', '.join(lic)}). Skill modes: "
+             + ", ".join(f"{n} `{m}`" for m, n in sorted(modes.items())) + "; every command is `on_request`.")
     L.append("")
     L.append(f"### Skills ({len(skills)})")
     L.append("")
@@ -367,6 +386,31 @@ def catalog_block(skills: List[Dict[str, Any]], agents: List[Dict[str, Any]]) ->
         L.append("")
         L.append("</details>")
         L.append("")
+    if cmds:
+        L.append(f"### Slash commands ({len(cmds)})")
+        L.append("")
+        L.append("Prompts written as slash commands upstream. Here each one is a `cmd-<name>` skill whose text is the "
+                 "upstream file, unchanged, recommended mode `on_request`; ERI offers it like any skill (a person or an "
+                 "agent asks for it by name). *Needs* is a hint computed from the text, not a guarantee: a command that "
+                 "names shell tools, git, an MCP server or the ECC plugin only works where the agent has them.")
+        L.append("")
+        L.append("| Collection | Commands | Licence | Pinned commit |")
+        L.append("|---|---|---|---|")
+        cg = groups(cmds)
+        for o, es in cg:
+            L.append(f"| {link(o)} | {len(es)} | {' / '.join(sorted({e['licence'] for e in es}))} | {_commits(es)} |")
+        L.append("")
+        for o, es in cg:
+            L.append(f"<details><summary>{link(o)} — {len(es)} command{'s' if len(es) != 1 else ''}</summary>")
+            L.append("")
+            L.append("| Command | What it does | Needs |")
+            L.append("|---|---|---|")
+            for e in sorted(es, key=lambda x: x["id"]):
+                d = _one_line(e.get("description", ""), 100)
+                L.append(f"| [`{e['id']}`](skills/{e['id']}) | {d} | {_needs(e)} |")
+            L.append("")
+            L.append("</details>")
+            L.append("")
     L.append(f"### Agent presets ({len(agents)})")
     L.append("")
     ag = groups(agents)
@@ -405,6 +449,26 @@ def with_catalog(readme: str, block: str) -> str:
     return readme[: a + len(CATALOG_BEGIN)] + "\n\n" + block + "\n" + readme[b:]
 
 
+def index_files(skills: List[Dict[str, Any]], agents: List[Dict[str, Any]]) -> Dict[Path, str]:
+    """index.json plus one index file per split collection (see SPLIT_COLLECTIONS)."""
+    main: List[Dict[str, Any]] = []
+    parts: Dict[str, List[Dict[str, Any]]] = {}
+    for e in skills:
+        f = next((SPLIT_COLLECTIONS[t] for t in e.get("tags", []) if t in SPLIT_COLLECTIONS), None)
+        (parts.setdefault(f, []) if f else main).append(e)
+    head = {"format": "second-brain-hub/index", "version": 1, "repo": REPO}
+    out: Dict[Path, str] = {}
+    top = dict(head, skills=main, agents=agents)
+    more = [{"path": f, "collection": tag.split(":", 1)[1], "skills": len(parts[f]), "agents": 0}
+            for tag, f in SPLIT_COLLECTIONS.items() if f in parts]
+    if more:
+        top["more"] = more
+    out[ROOT / "index.json"] = dump(top)
+    for f, es in parts.items():
+        out[ROOT / f] = dump(dict(head, skills=es, agents=[]))
+    return out
+
+
 def build() -> Dict[Path, str]:
     """Path -> expected content of every generated file."""
     out: Dict[Path, str] = {}
@@ -421,8 +485,7 @@ def build() -> Dict[Path, str]:
         agents.append(entry)
         if "notice" in entry:
             notices.append((entry["path"], (d / "NOTICE").read_text(encoding="utf-8").strip()))
-    out[ROOT / "index.json"] = dump({"format": "second-brain-hub/index", "version": 1, "repo": REPO,
-                                     "skills": skills, "agents": agents})
+    out.update(index_files(skills, agents))
     parts = [HEADER]
     for path, text in notices:
         parts.append(f"{'=' * 78}\n{path}\n{'=' * 78}\n\n{text}\n")

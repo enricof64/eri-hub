@@ -1,0 +1,44 @@
+{
+  "id": "cmd-santa-loop",
+  "name": "santa-loop (ECC command)",
+  "description": "Adversarial dual-review convergence loop — two independent model reviewers must both approve before code ships. Use for the CLI-driven version of this loop; wraps the santa-method skill.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/santa-loop.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "agents",
+    "code",
+    "needs:ccg-workflow",
+    "needs:claude-code",
+    "needs:git",
+    "needs:shell"
+  ],
+  "chars": 8411,
+  "tokens": 2103,
+  "sha256": "4aa5acfca233e48f334eabf56e9a3d4069e9de846d8a1798b9ef2f652dccbeed",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 8647,
+      "sha256": "90bd29c26a822f2a1062664f7f4004997f3e6853322809a63d3be3b1c23c23db"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cmd-setup-pm",
+  "name": "setup-pm (ECC command)",
+  "description": "Configure your preferred package manager (npm/pnpm/yarn/bun)",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "mode": "on_request",
+  "version": "4adeee6",
+  "licence": "MIT",
+  "source": {
+    "kind": "verbatim",
+    "upstream": "https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/commands/setup-pm.md",
+    "upstream_licence": "MIT",
+    "upstream_ref": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+  },
+  "authors": [
+    "ECC contributors (affaan-m/ECC)"
+  ],
+  "tags": [
+    "collection:ecc-commands",
+    "command",
+    "code",
+    "needs:claude-code",
+    "needs:shell"
+  ],
+  "chars": 1506,
+  "tokens": 377,
+  "sha256": "70b3c24b756fe80fef880750710dbca836d31c169c415223e3cbd8bafa1a3c1d",
+  "notice": "NOTICE",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 1621,
+      "sha256": "d3d3b884cb610ea23d163bada81ac0fe7186e09aa1f1ec299dea1cc709541848"
+    }
+  ],
+  "has_scripts": false,
+  "flags": []
+}
