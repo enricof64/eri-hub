@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/enricof64/eri-hub/main/schema/agent.schema.json",
-  "title": "Second Brain Hub — agent preset (agents/<id>/agent.json)",
-  "description": "Exactly the brain-assist preset format (SPEC §17.7): importable unchanged with POST /v1/agents/import or as a file in AGENT_PRESETS_DIR. No other keys.",
+  "title": "Second Brain Hub \u2014 agent preset (agents/<id>/agent.json)",
+  "description": "Exactly the brain-assist preset format (SPEC \u00a717.7): importable unchanged with POST /v1/agents/import or as a file in AGENT_PRESETS_DIR. No other keys.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -70,6 +70,14 @@
       "type": "array",
       "maxItems": 0,
       "description": "Reference documents are per installation: hub presets ship none."
+    },
+    "runs_on": {
+      "enum": [
+        "chat",
+        "code"
+      ],
+      "default": "chat",
+      "description": "Where the agent runs: ERI Chat (default) or ERI Code (a worktree of a repository). Crew templates use it to place a slot."
     }
   }
 }

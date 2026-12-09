@@ -1,0 +1,69 @@
+{
+  "id": "coding",
+  "name": "Coding roster",
+  "description": "Ten ready-made specialists for coding work, with where each one runs. ERI Code (or a crew) can hand a request to one by name, as modes.",
+  "version": 1,
+  "licence": "MIT",
+  "members": [
+    {
+      "agent_hub": "graph-architect",
+      "mode": "architect",
+      "runs_on": "chat",
+      "summary": "Architecture and impact, reading the code graph first."
+    },
+    {
+      "agent_hub": "planner",
+      "mode": "planner",
+      "runs_on": "chat",
+      "summary": "Plans a change in ordered steps."
+    },
+    {
+      "agent_hub": "coder",
+      "mode": "code",
+      "runs_on": "code",
+      "summary": "Implements a change in a worktree and runs the checks."
+    },
+    {
+      "agent_hub": "tdd-guide",
+      "mode": "tdd",
+      "runs_on": "code",
+      "summary": "Test-first: writes the failing test, then the code."
+    },
+    {
+      "agent_hub": "build-error-resolver",
+      "mode": "debug",
+      "runs_on": "code",
+      "summary": "Fixes build and type errors with minimal diffs."
+    },
+    {
+      "agent_hub": "code-reviewer",
+      "mode": "review",
+      "runs_on": "chat",
+      "summary": "Reviews a change for quality and correctness."
+    },
+    {
+      "agent_hub": "security-reviewer",
+      "mode": "security",
+      "runs_on": "chat",
+      "summary": "Looks for vulnerabilities in a change."
+    },
+    {
+      "agent_hub": "silent-failure-hunter",
+      "mode": "hunt",
+      "runs_on": "chat",
+      "summary": "Finds swallowed errors and silent failures."
+    },
+    {
+      "agent_hub": "refactor-cleaner",
+      "mode": "cleanup",
+      "runs_on": "code",
+      "summary": "Removes dead code and tidies, behaviour unchanged."
+    },
+    {
+      "agent_hub": "doc-updater",
+      "mode": "docs",
+      "runs_on": "code",
+      "summary": "Brings the documentation in line with the code."
+    }
+  ]
+}

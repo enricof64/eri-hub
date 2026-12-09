@@ -1,0 +1,40 @@
+{
+  "id": "graph-architect",
+  "name": "Graph Architect",
+  "description": "Software architect that queries the code graph first: structure, paths, what a change affects. Asks you when a repository has no graph.",
+  "languages": [
+    "en",
+    "it"
+  ],
+  "multilingual": true,
+  "version": "1",
+  "licence": "MIT",
+  "source": {
+    "kind": "original",
+    "note": "Written for the hub: the idea of the `architect` preset (system design, trade-offs) with a graph-first method over the eri-coding MCP tools."
+  },
+  "authors": [
+    "ERI Hub contributors"
+  ],
+  "tags": [
+    "coding",
+    "architecture",
+    "code-graph"
+  ],
+  "sha256": "cfcd91c30614f0937e28ef4937be643cd28dce9f5a5c50c2d713a33996006401",
+  "requires": {
+    "eri_tools": [
+      "ask_user"
+    ],
+    "tool_servers": [
+      {
+        "slug": "eri-coding",
+        "protocol": "mcp",
+        "self_hosted": true,
+        "note": "Needs the ERI coding MCP server (code graphs). Register it in Studio with your own base URL and token; the hub ships neither."
+      }
+    ],
+    "connectors": [],
+    "device": false
+  }
+}

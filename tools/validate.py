@@ -288,6 +288,60 @@ def check_agent(d: Path, v) -> None:
     check_licence(meta, where, d)
 
 
+def check_crew(d: Path, v) -> None:
+    """crews/<id>/crew.json (SPEC §854 of the ERI repo): schema, id = folder, slot ids distinct, every `agent_hub`
+    is an agents/<id> of this hub, flow steps name slots (the lead is never a step)."""
+    where = d.relative_to(ROOT).as_posix()
+    for f in sorted(p.name for p in d.iterdir()):
+        if f not in ("crew.json", "README.md"):
+            err(where, f"unexpected file {f!r}")
+    crew = load(d / "crew.json") if (d / "crew.json").is_file() else None
+    if crew is None:
+        err(where, "missing crew.json")
+        return
+    check_schema(v["crew"], crew, f"{where}/crew.json")
+    if crew.get("id") != d.name:
+        err(where, "crew.json id must equal the folder name")
+    slots = [s for s in crew.get("slots") or [] if isinstance(s, dict)]
+    ids = [s.get("id") for s in slots]
+    if len(set(ids)) != len(ids) or "lead" in ids:
+        err(where, "slot ids must be distinct and never `lead`")
+    if (crew.get("lead") or {}).get("id") != "lead":
+        err(where, "the lead slot's id is `lead`")
+    for s in [crew.get("lead") or {}, *slots]:
+        if s.get("agent_hub") and not (ROOT / "agents" / str(s["agent_hub"])).is_dir():
+            err(where, f"agent_hub {s['agent_hub']!r} is not an agent of this hub")
+    flow = crew.get("flow") or {}
+    if any(x not in ids for x in flow.get("steps") or []):
+        err(where, "flow steps must name slots of this crew")
+    if flow.get("type") == "review_loop" and len(flow.get("steps") or []) < 2:
+        err(where, "a review loop needs at least two steps (writer, reviewer)")
+
+
+def check_roster(d: Path, v) -> None:
+    """rosters/<id>/roster.json: schema, id = folder, every agent_hub exists, modes distinct, `runs_on` agrees with the
+    agent's own `runs_on` when it declares one (imported agents keep their upstream text: placement lives here)."""
+    where = d.relative_to(ROOT).as_posix()
+    r = load(d / "roster.json") if (d / "roster.json").is_file() else None
+    if r is None:
+        err(where, "missing roster.json")
+        return
+    check_schema(v["roster"], r, f"{where}/roster.json")
+    if r.get("id") != d.name:
+        err(where, "roster.json id must equal the folder name")
+    modes = [m.get("mode") for m in r.get("members") or []]
+    if len(set(modes)) != len(modes):
+        err(where, "modes must be distinct")
+    for m in r.get("members") or []:
+        ad = ROOT / "agents" / str(m.get("agent_hub"))
+        if not ad.is_dir():
+            err(where, f"agent_hub {m.get('agent_hub')!r} is not an agent of this hub")
+            continue
+        own = (load(ad / "agent.json") or {}).get("runs_on")
+        if own and own != m.get("runs_on"):
+            err(where, f"{m.get('agent_hub')!r}: runs_on {m.get('runs_on')!r} contradicts the agent's own {own!r}")
+
+
 def check_forbidden() -> None:
     import subprocess
     try:
@@ -350,6 +404,12 @@ def main() -> int:
     for d in sorted((ROOT / "agents").iterdir()) if (ROOT / "agents").is_dir() else []:
         if d.is_dir():
             check_agent(d, v)
+    for d in sorted((ROOT / "crews").iterdir()) if (ROOT / "crews").is_dir() else []:
+        if d.is_dir():
+            check_crew(d, v)
+    for d in sorted((ROOT / "rosters").iterdir()) if (ROOT / "rosters").is_dir() else []:
+        if d.is_dir():
+            check_roster(d, v)
     idx = load(ROOT / "index.json")
     if idx is not None:
         check_index_file(v, "index.json", idx)

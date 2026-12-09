@@ -1,0 +1,141 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/enricof64/eri-hub/schema/crew.schema.json",
+  "title": "Crew template",
+  "description": "A team of agents (a lead and up to 5 slots) that references Hub agents by id. Data only: no tool, no secret, no machine.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "description",
+    "version",
+    "licence",
+    "lead",
+    "slots",
+    "flow"
+  ],
+  "$defs": {
+    "slot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "kind",
+        "agent_hub"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,23}$"
+        },
+        "kind": {
+          "enum": [
+            "chat",
+            "coding"
+          ],
+          "description": "chat = an agent that runs on ERI Chat; coding = an agent with runs_on code (ERI Code worktree). Remote slots are never in a template: they name a person's machine."
+        },
+        "agent_hub": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{0,39}$",
+          "description": "id of an agents/<id> preset of this hub"
+        },
+        "role": {
+          "type": "string",
+          "maxLength": 600
+        },
+        "consent": {
+          "enum": [
+            "classic",
+            "plan",
+            "semi_auto",
+            "full_auto"
+          ],
+          "description": "Override of the crew's autonomy for this slot."
+        },
+        "human_gate": {
+          "type": "boolean",
+          "description": "The run pauses after this member until a person approves or rejects."
+        }
+      }
+    }
+  },
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{0,39}$"
+    },
+    "name": {
+      "type": "string",
+      "maxLength": 80
+    },
+    "description": {
+      "type": "string",
+      "maxLength": 400
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "licence": {
+      "type": "string"
+    },
+    "lead": {
+      "$ref": "#/$defs/slot"
+    },
+    "slots": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 10,
+      "items": {
+        "$ref": "#/$defs/slot"
+      }
+    },
+    "flow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "steps"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "pipeline",
+            "fanout",
+            "review_loop"
+          ]
+        },
+        "steps": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 10,
+          "items": {
+            "type": "string"
+          }
+        },
+        "max_rounds": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        }
+      }
+    },
+    "max_parallel": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 4
+    },
+    "autonomy": {
+      "enum": [
+        "classic",
+        "plan",
+        "semi_auto",
+        "full_auto"
+      ],
+      "default": "classic",
+      "description": "Default level of every member, ERI Code's own levels. An installed crew starts at this level but a person confirms any automatic level once."
+    }
+  }
+}

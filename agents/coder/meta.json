@@ -1,0 +1,31 @@
+{
+  "id": "coder",
+  "name": "Coder",
+  "description": "Implements a change in a git worktree: reads the code, makes the smallest fix, runs the checks, reports.",
+  "languages": [
+    "en",
+    "it"
+  ],
+  "multilingual": true,
+  "version": "1",
+  "licence": "MIT",
+  "source": {
+    "kind": "original",
+    "note": "Written for the hub as the implementation slot of the coding crew; runs on ERI Code (runs_on: code)."
+  },
+  "authors": [
+    "ERI Hub contributors"
+  ],
+  "tags": [
+    "coding",
+    "worktree",
+    "crew"
+  ],
+  "sha256": "4a95da30f6c10494778c39ae629a1ffbabe7e8e10b36828eaccc02a140abcff0",
+  "requires": {
+    "eri_tools": [],
+    "tool_servers": [],
+    "connectors": [],
+    "device": false
+  }
+}

@@ -18302,6 +18302,53 @@
       "notice": "agents/code-simplifier/NOTICE"
     },
     {
+      "id": "coder",
+      "name": "Coder",
+      "emoji": "🛠️",
+      "description": "Implements a change in a git worktree: reads the code, makes the smallest fix, runs the checks, reports.",
+      "languages": [
+        "en",
+        "it"
+      ],
+      "multilingual": true,
+      "version": "1",
+      "licence": "MIT",
+      "source": {
+        "kind": "original",
+        "note": "Written for the hub as the implementation slot of the coding crew; runs on ERI Code (runs_on: code)."
+      },
+      "authors": [
+        "ERI Hub contributors"
+      ],
+      "tags": [
+        "coding",
+        "worktree",
+        "crew"
+      ],
+      "sha256": "4a95da30f6c10494778c39ae629a1ffbabe7e8e10b36828eaccc02a140abcff0",
+      "requires": {
+        "eri_tools": [],
+        "tool_servers": [],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/coder/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/coder/agent.json",
+          "sha256": "4a95da30f6c10494778c39ae629a1ffbabe7e8e10b36828eaccc02a140abcff0",
+          "name": "Coder",
+          "description": "Implements a change in a git worktree: reads the code, makes the smallest fix, runs the checks, reports."
+        },
+        "it": {
+          "path": "agents/coder/i18n/it.json",
+          "sha256": "0b79fd457a54eb083e60584f86544fda1a00c01b176240df6e538a43b362fa6d",
+          "name": "Coder",
+          "description": "Implementa una modifica in un worktree git: legge il codice, fa la correzione minima, esegue i controlli, riferisce."
+        }
+      }
+    },
+    {
       "id": "comment-analyzer",
       "name": "Comment Analyzer",
       "emoji": "📚",
@@ -19377,6 +19424,62 @@
         }
       },
       "notice": "agents/go-reviewer/NOTICE"
+    },
+    {
+      "id": "graph-architect",
+      "name": "Graph Architect",
+      "emoji": "🧭",
+      "description": "Software architect that queries the code graph first: structure, paths, what a change affects. Asks you when a repository has no graph.",
+      "languages": [
+        "en",
+        "it"
+      ],
+      "multilingual": true,
+      "version": "1",
+      "licence": "MIT",
+      "source": {
+        "kind": "original",
+        "note": "Written for the hub: the idea of the `architect` preset (system design, trade-offs) with a graph-first method over the eri-coding MCP tools."
+      },
+      "authors": [
+        "ERI Hub contributors"
+      ],
+      "tags": [
+        "coding",
+        "architecture",
+        "code-graph"
+      ],
+      "sha256": "cfcd91c30614f0937e28ef4937be643cd28dce9f5a5c50c2d713a33996006401",
+      "requires": {
+        "eri_tools": [
+          "ask_user"
+        ],
+        "tool_servers": [
+          {
+            "slug": "eri-coding",
+            "protocol": "mcp",
+            "self_hosted": true,
+            "note": "Needs the ERI coding MCP server (code graphs). Register it in Studio with your own base URL and token; the hub ships neither."
+          }
+        ],
+        "connectors": [],
+        "device": false
+      },
+      "path": "agents/graph-architect/agent.json",
+      "variants": {
+        "en": {
+          "path": "agents/graph-architect/agent.json",
+          "sha256": "cfcd91c30614f0937e28ef4937be643cd28dce9f5a5c50c2d713a33996006401",
+          "name": "Graph Architect",
+          "description": "Software architect that queries the code graph first: structure, paths, what a change affects. Asks you when a repository has no graph."
+        },
+        "it": {
+          "path": "agents/graph-architect/i18n/it.json",
+          "sha256": "0de81586e8e5a110b84336384354f029cdc76f6b8d92a834a384f26e1de39625",
+          "name": "Graph Architect",
+          "description": "Architetto software che interroga prima il grafo del codice: struttura, percorsi, cosa tocca una modifica. Ti chiede cosa fare se un repository non ha il grafo."
+        }
+      }
     },
     {
       "id": "harmonyos-app-resolver",

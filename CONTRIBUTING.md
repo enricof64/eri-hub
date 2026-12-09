@@ -140,3 +140,16 @@ trust what they install:
    `reviewed.json`. Every exclusion is listed in `audits/<name>/REPORT.md`.
 3. Import the passing skills byte-identical with `tools/import_verbatim.py`, tagged `collection:<name>`.
 4. Run `tools/build_index.py` and `tools/validate.py`; open the PR with the report.
+
+## Add a crew (a team template)
+
+`crews/<id>/crew.json` + `README.md` (schema: [`schema/crew.schema.json`](schema/crew.schema.json)). A crew is a lead plus
+1-5 slots and a flow (`pipeline`, `fanout`, `review_loop`). Slots reference **agents of this hub by id** (`agent_hub`), never
+inline instructions, and only `chat` slots are installable. Data only: no tool, no secret, nothing that touches money or a
+machine. Run `python3 tools/validate.py`. Crews are not in `index.json` yet (ERI reads them from the folder).
+
+## Add a roster (a set of modes)
+
+`rosters/<id>/roster.json` (schema: [`schema/roster.schema.json`](schema/roster.schema.json)): existing hub agents with a short `mode` name and
+where each runs (`runs_on`). A roster ships no agent: it only places them. The validator checks the agents exist and the placement does not
+contradict an agent's own `runs_on`.
