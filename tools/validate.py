@@ -74,7 +74,7 @@ FORBIDDEN_ALLOW = {
     "agents/opensource-forker/agent.json": {"e-mail address"},
 }
 # Files where a pattern is expected (documentation of the rules themselves).
-FORBIDDEN_EXEMPT = {"tools/validate.py"}
+FORBIDDEN_EXEMPT = {"tools/validate.py", "tools/build_index.py"}   # build_index carries the same patterns to keep them out of README descriptions
 TEXT_SUFFIXES = {".md", ".json", ".py", ".yml", ".yaml", ".toml", ".txt", ""}
 SERVER_RX = re.compile(r"^(mcp|oapi)__([a-z0-9][a-z0-9-]{0,23})__")
 
@@ -321,6 +321,18 @@ def check_forbidden() -> None:
                     err(f"{rel}:{n}", f"forbidden content ({name})")
 
 
+def check_readme_catalog() -> None:
+    """The README catalog (counts, every skill and preset) is generated: it must exist and be current."""
+    from build_index import CATALOG_BEGIN, CATALOG_END, build
+    readme = ROOT / "README.md"
+    text = readme.read_text(encoding="utf-8") if readme.is_file() else ""
+    if CATALOG_BEGIN not in text or CATALOG_END not in text:
+        err("README.md", "catalog markers missing (see tools/build_index.py)")
+        return
+    if build().get(readme) != text:
+        err("README.md", "catalog is stale: run python3 tools/build_index.py")
+
+
 def main() -> int:
     v = validators()
     for d in sorted((ROOT / "skills").iterdir()) if (ROOT / "skills").is_dir() else []:
@@ -336,6 +348,7 @@ def main() -> int:
         if size > MAX_INDEX_BYTES:
             err("index.json", f"{size} bytes: ERI refuses an index over {MAX_INDEX_BYTES} "
                               "(SKILLS_IMPORT_MAX_BYTES); keep per-file data in meta.json")
+    check_readme_catalog()
     check_forbidden()
     if errors:
         print(f"{len(errors)} problem(s):", *errors, sep="\n  ")

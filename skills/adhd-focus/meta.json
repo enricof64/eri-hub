@@ -2,13 +2,13 @@
   "id": "adhd-focus",
   "name": "Modalità ADHD / focus",
   "description": "Risposte che si possono eseguire subito — prima l'azione, un passo alla volta, tempi concreti, niente sensi di colpa.",
-  "mode": "always",
+  "mode": "on_request",
   "languages": [
     "it",
     "en"
   ],
   "multilingual": true,
-  "version": "1",
+  "version": "2",
   "licence": "MIT",
   "source": {
     "kind": "adapted",
@@ -34,13 +34,13 @@
   "files": [
     {
       "path": "SKILL.en.md",
-      "bytes": 1601,
-      "sha256": "92f1c08eb275d3eca1fcf37c86887b7b0328c6d2f215454b281137561772607c"
+      "bytes": 1605,
+      "sha256": "5e4dc0a71f95b582ee3d0802b3253762a08ab486e5eefc78caa36bb8164c0742"
     },
     {
       "path": "SKILL.md",
-      "bytes": 1630,
-      "sha256": "a04f6f89f18ff81da947042470bc7f12c11380eb58a79015783b6022e08fadbc"
+      "bytes": 1634,
+      "sha256": "7b96119faefc7abedcc1e24108850e7b969e9952959512bb1a1596e58772cc7d"
     }
   ],
   "has_scripts": false,

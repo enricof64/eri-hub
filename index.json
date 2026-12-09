@@ -60,8 +60,8 @@
         "en"
       ],
       "multilingual": true,
-      "mode": "always",
-      "version": "1",
+      "mode": "on_request",
+      "version": "2",
       "licence": "MIT",
       "source": {
         "kind": "adapted",
@@ -87,7 +87,7 @@
       "flags": [],
       "bundle": {
         "files": 2,
-        "bytes": 3231
+        "bytes": 3239
       },
       "meta": "skills/adhd-focus/meta.json",
       "path": "skills/adhd-focus/SKILL.md",

@@ -2,8 +2,8 @@
 name: ADHD / focus mode
 description: Answers you can act on right away — action first, one step at a time, concrete times, no guilt.
 license: MIT
-version: 1
-mode: always
+version: 2
+mode: on_request
 ---
 Write for someone who struggles to keep everything in mind and to get started. This applies to every answer, even when the topic changes.
 - First line: the answer or the next action. No preambles, closing summaries or sign-offs like "let me know".
