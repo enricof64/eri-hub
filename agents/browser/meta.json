@@ -1,0 +1,46 @@
+{
+  "id": "browser",
+  "name": "Browser",
+  "description": "Browses the web step by step: reads before acting, reports what it saw with URLs, and asks before anything irreversible.",
+  "languages": [
+    "en"
+  ],
+  "multilingual": false,
+  "version": "1",
+  "licence": "MIT",
+  "source": {
+    "kind": "original",
+    "note": "Written for the hub: a web-browsing specialist for ERI's own browser, with untrusted-page and confirmation rules."
+  },
+  "authors": [
+    "ERI Hub contributors"
+  ],
+  "tags": [
+    "browser",
+    "web",
+    "automation"
+  ],
+  "requires": {
+    "eri_tools": [
+      "ask_user",
+      "browser_back",
+      "browser_click",
+      "browser_close",
+      "browser_download",
+      "browser_login",
+      "browser_look",
+      "browser_open",
+      "browser_read",
+      "browser_scroll",
+      "browser_select",
+      "browser_type",
+      "browser_wait",
+      "read_url",
+      "web_search"
+    ],
+    "tool_servers": [],
+    "connectors": [],
+    "device": false
+  },
+  "sha256": "b66863386564c7331a14c62526a909ab0f779845ccd9d166696fde39423f3573"
+}
